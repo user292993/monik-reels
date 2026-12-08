@@ -444,7 +444,7 @@ def render_part(spec, outdir, f0, f1, path):
     frame, total, _ = build_video(spec, outdir)
     from lib import W, H, FPS
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", path + ".part.mp4"]
+           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-pix_fmt", "yuv420p", path + ".part.mp4"]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for n in range(f0, f1):
         p.stdin.write(frame(n / FPS).tobytes())

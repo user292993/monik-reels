@@ -1,0 +1,79 @@
+# Runbook: one video per brand every 8 hours
+
+Each run makes and posts **one new video for MONIK ACADEMY** and **one for Core Confidence**, after checking how earlier videos performed. Work in this order and keep it efficient: no extra renders, no full-video reviews.
+
+## 0. Setup (fresh session)
+
+1. Attach the repo with push access (add_repo user292993/monik-reels, access "push"), clone it to `/home/claude/monik-reels`.
+2. `bash /home/claude/monik-reels/engine/setup.sh`
+
+## 1. Check statistics and learn (5 minutes max)
+
+- Read `engine/history.json` and `engine/learnings.md`.
+- MONIK ACADEMY (TikTok @monikacademy, Instagram monik_academy_): Metricool brand `8690898`. Use Metricool analytics tools (getAnalyticsAvailableMetrics, then getAnalyticsDataByMetrics) for per-post views/plays, average watch time, likes, comments, shares, saves for posts of the last 14 days.
+- Core Confidence (TikTok coreconfidence_official): Windsor.ai social media connector, connector `tiktok_organic`, account `_000cqBZDUB0K6ulnlrnWMeFTKQAI8ooU4Ov`. Call get_fields first, then get_data for video-level views, likes, comments, shares, average watch time, last 14 days. (Buffer analytics needs a paid plan; don't use it.)
+- Match posts to `history.json` entries by date and caption.
+- Add 1–3 lines to the top of `learnings.md`: which hooks/formats/topics/lengths beat the average and which lost, and what you'll do next. Judge only posts older than 24 hours. Don't over-react to one post; look for patterns across several.
+- Use the learnings: repeat winning formats with new topics, drop losing ones, and still keep about 1 in 4 videos as an experiment with a new format or hook style.
+
+## 2. Write the two specs
+
+Create `engine/specs/<brand>-NNN.json` (next number from history). Format: see `specs/monik-001.json` and `specs/core-001.json`.
+
+Scene types:
+- `title`: `lines` (1–2 short lines, ALL CAPS), `colors` (white/green/gold/red), optional `icon` (car, yacht, burger, laptop, alarm, trophy, insole, phone, person), optional `label` (top heading).
+- `chat`: `chat_title`, `messages` [[sender, text], ...]; sender "me" = the hero (right side).
+- `split`: `left`/`right` = [small heading, big text, optional subtext, optional icon], e.g. THEN vs NOW.
+- `counter`: `top`, `from`, `to`, `prefix`, `suffix`, `bottom`.
+- `list`: `label`, `items` (start an item with "x " to mark it red/wrong).
+- `orders`: `label`, `product`, `count` (new-order notifications, marked "Illustration").
+- `height`: `label`, `cm` (before/after height comparison; Core Confidence only).
+- `cta`: MONIK: `keyword` "E-COMMERCE" (comment box). Core: `"mode": "bio"`, `lines` ["HEIGHT BOOSTER", "LINK IN BIO"], `icon` "insole".
+- Every scene needs `say` (the voiceover). Optional: `say_tts` (pronunciation variant), `hl` / `hl_red` (caption words to colour), `drop: true` on the turning-point scene (music drop), `pause`.
+- `voice` "af_heart", `speed` 1.12. Aim for 20–30 seconds, 6–9 scenes. The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
+
+### MONIK ACADEMY rules
+- Story formats the owner wants: underdog stories (laughed at / doubted, fails at first, keeps learning, finally succeeds and e.g. arrives at the reunion in a dream car), and "then vs now" stories (two years ago working at a fast-food job, today waking up to orders / on a yacht).
+- Always clearly fictional: a "he/she/POV/imagine" story, never presented as a real student, real customer or the owner's own result. Caption ends with "(Fictional story. Results vary.)".
+- No income figures, no "get rich", no guarantees, no timelines promising results. The turning point is always learning and effort (product research, hooks, product pages, ads), which is what the course teaches.
+- No real brand names (say "dream car", not a brand). No real people.
+- Ending always: "Comment e-commerce for more information." (`say_tts`: "Comment, e-commerce, for more information.") Do not mention the website or price.
+- Mix in other formats too when learnings suggest it (e.g. a surprising marketing-psychology fact).
+
+### Core Confidence rules
+- Hook with an interesting, TRUE fact or relatable moment (height, posture, confidence, first impressions, style tricks). If unsure a fact is true, don't use it; check with a quick web search when needed.
+- Then present the Height Booster insoles: hidden inside the shoes, +3, +5 or +7 cm while worn. Never say they make you grow or change your natural height. No medical or health claims.
+- Never mention the price or the website. Ending always: "Height Booster. Link in bio." (cta mode "bio").
+
+## 3. Make the videos
+
+```
+cd /home/claude/monik-reels/engine
+python3 engine.py make specs/<name>.json     # ~1-2 min each
+python3 engine.py still specs/<name>.json 0 /tmp/<name>_0.png   # check the hook frame only
+```
+Look at the hook frame (Read the png). Fix the spec only if text overflows or is unreadable. Don't re-render otherwise.
+
+## 4. Publish the files
+
+Videos go on the `media` branch, which only ever holds the current run's files (keeps the repo small):
+```
+cd /home/claude && rm -rf media && mkdir media && cd media && git init -q && git checkout -q -b media
+cp /home/claude/monik-reels/engine/out/<monik>.mp4 /home/claude/monik-reels/engine/out/<core>.mp4 .
+git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "media"
+git push -f https://github.com/user292993/monik-reels media:media
+```
+Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<file>.mp4` (check with `curl -sI`, expect 200).
+
+## 5. Post
+
+- MONIK ACADEMY: Metricool createScheduledPost, blogId `8690898`, date = now + 3 minutes (Europe/Berlin), providers tiktok + instagram, media [link], autoPublish true. `tiktokData`: privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, isAigc true, title (required, short). `instagramData`: type REEL, showReelOnFeed true, isAiGenerated true.
+- Core Confidence: Buffer upload_asset (organization `6b186cd31b3f709fe6783e79`, the link), then create_post channel `6b1871715ead0a865d60511b`, schedulingType automatic, mode shareNow, assets [{video:{id}}], metadata tiktok {isAiGenerated: true, title}.
+- Captions: one-line hook + CTA + 4–5 relevant hashtags.
+
+## 6. Record and report
+
+- If a `posts/` folder still exists on `main`, delete it (old one-off uploads).
+- Append both posts to `engine/history.json` (name, brand, posted time, where, post ids, format, hook, cta, length), commit specs + history + learnings to `main` and push.
+- Send the user one short message: the two hooks, where they were posted, and the newest learning.
+- If a step fails (render, upload, post), retry once; then skip that brand for this run and report the error. Never post the same video twice.
