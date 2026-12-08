@@ -1,0 +1,15 @@
+{
+ "name": "monik-001", "brand": "monik", "voice": "af_heart", "speed": 1.12,
+ "caption": "Everyone laughed. Nobody's laughing now. Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #motivation #shopify #success",
+ "tiktok_title": "They laughed at his online store",
+ "scenes": [
+  {"type": "title", "say": "Everyone laughed when he said he'd start an online store.", "lines": ["THEY LAUGHED", "AT HIS STORE"], "colors": ["white", "red"], "hl_red": ["laughed"]},
+  {"type": "chat", "say": "His class group chat was brutal.", "chat_title": "Class 12B", "messages": [["Leon", "an online store?? lol"], ["Sara", "get a real job"], ["Tim", "bro thinks he's Bezos"], ["me", "watch me"]], "hl_red": ["brutal."]},
+  {"type": "title", "say": "His first store made zero sales. For three months.", "lines": ["0 SALES", "3 MONTHS"], "colors": ["red", "white"], "hl_red": ["zero"]},
+  {"type": "list", "say": "So he stopped guessing. He learned why people buy, how hooks work, and how a product page sells.", "label": "WHAT CHANGED", "items": ["Why people buy", "Hooks that stop the scroll", "A page that sells"], "drop": true, "hl": ["learned"]},
+  {"type": "orders", "say": "Then the first order came in. Then another. And another.", "label": "THEN…", "product": "Posture corrector", "count": 6, "hl": ["first", "order"]},
+  {"type": "title", "say": "Last week, he pulled up to the class reunion in a car nobody laughed at.", "icon": "car", "lines": ["CLASS REUNION"], "colors": ["white"], "hl": ["nobody"]},
+  {"type": "title", "say": "Same people. Different story. It started when he learned it properly.", "lines": ["NOBODY'S", "LAUGHING NOW"], "colors": ["white", "green"], "hl": ["properly."]},
+  {"type": "cta", "say": "Want to start too? Comment e-commerce for more information.", "say_tts": "Want to start too? Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

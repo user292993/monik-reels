@@ -1,0 +1,13 @@
+{
+ "name": "core-001", "brand": "core", "voice": "af_heart", "speed": 1.12,
+ "caption": "You're taller in the morning than at night. Here's how to get that centimetre back, and more. Height Booster insoles: link in bio. #height #confidence #mensstyle #glowup #insoles",
+ "tiktok_title": "You're taller in the morning",
+ "scenes": [
+  {"type": "title", "say": "You're taller in the morning than you are at night.", "lines": ["YOU'RE TALLER", "IN THE MORNING"], "colors": ["white", "gold"], "hl": ["taller"]},
+  {"type": "title", "say": "During the day, the discs in your spine compress. By evening, you've lost about a centimetre.", "icon": "alarm", "lines": ["~1 CM LOST", "BY EVENING"], "colors": ["gold", "white"], "hl": ["centimetre."]},
+  {"type": "title", "say": "But there's a simple way to get it back. And then some.", "lines": ["GET IT", "BACK"], "colors": ["white", "gold"], "drop": true},
+  {"type": "height", "say": "Height Booster insoles add up to seven centimetres while you wear them. Nobody sees them.", "label": "HEIGHT BOOSTER", "cm": 7, "hl": ["seven", "centimetres"]},
+  {"type": "list", "say": "They sit inside your shoes. Pick plus three, plus five or plus seven centimetres.", "label": "HOW IT WORKS", "items": ["Hidden inside your shoes", "+3, +5 or +7 cm", "Stand taller today"]},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole", "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
