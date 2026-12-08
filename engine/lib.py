@@ -655,15 +655,21 @@ class Captions:
         if key not in self._cache:
             c = self.chunks[idx]
             hl = self.hl.get(c["line"], {})
-            parts = [text_img(w["w"], F_BLACK, size, hl.get(w["w"], WHITE), int(size * 0.12)) for w in c["words"]]
+            f = font(F_BLACK, size)
+            stroke = int(size * 0.12)
             gap = int(size * 0.26)
-            w = sum(p.width for p in parts) + gap * (len(parts) - 1)
-            h = max(p.height for p in parts)
+            ws = [w["w"] for w in c["words"]]
+            widths = [f.getlength(w) for w in ws]
+            w = int(sum(widths) + gap * (len(ws) - 1) + 2 * stroke + 8)
+            h = int(size * 1.6 + 2 * stroke)
             im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-            x = 0
-            for p in parts:
-                im.paste(p, (x, h - p.height), p)
-                x += p.width + gap
+            d = ImageDraw.Draw(im)
+            x, base = stroke + 4, int(size * 1.15 + stroke)
+            for word, wd in zip(ws, widths):
+                d.text((x, base), word, font=f, fill=hl.get(word, WHITE), stroke_width=stroke,
+                       stroke_fill=(0, 0, 0), anchor="ls")
+                x += wd + gap
+            im = im.crop(im.getbbox()) if im.getbbox() else im
             self._cache[key] = im
         return self._cache[key]
 

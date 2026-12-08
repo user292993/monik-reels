@@ -54,6 +54,8 @@ python3 engine.py still specs/<name>.json 0 /tmp/<name>_0.png   # check the hook
 ```
 Look at the hook frame (Read the png). Fix the spec only if text overflows or is unreadable. Don't re-render otherwise.
 
+Background music: if `engine/music/background.mp3` exists, the engine uses it (quietly, under the voice) instead of its own music. Don't remove it.
+
 ## 4. Publish the files
 
 Videos go on the `media` branch, which only ever holds the current run's files (keeps the repo small):

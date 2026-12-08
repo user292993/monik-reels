@@ -500,6 +500,14 @@ def build_audio(spec, outdir, total):
                 for q in range(4):
                     add(m, A.pluck(A.CHORDS[bi][1][q % 3] * 2), b + q * beat / 4, 0.7)
         b += beat
+    bg = os.path.join(HERE, "music", "background.mp3")
+    if os.path.exists(bg):
+        # the owner's own background track: looped, replaces the synthesized music
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", bg, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                             capture_output=True, check=True).stdout
+        tr = np.frombuffer(raw, np.float32).astype(np.float64)
+        if len(tr):
+            m = np.tile(tr, n // len(tr) + 1)[:n]
     m[-int(0.3 * SR):] *= np.linspace(1, 0.2, int(0.3 * SR))
     fx = np.zeros(n)
     add(fx, A.boom(0.9), 0.0)
