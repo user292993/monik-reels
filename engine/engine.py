@@ -508,6 +508,7 @@ def build_audio(spec, outdir, total):
         tr = np.frombuffer(raw, np.float32).astype(np.float64)
         if len(tr):
             m = np.tile(tr, n // len(tr) + 1)[:n]
+            m[: int(0.08 * SR)] *= np.linspace(0, 1, int(0.08 * SR))
     m[-int(0.3 * SR):] *= np.linspace(1, 0.2, int(0.3 * SR))
     fx = np.zeros(n)
     add(fx, A.boom(0.9), 0.0)
@@ -538,7 +539,7 @@ def build_audio(spec, outdir, total):
     vo = np.zeros(n)
     vo[: min(n, len(x))] = x[:n]
     vo = vo / (np.abs(vo).max() + 1e-9) * 0.85
-    m = m / (np.abs(m).max() + 1e-9) * 0.42
+    m = m / (np.abs(m).max() + 1e-9) * (0.28 if os.path.exists(bg) else 0.42)
     fx = fx / (np.abs(fx).max() + 1e-9) * 0.5
     e = np.convolve(np.abs(vo), np.ones(int(0.05 * SR)) / int(0.05 * SR), mode="same")
     act = np.convolve((e > 0.01).astype(float), np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
