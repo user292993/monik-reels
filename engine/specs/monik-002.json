@@ -1,0 +1,15 @@
+{
+ "name": "monik-002", "brand": "monik", "voice": "af_heart", "speed": 1.12,
+ "caption": "POV: from the fryer to waking up to orders. Would you have quit after month one? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #thenvsnow #shopify #motivation",
+ "tiktok_title": "From the fryer to waking up to orders",
+ "scenes": [
+  {"type": "title", "say": "POV: two years ago, you smelled like fries every night.", "icon": "burger", "lines": ["POV: 2 YEARS AGO", "YOU WORKED THE FRYER"], "colors": ["white", "gold"], "hl": ["fries"]},
+  {"type": "chat", "say": "Every night after work, she scrolled store videos and thought: I could do that.", "chat_title": "Notes to self", "messages": [["me", "11:48pm. could I do this?"], ["me", "no idea where to start"], ["me", "start anyway"]], "hl": ["could"]},
+  {"type": "title", "say": "Her first product flopped. Nobody clicked.", "lines": ["FIRST PRODUCT", "FLOPPED"], "colors": ["white", "red"], "hl_red": ["flopped."]},
+  {"type": "list", "say": "So she learned the boring part. Product research, hooks, and pages people actually trust.", "label": "WHAT SHE LEARNED", "items": ["x Guessing products", "Real product research", "Hooks that stop the scroll", "Pages people trust"], "drop": true, "hl": ["learned"]},
+  {"type": "split", "say": "Then versus now.", "left": ["THEN", "FRYER", "night shifts", "burger"], "right": ["NOW", "ORDERS", "in the morning", "phone"], "hl": ["now."]},
+  {"type": "orders", "say": "Now she wakes up and checks her orders before breakfast.", "label": "GOOD MORNING", "product": "Desk organizer", "count": 5, "hl": ["orders"]},
+  {"type": "ask", "say": "Be honest. Would you have quit after the first flop?", "lines": ["WOULD YOU HAVE QUIT", "AFTER THE FIRST FLOP?"], "hl": ["quit"]},
+  {"type": "cta", "say": "Comment e-commerce for more information.", "say_tts": "Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

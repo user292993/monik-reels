@@ -1,4 +1,58 @@
 [
- {"name": "monik-001", "brand": "monik", "posted": "2026-12-08T22:40+01:00", "where": ["tiktok @monikacademy", "instagram monik_academy_"], "metricool_post_id": 459953171, "format": "underdog story: laughed at -> fails -> learns -> succeeds", "hook": "Everyone laughed when he said he'd start an online store.", "cta": "comment E-COMMERCE", "length_s": 27.0},
- {"name": "core-001", "brand": "core", "posted": "2026-12-08T22:21+01:00", "where": ["tiktok coreconfidence_official"], "buffer_post_id": "6b1874eeb444d09eaeee04e0", "format": "surprising fact -> product", "hook": "You're taller in the morning than you are at night.", "cta": "link in bio", "length_s": 21.5}
+ {
+  "name": "monik-001",
+  "brand": "monik",
+  "posted": "2026-12-08T22:40+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 459953171,
+  "format": "underdog story: laughed at -> fails -> learns -> succeeds",
+  "hook": "Everyone laughed when he said he'd start an online store.",
+  "cta": "comment E-COMMERCE",
+  "length_s": 27.0
+ },
+ {
+  "name": "core-001",
+  "brand": "core",
+  "posted": "2026-12-08T22:21+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1874eeb444d09eaeee04e0",
+  "format": "surprising fact -> product",
+  "hook": "You're taller in the morning than you are at night.",
+  "cta": "link in bio",
+  "length_s": 21.5
+ },
+ {
+  "name": "monik-002",
+  "brand": "monik",
+  "posted": "2026-12-09T06:48+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 460352866,
+  "format": "then vs now (POV hook): fryer job -> flop -> learns -> wakes up to orders",
+  "hook": "POV: two years ago, you smelled like fries every night.",
+  "ask": "Would you have quit after the first flop?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 23.8
+ },
+ {
+  "name": "core-002",
+  "brand": "core",
+  "posted": "2026-12-09T06:43+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b18ea8103621d507170b733",
+  "format": "relatable stat (dating apps) -> product",
+  "hook": "On dating apps, guys list themselves about two inches taller than they are.",
+  "ask": "What's your real height?",
+  "cta": "link in bio",
+  "length_s": 25.6
+ }
 ]

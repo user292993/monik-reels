@@ -1,0 +1,14 @@
+{
+ "name": "core-002", "brand": "core", "voice": "af_heart", "speed": 1.12,
+ "caption": "Guys on dating apps add about 2 inches. Comment your real height. Height Booster. Link in bio. #height #datingapps #confidence #mensstyle #heightbooster",
+ "tiktok_title": "Dating app height vs real height",
+ "scenes": [
+  {"type": "title", "say": "On dating apps, guys list themselves about two inches taller than they are.", "icon": "phone", "lines": ["DATING APP HEIGHT:", "+2 INCHES"], "colors": ["white", "gold"], "hl": ["two", "inches"]},
+  {"type": "title", "say": "That's what OkCupid found when it looked at its own profile data.", "lines": ["THE DATA", "SAYS SO"], "colors": ["white", "gold"], "hl": ["data."]},
+  {"type": "title", "say": "The problem? On the first date, those two inches are gone.", "lines": ["FIRST DATE:", "THEY'RE GONE"], "colors": ["white", "red"], "hl_red": ["gone."], "drop": true},
+  {"type": "height", "say": "Height Booster insoles add up to seven centimetres while you wear them. Five is about two inches.", "label": "HEIGHT BOOSTER", "cm": 5, "hl": ["two", "inches."]},
+  {"type": "list", "say": "Hidden inside your shoes. Plus three, plus five or plus seven centimetres. Nobody sees them.", "label": "HOW IT WORKS", "items": ["Hidden inside your shoes", "+3, +5 or +7 cm", "Nobody sees them"]},
+  {"type": "ask", "say": "Be honest. What's your real height?", "lines": ["WHAT'S YOUR", "REAL HEIGHT?"], "hl": ["real"]},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole", "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
