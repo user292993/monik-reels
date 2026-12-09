@@ -120,13 +120,16 @@ def build_video(spec, outdir):
     TOTAL = math.ceil(tl["total"] * FPS) / FPS
     brand = spec.get("brand", "monik")
     ACC = GREEN if brand == "monik" else GOLD
+    NEON = any(sc["type"] == "neon" for sc in spec["scenes"])
+    if NEON and brand == "monik":
+        ACC = (255, 46, 66)
 
     class TL:
         lines = tl["lines"]
 
     hl = {}
     for i, sc in enumerate(spec["scenes"], 1):
-        m = {w: GREEN if brand == "monik" else GOLD for w in sc.get("hl", [])}
+        m = {w: ACC for w in sc.get("hl", [])}
         m.update({w: RED for w in sc.get("hl_red", [])})
         hl[i] = m
     hide = [(tl["lines"][i]["t0"] - 0.03, tl["lines"][i]["t1"] + 0.2) for i, sc in enumerate(spec["scenes"])
@@ -486,7 +489,7 @@ def build_video(spec, outdir):
          "orders": sc_orders, "height": sc_height, "cta": sc_cta, "icon": sc_title}
 
     def frame(t):
-        img = Image.new("RGB", (W, H), BG)
+        img = Image.new("RGB", (W, H), (0, 0, 0) if NEON else BG)
         s = SC[0]
         for c in SC:
             if t >= c["t0"]:

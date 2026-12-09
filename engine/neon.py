@@ -13,6 +13,7 @@ Sets (p["set"]):
   crowd  : grid of small figures; "lit" = share that turns red (0..1); optional "note"
   days   : two hourglasses + a calendar card counting "from" -> "to"; optional "label" (e.g. "TODAY")
   path   : segmented road, the figure walks to a glowing star; "goal" (under the star), "note" (under the road)
+  tall   : (Core) hero between taller friends rises `cm` on glowing insoles, "+N CM"; `others` (default 2)
   burst  : figure surrounded by noise lines that fade, then one arrow out; "arrow" (label at the arrow)
 Every set takes "lines" (1-2 big headline lines, ALL CAPS; words appear in time with the voice) and "red"
 (words drawn in red neon). Without "lines", the spoken words are used.
@@ -379,7 +380,32 @@ def s_burst(c, t, dur, p, k):
             c.drawString(s, cx + 480 - f.measureText(s), cy - 66, f, paint(WHITE, 255 * clamp((ar - 0.6) / 0.4)))
 
 
-SETS = {"spot": s_spot, "ring": s_ring, "crowd": s_crowd, "days": s_days, "path": s_path, "burst": s_burst}
+def s_tall(c, t, dur, p, k):
+    """Core Confidence: the hero next to taller friends; he rises by `cm` on glowing insoles (`label` above)."""
+    spotlight(c, W / 2, 0.8)
+    floor(c)
+    others = p.get("others", 2)
+    xs = [W / 2 + (i - others / 2) * 250 for i in range(others + 1)]
+    hero = others // 2
+    cm = p.get("cm", 5)
+    up = ease((k - 0.35) / 0.3) * cm * 9
+    for i, x in enumerate(xs):
+        if i == hero:
+            if up > 0:
+                c.drawRoundRect(skia.Rect.MakeLTRB(x - 50, FLOOR - up, x + 50, FLOOR), 8, 8, paint((255, 196, 60), 200, blur=14))
+                c.drawRoundRect(skia.Rect.MakeLTRB(x - 50, FLOOR - up, x + 50, FLOOR), 8, 8, paint((255, 196, 60)))
+            figure(c, x, FLOOR - up, 1.0, "stand" if up > 0 else p.get("pose", "slump"))
+        else:
+            figure(c, x, FLOOR, 1.18, "stand", 0, DIM, 255)
+    if up > 0:
+        f = skia.Font(TF_BLACK, 70)
+        s = f"+{cm} CM"
+        x = xs[hero]
+        c.drawString(s, x - f.measureText(s) / 2, FLOOR - up - 330, f, paint((255, 196, 60), 180, blur=14))
+        c.drawString(s, x - f.measureText(s) / 2, FLOOR - up - 330, f, paint((255, 196, 60)))
+
+
+SETS = {"tall": s_tall, "spot": s_spot, "ring": s_ring, "crowd": s_crowd, "days": s_days, "path": s_path, "burst": s_burst}
 
 
 def render(kind, t, dur, p, words):
