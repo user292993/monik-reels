@@ -67,6 +67,21 @@ Example (Core, tone only): "In every group photo, Max stands on his toes." → "
 - Rotate questions and log which one was used in history.json (`ask` field) so the learnings can compare comment counts.
 - Avoid the bait Instagram and TikTok demote: no "like if…", "tag 3 friends", "comment YES", "share or bad luck", no vote-by-reaction.
 
+### MONIK ACADEMY video style: cartoon metaphor story (owner request, use for every MONIK video)
+The owner wants MONIK videos in the style of a reference TikTok: stick figures in suits (labelled YOU and BRO) stuck in hamster wheels (the 9-to-5), walking out through an "ENTRY AT OWN RISK" door into the rain, choosing a staircase, getting knocked down by word-boulders (DOUBT, SETBACK, HATERS, GIVE UP), the friend giving up, and YOU arriving bruised at the top (sunny city, cheering crowd). Full working example: `specs/example-cartoon-monik.json`; copy its structure and write a new story each time.
+
+Scene type `cartoon` with `set`:
+- `wheels`: the rat race. Params: `hero`, `friend` (labels, e.g. "YOU", "BRO"; `friend: ""` for one hero), `screen` (small text under the ticking clock). Good hook scene; add `lines` (1–2 ALL CAPS lines shown at the top).
+- `door`: walking to a glowing door that opens to light. `sign` (e.g. "ENTRY AT OWN RISK").
+- `outside`: the two step out into the rain and look at each other.
+- `choice`: staircases with signs. `signs` (2–3 items, use "\n" for 2 lines), `pick` (index of the road chosen, it glows).
+- `climb`: side view, climbing in the rain. `rocks` (2–3 words on boulders), `cues` (one spoken word per rock, from this scene's `say`: the rock hits on that word), optional `friend` + `quit_cue` (spoken word when the friend turns back). Give it a longer `say` and `pause` 0.5–0.8.
+- `top`: sunny city, cheering crowd, confetti; hero arrives bruised. `banner` (e.g. "YOUR OWN STORE"; never money or income).
+- Every cartoon scene can take `lines` (big text at the top), `hl`/`hl_red`, `drop`. End with the usual `ask` and `cta` scenes.
+- Vary it run to run: different labels (YOU/BRO, YOU/YOUR COUSIN, SHE/HER SISTER), rocks (NO SALES, "GET A REAL JOB", FIRST FLOP, FEAR), signs, banners, and which scenes you use (e.g. skip `outside`, or start on `climb` with a bold hook). The turning point stays learning and effort (e.g. a sign "LEARN TO SELL ONLINE").
+- Check two frames instead of one: the hook frame and one `climb` frame (`still` at a time inside the climb).
+- The clock screens show times, never salaries or money.
+
 ### MONIK ACADEMY rules
 - Story formats the owner wants: underdog stories (laughed at / doubted, fails at first, keeps learning, finally succeeds and e.g. arrives at the reunion in a dream car), and "then vs now" stories (two years ago working at a fast-food job, today waking up to orders / on a yacht).
 - Always clearly fictional: a "he/she/POV/imagine" story, never presented as a real student, real customer or the owner's own result. Caption ends with "(Fictional story. Results vary.)".

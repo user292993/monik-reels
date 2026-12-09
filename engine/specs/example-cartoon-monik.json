@@ -1,0 +1,118 @@
+{
+ "name": "example-cartoon-monik",
+ "brand": "monik",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "caption": "You and your best friend, stuck in the same wheel. Who makes it to the top? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #motivation #shopify #ratrace",
+ "tiktok_title": "You, your best friend and the wheel",
+ "scenes": [
+  {
+   "type": "cartoon",
+   "set": "wheels",
+   "hero": "YOU",
+   "friend": "BRO",
+   "screen": "SAME DAY",
+   "lines": [
+    "YOU + YOUR BEST FRIEND",
+    "STUCK IN THE WHEEL"
+   ],
+   "say": "This is you and your best friend. Running all day. Going nowhere.",
+   "hl": [
+    "nowhere."
+   ]
+  },
+  {
+   "type": "cartoon",
+   "set": "door",
+   "hero": "YOU",
+   "friend": "BRO",
+   "sign": "ENTRY AT OWN RISK",
+   "say": "One night, you both say: enough. And you walk out the door.",
+   "hl": [
+    "enough."
+   ]
+  },
+  {
+   "type": "cartoon",
+   "set": "outside",
+   "hero": "YOU",
+   "friend": "BRO",
+   "say": "Outside, it's cold. No boss. No plan. Just you two.",
+   "hl": [
+    "plan."
+   ]
+  },
+  {
+   "type": "cartoon",
+   "set": "choice",
+   "hero": "YOU",
+   "friend": "BRO",
+   "signs": [
+    "KEEP\nWAITING",
+    "LEARN TO\nSELL ONLINE",
+    "GO\nBACK"
+   ],
+   "pick": 1,
+   "say": "You pick the hard road. Learn how to sell online. Step by step.",
+   "hl": [
+    "sell",
+    "online."
+   ]
+  },
+  {
+   "type": "cartoon",
+   "set": "climb",
+   "hero": "YOU",
+   "friend": "BRO",
+   "rocks": [
+    "DOUBT",
+    "NO SALES",
+    "HATERS"
+   ],
+   "drop": true,
+   "pause": 0.6,
+   "say": "Then the rocks come. Doubt. A first product nobody buys. People laughing. Your friend turns back. You get up. Again.",
+   "hl_red": [
+    "Doubt.",
+    "nobody"
+   ],
+   "hl": [
+    "Again."
+   ],
+   "cues": [
+    "Doubt.",
+    "nobody",
+    "laughing."
+   ],
+   "quit_cue": "turns"
+  },
+  {
+   "type": "cartoon",
+   "set": "top",
+   "hero": "YOU",
+   "banner": "YOUR OWN STORE",
+   "say": "And one day, you reach the top. Bruised. But you made it.",
+   "hl": [
+    "top."
+   ]
+  },
+  {
+   "type": "ask",
+   "say": "Be honest. Would you have turned back?",
+   "lines": [
+    "WOULD YOU HAVE",
+    "TURNED BACK?"
+   ],
+   "hl": [
+    "back?"
+   ]
+  },
+  {
+   "type": "cta",
+   "say": "Comment e-commerce for more information.",
+   "say_tts": "Comment, e-commerce, for more information.",
+   "keyword": "E-COMMERCE",
+   "pause": 0.1
+  }
+ ]
+}

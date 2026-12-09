@@ -438,7 +438,32 @@ def build_video(spec, outdir):
         s.setdefault("size", 120)
         return sc_title(img, t, s)
 
-    R = {"ask": sc_ask, "title": sc_title, "chat": sc_chat, "split": sc_split, "counter": sc_counter, "list": sc_list,
+    def sc_cartoon(img, t, s):
+        import cartoon
+        if "cue_t" not in s:
+            import re as _re
+            norm = lambda x: _re.sub(r"[^a-z0-9']", "", x.lower())
+            def at(cue):
+                for w in s["words"]:
+                    if norm(w["w"]) == norm(cue):
+                        return w["t0"] - s["t0"]
+                return None
+            s["cue_t"] = True
+            hits = [at(c) for c in s.get("cues", [])]
+            if hits and all(h is not None for h in hits):
+                s["hit_times"] = hits
+            if s.get("quit_cue") and at(s["quit_cue"]) is not None:
+                s["quit_time"] = at(s["quit_cue"])
+        out = cartoon.render(s["set"], t - s["t0"], s["t1"] - s["t0"], s)
+        if s.get("lines"):
+            for k, ln in enumerate(s["lines"]):
+                col = COL.get((s.get("colors") or ["white", "gold"])[min(k, 1)], WHITE)
+                sz = fit(ln, 92, 900)
+                text(out, ln, W / 2, 250 + k * 110, sz, F_BLACK, col, 9,
+                     scale=1.0 if s["idx"] == 0 else slam_scale(t, s["t0"], 0.2))
+        return out
+
+    R = {"cartoon": sc_cartoon, "ask": sc_ask, "title": sc_title, "chat": sc_chat, "split": sc_split, "counter": sc_counter, "list": sc_list,
          "orders": sc_orders, "height": sc_height, "cta": sc_cta, "icon": sc_title}
 
     def frame(t):
