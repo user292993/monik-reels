@@ -133,7 +133,7 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 ## 7. Arina Serzante (painting reveals, TikTok), every run
 A third account. No voiceover, no AI story: her own clips with a hook caption, emoji and her sound.
 - Skip if her most recent post in `history.json` (brand "arina") is less than 4 hours old.
-- Find her channel: Buffer `list_channels` (organization `6b186cd31b3f709fe6783e79`) for a TikTok channel whose name contains "arina" or "serzant"; otherwise Metricool `getBrandSettings` for a brand whose label or TikTok contains "arina"/"serzant". If neither exists yet, skip Arina and add one line to the summary message: "Arina: channel not connected yet". Once found, write its id into this section so later runs don't search again.
+- Channel: Buffer TikTok channel `6b1998175ead0a865d71599b` (arinaserzante), organization `6b186cd31b3f709fe6783e79`.
 - Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, music_offset (every clip once before repeats, hook not used in the last 4 posts).
 - Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset>` (~20 s). Check one frame: `python3 arina.py still ../arina/clips/<clip> "<hook>" 0.5 /tmp/<name>_0.png`.
 - Publish it on the `media` branch together with the other videos of this run (step 4), then post:
