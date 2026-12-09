@@ -96,5 +96,34 @@
   "hook": "how long do you think this took me? ⏳🎨",
   "music_offset": 28.8,
   "length_s": 10.6
+ },
+ {
+  "name": "monik-004",
+  "brand": "monik",
+  "posted": "2026-12-09T22:48+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 461539506,
+  "format": "cartoon metaphor story with interactive 'pick a road' hook (choice scene first, then Mia's wheel -> door -> climb -> top)",
+  "hook": "Pick a road. Fast. Which one would you take?",
+  "ask": "Which road did you pick?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 30.7
+ },
+ {
+  "name": "core-004",
+  "brand": "core",
+  "posted": "2026-12-09T22:44+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b19cbb07643e7e67e376bd8",
+  "format": "short story (first-date awkward moment) + 'comment your height' ask right after hook, 19.7s",
+  "hook": "First date. She showed up in heels. He froze.",
+  "ask": "Happened to you? Comment your height.",
+  "cta": "link in bio",
+  "length_s": 19.7
  }
 ]

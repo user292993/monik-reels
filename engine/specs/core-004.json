@@ -1,0 +1,14 @@
+{
+ "name": "core-004", "brand": "core", "voice": "af_heart", "speed": 1.12,
+ "caption": "First date. She showed up in heels. He froze. Happened to you? Comment your height. Height Booster. Link in bio. #height #firstdate #confidence #mensstyle #heightbooster",
+ "tiktok_title": "She wore heels. He froze.",
+ "scenes": [
+  {"type": "title", "say": "First date. She showed up in heels. He froze.", "icon": "person", "lines": ["SHE WORE HEELS.", "HE FROZE."], "colors": ["white", "red"], "hl_red": ["froze."]},
+  {"type": "ask", "say": "Happened to you? Comment your height.", "lines": ["HAPPENED TO YOU?", "COMMENT YOUR HEIGHT"], "hl": ["height."]},
+  {"type": "title", "say": "This is Sam. He's made up. Five foot seven. In heels, she was taller.", "lines": ["SAM: 5'7\"", "SHE WAS TALLER"], "colors": ["white", "gold"], "hl": ["taller."]},
+  {"type": "title", "say": "So for date two, he tried something.", "lines": ["DATE TWO?", "HE TRIED SOMETHING"], "colors": ["white", "gold"], "hl": ["something."]},
+  {"type": "height", "say": "Height Booster insoles. Hidden in his shoes. Plus five centimetres.", "label": "HEIGHT BOOSTER", "cm": 5, "drop": true, "hl": ["five"]},
+  {"type": "title", "say": "Nobody could see them. He just stood there. Relaxed.", "lines": ["NOBODY SAW THEM.", "HE JUST RELAXED."], "colors": ["white", "green"], "hl": ["Relaxed."]},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole", "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

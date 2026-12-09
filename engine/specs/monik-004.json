@@ -1,0 +1,23 @@
+{
+ "name": "monik-004", "brand": "monik", "voice": "af_heart", "speed": 1.1,
+ "caption": "Pick a road. Fast. Which one would you take? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #motivation #shopify #ratrace",
+ "tiktok_title": "Pick a road. Fast.",
+ "scenes": [
+  {"type": "cartoon", "set": "choice", "hero": "YOU", "friend": "", "signs": ["STAY IN\nTHE WHEEL", "LEARN TO\nSELL ONLINE", "WAIT FOR\nLUCK"], "pick": -1,
+   "lines": ["PICK A ROAD.", "FAST."], "say": "Pick a road. Fast. Which one would you take?", "hl": ["Fast."]},
+  {"type": "cartoon", "set": "wheels", "hero": "MIA", "friend": "HER SISTER", "screen": "6:00 AM",
+   "lines": ["MEET MIA", "SHE'S MADE UP"], "say": "Meet Mia. She's made up. Every day, she runs in the same wheel. With her sister.", "hl": ["wheel."]},
+  {"type": "cartoon", "set": "door", "hero": "MIA", "friend": "HER SISTER", "sign": "ENTRY AT OWN RISK",
+   "say": "One night, Mia says: enough. Her sister follows her out.", "hl": ["enough."]},
+  {"type": "cartoon", "set": "choice", "hero": "MIA", "friend": "HER SISTER", "signs": ["STAY IN\nTHE WHEEL", "LEARN TO\nSELL ONLINE", "WAIT FOR\nLUCK"], "pick": 1,
+   "say": "She picks the hard road. Learn to sell online. One step at a time.", "hl": ["sell", "online."]},
+  {"type": "cartoon", "set": "climb", "hero": "MIA", "friend": "HER SISTER", "rocks": ["FIRST FLOP", "\"GET A REAL JOB\"", "FEAR"],
+   "drop": true, "pause": 0.6,
+   "say": "Then the rocks come. Her first store flops. Mom says, get a real job. Fear. Her sister goes back. Mia learns one more thing. Every night.",
+   "hl_red": ["flops.", "Fear."], "hl": ["night."], "cues": ["flops.", "job.", "Fear."], "quit_cue": "goes"},
+  {"type": "cartoon", "set": "top", "hero": "MIA", "banner": "HER OWN STORE",
+   "say": "And one morning, she reaches the top. Tired. But she made it.", "hl": ["top."]},
+  {"type": "ask", "say": "Be honest. Which road did you pick?", "lines": ["WHICH ROAD", "DID YOU PICK?"], "hl": ["pick?"]},
+  {"type": "cta", "say": "Comment e-commerce for more information.", "say_tts": "Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}
