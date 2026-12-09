@@ -129,3 +129,17 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 - Append both posts to `engine/history.json` (name, brand, posted time, where, post ids, format, hook, cta, length), commit specs + history + learnings to `main` and push.
 - Send the user one short message: the two hooks, where they were posted, and the newest learning.
 - If a step fails (render, upload, post), retry once; then skip that brand for this run and report the error. Never post the same video twice.
+
+## 7. Arina Serzante (painting reveals, TikTok), every run
+A third account. No voiceover, no AI story: her own clips with a hook caption, emoji and her sound.
+- Skip if her most recent post in `history.json` (brand "arina") is less than 4 hours old.
+- Find her channel: Buffer `list_channels` (organization `6b186cd31b3f709fe6783e79`) for a TikTok channel whose name contains "arina" or "serzant"; otherwise Metricool `getBrandSettings` for a brand whose label or TikTok contains "arina"/"serzant". If neither exists yet, skip Arina and add one line to the summary message: "Arina: channel not connected yet". Once found, write its id into this section so later runs don't search again.
+- Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, music_offset (every clip once before repeats, hook not used in the last 4 posts).
+- Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset>` (~20 s). Check one frame: `python3 arina.py still ../arina/clips/<clip> "<hook>" 0.5 /tmp/<name>_0.png`.
+- Publish it on the `media` branch together with the other videos of this run (step 4), then post:
+  - Buffer: upload_asset + create_post (schedulingType automatic, mode shareNow), metadata tiktok {title: short version of the hook}. Don't set isAiGenerated (it's her real video).
+  - Metricool: createScheduledPost, provider tiktok, tiktokData {privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, title}.
+  - Post caption: the hook + "#art #painting #oilpainting #artist #impressionism".
+- Record in `history.json`: name, brand "arina", posted, where, post id, clip, hook, music_offset.
+- New clips: put more of her videos in `arina/clips/` (same format: back of the canvas, then she turns it); hooks live in `arina/hooks.json`.
+- Rules: no prices, no claims that it's a famous artist's original. The bio line is burned in by the script; don't add other text.
