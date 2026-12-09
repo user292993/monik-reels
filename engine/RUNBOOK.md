@@ -98,7 +98,7 @@ Black background, spotlight, glowing white stick figures, red neon accents, big 
 
 ### MONIK format test (owner request, 2026-12-09): find which style performs best
 Rotate MONIK through three styles and log the style in history.json (`style` field):
-1. `cartoon`: the cartoon metaphor story (normal background sound).
+1. `cartoon`: the cartoon metaphor story ("ENTRY AT OWN RISK" door, climb). Sound: alternate between `music/background.mp3` (no `music` field) and the owner's "risk" sound `"music": "risk"` (music/risk.mp3); log it in history.json (`music` field).
 2. `neon-story`: energetic neon story with you and bro (school vs. building, flops, keeps learning, own store).
 3. `neon-motivation`: energetic neon direct talk to the viewer, like the reference ("What actually hurts is knowing exactly what to do and still doing the opposite."), with figures, rings and calendars as the visuals, ending on e-commerce.
 Until each style has 3 posts, pick the style with the fewest posts. After that, compare views, average watch time, comments and shares per style in learnings.md, and make the leading style 2 of every 3 MONIK videos, still rotating the others.
