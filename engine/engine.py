@@ -204,6 +204,11 @@ def build_video(spec, outdir):
             for k in range(3):
                 yy = cy + s * (.45 + k * .13)
                 d.line([(cx - s * .13, yy), (cx + s * .13, yy)], fill=mix(col, (0, 0, 0), .35), width=max(2, int(s * .025)))
+        elif kind == "bubble":
+            rrect(d, (cx - s * .8, cy - s * .55, cx + s * .8, cy + s * .35), s * .3, fill=col)
+            d.polygon([(cx - s * .45, cy + s * .3), (cx - s * .6, cy + s * .7), (cx - s * .1, cy + s * .3)], fill=col)
+            for k in (-1, 0, 1):
+                d.ellipse([cx + k * s * .4 - s * .1, cy - s * .2, cx + k * s * .4 + s * .1, cy], fill=(20, 20, 24))
         elif kind == "phone":
             draw_phone(img, d, cx, cy, s * 1.6, screen=(30, 30, 40), rim=(90, 90, 104), rim_w=4)
         elif kind == "person":
@@ -424,7 +429,16 @@ def build_video(spec, outdir):
                  alpha=ease_out(prog(t, t_send + 0.2, 0.2)))
         return img
 
-    R = {"title": sc_title, "chat": sc_chat, "split": sc_split, "counter": sc_counter, "list": sc_list,
+    def sc_ask(img, t, s):
+        s = dict(s)
+        s.setdefault("label", "COMMENT BELOW")
+        s.setdefault("label_color", "gold" if brand == "core" else "green")
+        s.setdefault("icon", "bubble")
+        s.setdefault("icon_size", 200)
+        s.setdefault("size", 120)
+        return sc_title(img, t, s)
+
+    R = {"ask": sc_ask, "title": sc_title, "chat": sc_chat, "split": sc_split, "counter": sc_counter, "list": sc_list,
          "orders": sc_orders, "height": sc_height, "cta": sc_cta, "icon": sc_title}
 
     def frame(t):

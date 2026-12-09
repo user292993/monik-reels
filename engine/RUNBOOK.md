@@ -28,9 +28,16 @@ Scene types:
 - `list`: `label`, `items` (start an item with "x " to mark it red/wrong).
 - `orders`: `label`, `product`, `count` (new-order notifications, marked "Illustration").
 - `height`: `label`, `cm` (before/after height comparison; Core Confidence only).
+- `ask`: an engagement question card ("COMMENT BELOW" + speech bubble). `lines` (the question, ALL CAPS, 1–2 short lines), `say`.
 - `cta`: MONIK: `keyword` "E-COMMERCE" (comment box). Core: `"mode": "bio"`, `lines` ["HEIGHT BOOSTER", "LINK IN BIO"], `icon` "insole".
 - Every scene needs `say` (the voiceover). Optional: `say_tts` (pronunciation variant), `hl` / `hl_red` (caption words to colour), `drop: true` on the turning-point scene (music drop), `pause`.
 - `voice` "af_heart", `speed` 1.12. Aim for 20–30 seconds, 6–9 scenes. The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
+
+### Engagement questions (both brands, every video)
+- Every video gets exactly one `ask` scene, usually right before the `cta` (or right after the hook as an experiment), plus the same question in the caption.
+- Make it a genuine, easy, personal question people want to answer: e.g. Core Confidence: "Comment your height and age", "What height would you want to be?", "Shorter or taller than your dad?"; MONIK: "Would you have laughed at him?", "What would you sell first?", "Day 1 or day 100 of your store?".
+- Rotate questions and log which one was used in history.json (`ask` field) so the learnings can compare comment counts.
+- Avoid the bait Instagram and TikTok demote: no "like if…", "tag 3 friends", "comment YES", "share or bad luck", no vote-by-reaction.
 
 ### MONIK ACADEMY rules
 - Story formats the owner wants: underdog stories (laughed at / doubted, fails at first, keeps learning, finally succeeds and e.g. arrives at the reunion in a dream car), and "then vs now" stories (two years ago working at a fast-food job, today waking up to orders / on a yacht).
