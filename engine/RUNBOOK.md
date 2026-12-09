@@ -61,6 +61,16 @@ Example (MONIK, tone only, don't reuse): "His friends laughed when he quit the b
 
 Example (Core, tone only): "In every group photo, Max stands on his toes." → "He's 5'7. His friends are all taller." → "At his brother's wedding, he didn't want that again." → "So he put Height Booster insoles in his shoes. Plus 5 centimetres. Nobody could see them." → "In the photo, he just stood there. Relaxed." → ask: "Do you stand on your toes in photos?" → cta.
 
+### Emotion (owner request 2026-12-10, every video, all three accounts)
+Every video must make the viewer feel something strong: anger, sadness, frustration, embarrassment, then relief or pride. Pick ONE main emotion per video before writing, and write it in history.json (`emotion` field) so the learnings can compare which emotion performs best.
+- Show the feeling with a concrete moment, don't name it: "His dad looked at the flop and said nothing." hits harder than "he was sad".
+- Anger: being laughed at, a boss who doesn't care, "get a real job", wasted years in the wheel, being told no.
+- Sadness: the friend who gave up, the empty notification screen at 2 am, the photo he cropped himself out of, missing out.
+- Embarrassment (great for Core): heels on a first date, standing on toes in photos, being the shortest in the group chat pic.
+- Then the turn: relief, pride, "they're not laughing now". The ending feeling should be hope, so viewers comment.
+- Music, pauses (`pause` 0.4–0.6 before the turning point), red words for the painful line and a slower sentence at the low point help the emotion land.
+- Keep it honest: fictional stories stay clearly fictional (MONIK), no fake facts, no health claims (Core), no invented facts about Arina.
+
 ### TikTok slang tone (owner request 2026-12-09, both brands)
 - Talk like a friend on TikTok: "bro", "you and bro", "no cap", "lowkey", "POV", "it's giving", "real ones know". Use 1–3 slang words per video, never so many it gets hard to follow. Easy-language rules still apply.
 - MONIK: use the school vs. building contrast: "Everyone's in class. You and bro are building a store.", "School won't teach you how to sell online.", "University teaches theory. We learn to sell." Cartoon labels can be "YOU" / "BRO".
