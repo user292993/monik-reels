@@ -65,7 +65,7 @@ Example (Core, tone only): "In every group photo, Max stands on his toes." → "
 - Talk like a friend on TikTok: "bro", "you and bro", "no cap", "lowkey", "POV", "it's giving", "real ones know". Use 1–3 slang words per video, never so many it gets hard to follow. Easy-language rules still apply.
 - MONIK: use the school vs. building contrast: "Everyone's in class. You and bro are building a store.", "School won't teach you how to sell online.", "University teaches theory. We learn to sell." Cartoon labels can be "YOU" / "BRO".
 - Core Confidence: same friendly slang ("bro, stop standing on your toes", "no cap, nobody could tell"), but about height and confidence, not e-commerce.
-- Still no income promises: don't say "we'll be rich" or that e-commerce earns more than a degree (no earnings claims; platforms remove get-rich content and it's an advertising-law risk for a course). Say what people learn and build instead.
+- MONIK (owner decision 2026-12-09, after being told about the platform and ad-law risk): the lines "Everyone will be in school, but we will be rich" and "University doesn't bring as much as e-commerce" may be used word for word. Say them as the hero's or bro's words inside the fictional story, and keep the caption ending "(Fictional story. Results vary.)". Still no specific money amounts, no guarantees, no timelines.
 
 ### Engagement questions (both brands, every video)
 - Every video gets exactly one `ask` scene, usually right before the `cta` (or right after the hook as an experiment), plus the same question in the caption.
@@ -91,7 +91,7 @@ Scene type `cartoon` with `set`:
 ### MONIK ACADEMY rules
 - Story formats the owner wants: underdog stories (laughed at / doubted, fails at first, keeps learning, finally succeeds and e.g. arrives at the reunion in a dream car), and "then vs now" stories (two years ago working at a fast-food job, today waking up to orders / on a yacht).
 - Always clearly fictional: a "he/she/POV/imagine" story, never presented as a real student, real customer or the owner's own result. Caption ends with "(Fictional story. Results vary.)".
-- No income figures, no "get rich", no guarantees, no timelines promising results. The turning point is always learning and effort (product research, hooks, product pages, ads), which is what the course teaches.
+- No income figures (amounts), no guarantees, no timelines promising results. Exception: the two owner-approved slang lines in "TikTok slang tone". The turning point is always learning and effort (product research, hooks, product pages, ads), which is what the course teaches.
 - No real brand names (say "dream car", not a brand). No real people.
 - Ending always: "Comment e-commerce for more information." (`say_tts`: "Comment, e-commerce, for more information.") Do not mention the website or price.
 - Mix in other formats too when learnings suggest it (e.g. a surprising marketing-psychology fact).
