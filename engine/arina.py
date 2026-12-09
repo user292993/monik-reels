@@ -1,7 +1,7 @@
 """Arina Serzante painting-reveal videos.
 Takes one of her clips (she holds a canvas back-to-camera, then turns it around), adds:
   - a TikTok-style hook caption (TikTok Sans, black text on white boxes, emoji) until the painting is turned,
-  - an emoji burst at the reveal,
+  - "wait for it..." and a big 3-2-1 countdown that ends as she starts turning the canvas (no floating emoji),
   - a small "link for prints and paintings in my bio" line during the last 5 seconds,
   - her chosen sound instead of the clip audio (no voiceover).
 Usage:
@@ -192,7 +192,14 @@ def back_out(k):
 
 
 # ------------------------------------------------------------------ overlay
-BURST = ["😍", "✨", "🎨", "🔥", "💛", "✨", "😮", "🖼️"]
+_cc = {}
+
+
+def count_img(num):
+    if num not in _cc:
+        _cc[num] = line_img(num, 300, (255, 255, 255), F_TT_X, 14)
+    return _cc[num]
+
 
 
 def overlay(base, t, hook_im, bio_im, t_rev, dur, seed):
@@ -201,22 +208,19 @@ def overlay(base, t, hook_im, bio_im, t_rev, dur, seed):
     out_k = ease_out((t - (t_rev + 0.25)) / 0.35)
     if out_k < 1:
         paste_scaled(base, hook_im, W / 2, 330 - 60 * out_k, 0.85 + 0.15 * k_in, (1 - out_k) * min(1, t / 0.12 + 0.01))
-    # small "wait for it" nudge with a bouncing eyes emoji until the reveal
-    if 0.8 < t < t_rev:
-        a = min(1, (t - 0.8) / 0.25) * (1 - max(0, (t - t_rev + 0.2) / 0.2))
-        nudge = line_img("wait for it 👀", 44, (255, 255, 255), F_TT, 5)
-        paste_scaled(base, nudge, W / 2, 330 + hook_im.height / 2 + 70 + 6 * math.sin(t * 7), 1.0, max(0, a))
-    # emoji burst at the reveal
-    rnd = random.Random(seed)
-    for i, e in enumerate(BURST):
-        t0 = t_rev + 0.05 + i * 0.06
+    # "wait for it" under the heading (no emoji), then a big 3-2-1 that ends as she starts turning the canvas
+    t_turn = t_rev - 0.7
+    if 0.8 < t < t_turn:
+        a = min(1, (t - 0.8) / 0.25)
+        nudge = line_img("wait for it...", 46, (255, 255, 255), F_TT_X, 5)
+        paste_scaled(base, nudge, W / 2, 330 + hook_im.height / 2 + 70, 1.0, a)
+    for i, num in enumerate(("3", "2", "1")):
+        t0 = t_turn - 3 + i
         d = t - t0
-        if 0 < d < 1.6:
-            x0 = rnd.choice([rnd.uniform(90, 260), rnd.uniform(W - 260, W - 90)])
-            y0 = rnd.uniform(600, 1300)
-            sc = back_out(d / 0.3) * (1 - max(0, (d - 1.2) / 0.4))
-            im = emoji_img(e, 110)
-            paste_scaled(base, im, x0 + 30 * math.sin(d * 4 + i), y0 - d * 160, max(0.01, sc), min(1, sc))
+        if 0 <= d < 1.0:
+            sc = back_out(d / 0.25) * (1 + 0.08 * d)
+            a = 1 - max(0, (d - 0.75) / 0.25)
+            paste_scaled(base, count_img(num), W / 2, 960, max(0.01, sc), max(0, a))
     # bio line in the last 5 seconds
     tb = dur - 5.0
     if t >= tb:

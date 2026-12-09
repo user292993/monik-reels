@@ -1,0 +1,24 @@
+{
+ "name": "sample-neon-monik", "brand": "monik", "voice": "am_onyx", "pitch": 0.92, "speed": 1.18, "music": "energetic",
+ "caption": "Everyone's in school. Me and bro? We'll be rich. School or e-commerce? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #motivation #bro #mindset",
+ "tiktok_title": "Everyone's in school. We'll be rich.",
+ "scenes": [
+  {"type": "neon", "set": "spot", "prop": "desk", "lines": ["EVERYONE'S IN SCHOOL.", "WE'LL BE RICH."], "red": ["RICH."],
+   "say": "Everyone's in school. But me and bro? We'll be rich."},
+  {"type": "neon", "set": "words", "red": ["laughed."], "say": "Everyone laughed. No cap. Even the teacher."},
+  {"type": "neon", "set": "crowd", "lit": 0.85, "lines": ["THEY ALL SAID:", "GET A REAL JOB."], "red": ["JOB."],
+   "say": "They all said the same thing. Get a real job."},
+  {"type": "neon", "set": "burst", "arrow": "E-COMMERCE", "lines": ["UNIVERSITY", "VS E-COMMERCE"], "red": ["E-COMMERCE"],
+   "say": "Bro's take? University doesn't bring as much as e-commerce.", "say_tts": "Bro's take? University doesn't bring as much as e-commerce."},
+  {"type": "neon", "set": "days", "from": 1, "to": 100, "label": "DAY", "lines": ["EVERY NIGHT.", "ONE NEW SKILL."], "red": ["SKILL."], "drop": true,
+   "say": "So every night, you two learned. Products. Pages. Ads. One new skill."},
+  {"type": "neon", "set": "ring", "center": "FLOP", "lines": ["FIRST STORE? FLOPPED.", "KEPT GOING."], "red": ["FLOPPED."],
+   "say": "First store? Flopped. Second one too. You kept going."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["NOW?", "YOUR OWN STORE."], "red": ["STORE."],
+   "say": "And now? Lowkey, it's your own store. Built by you."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["SCHOOL OR", "E-COMMERCE?"], "red": ["E-COMMERCE?"],
+   "say": "Real talk. School or e-commerce? Tell me below."},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

@@ -11,7 +11,8 @@
   "format": "underdog story: laughed at -> fails -> learns -> succeeds",
   "hook": "Everyone laughed when he said he'd start an online store.",
   "cta": "comment E-COMMERCE",
-  "length_s": 27.0
+  "length_s": 27.0,
+  "style": "text-cards"
  },
  {
   "name": "core-001",
@@ -39,7 +40,8 @@
   "hook": "POV: two years ago, you smelled like fries every night.",
   "ask": "Would you have quit after the first flop?",
   "cta": "comment E-COMMERCE",
-  "length_s": 23.8
+  "length_s": 23.8,
+  "style": "text-cards"
  },
  {
   "name": "core-002",
@@ -68,7 +70,8 @@
   "hook": "Pick one. Fast. Which product page sells?",
   "ask": "Which one did you pick?",
   "cta": "comment E-COMMERCE",
-  "length_s": 27.9
+  "length_s": 27.9,
+  "style": "text-cards"
  },
  {
   "name": "core-003",
@@ -110,7 +113,8 @@
   "hook": "Pick a road. Fast. Which one would you take?",
   "ask": "Which road did you pick?",
   "cta": "comment E-COMMERCE",
-  "length_s": 30.7
+  "length_s": 30.7,
+  "style": "cartoon"
  },
  {
   "name": "core-004",

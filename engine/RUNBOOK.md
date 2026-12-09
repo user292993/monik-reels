@@ -88,6 +88,21 @@ Scene type `cartoon` with `set`:
 - Check two frames instead of one: the hook frame and one `climb` frame (`still` at a time inside the climb).
 - The clock screens show times, never salaries or money.
 
+### MONIK ACADEMY: energetic "neon" style (owner reference, 2026-12-09)
+Black background, spotlight, glowing white stick figures, red neon accents, big words that pop in as they're spoken, a camera punch on every cut. Full example: `specs/sample-neon-monik.json`. Spec-level: `"music": "energetic"` (uses `music/energetic.mp3`, the owner's energetic sound) and `"speed": 1.18`.
+- Scene type `neon` with `set`: `words` (only the spoken words, big, appearing one by one), `spot` (spotlight + figure; `prop` desk/door/couch/calendar/start/none, `pose` stand/slump/walk), `ring` (glowing ring; `center` text or `count` [from, to]), `crowd` (grid of figures, `lit` share turns red, `note`), `days` (hourglasses + calendar counting `from`→`to`, `label`), `path` (figure walks to a star, `goal`, `note`), `burst` (noise lines fade, one arrow out, `arrow` label).
+- Every neon scene takes `lines` (1–2 short ALL CAPS lines; use the spoken key words so they pop in on time) and `red` (words in red neon). Neon scenes have no bottom captions; the `lines` are the text, so they must carry the meaning with the sound off.
+- Short, punchy sentences, 8–9 scenes, ~25–30 s. Slang and "you and bro" fit this style well.
+- Ending: the ask (a neon `spot` scene), then the `cta`: "Learn e-commerce with MONIK Academy. Comment e-commerce for more information." (`say_tts`: "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.").
+- Check three frames: hook (t=0.3), one middle scene, and the ask.
+
+### MONIK format test (owner request, 2026-12-09): find which style performs best
+Rotate MONIK through three styles and log the style in history.json (`style` field):
+1. `cartoon`: the cartoon metaphor story (normal background sound).
+2. `neon-story`: energetic neon story with you and bro (school vs. building, flops, keeps learning, own store).
+3. `neon-motivation`: energetic neon direct talk to the viewer, like the reference ("What actually hurts is knowing exactly what to do and still doing the opposite."), with figures, rings and calendars as the visuals, ending on e-commerce.
+Until each style has 3 posts, pick the style with the fewest posts. After that, compare views, average watch time, comments and shares per style in learnings.md, and make the leading style 2 of every 3 MONIK videos, still rotating the others.
+
 ### MONIK ACADEMY rules
 - Story formats the owner wants: underdog stories (laughed at / doubted, fails at first, keeps learning, finally succeeds and e.g. arrives at the reunion in a dream car), and "then vs now" stories (two years ago working at a fast-food job, today waking up to orders / on a yacht).
 - Always clearly fictional: a "he/she/POV/imagine" story, never presented as a real student, real customer or the owner's own result. Caption ends with "(Fictional story. Results vary.)".
@@ -140,12 +155,14 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 A third account. No voiceover, no AI story: her own clips with a hook caption, emoji and her sound.
 - Skip if her most recent post in `history.json` (brand "arina") is less than 4 hours old.
 - Channel: Buffer TikTok channel `6b1998175ead0a865d71599b` (arinaserzante), organization `6b186cd31b3f709fe6783e79`.
+- Look (owner request 2026-12-09): the heading (hook) at the top, "wait for it..." under it, and a big 3-2-1 countdown that ends as she starts turning the painting. No floating emoji or emoji burst. Don't put emoji in the heading.
+- Hooks must make viewers feel something, e.g. anger that AI is replacing real artists and sympathy for her: "AI is taking over real talent... please stay for 10 seconds". Keep them honest: the paintings are really hers, painted by hand; never invent facts (how long it took, view counts, events). Add new ones to `arina/hooks.json` in the same tone.
 - Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, music_offset (every clip once before repeats, hook not used in the last 4 posts).
 - Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset>` (~20 s). Check one frame: `python3 arina.py still ../arina/clips/<clip> "<hook>" 0.5 /tmp/<name>_0.png`.
 - Publish it on the `media` branch together with the other videos of this run (step 4), then post:
   - Buffer: upload_asset + create_post (schedulingType automatic, mode shareNow), metadata tiktok {title: short version of the hook}. Don't set isAiGenerated (it's her real video).
   - Metricool: createScheduledPost, provider tiktok, tiktokData {privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, title}.
-  - Post caption: the hook + "#art #painting #oilpainting #artist #impressionism".
+  - Post caption: the hook + "#art #painting #oilpainting #artist #realart #noai".
 - Record in `history.json`: name, brand "arina", posted, where, post id, clip, hook, music_offset.
 - New clips: put more of her videos in `arina/clips/` (same format: back of the canvas, then she turns it); hooks live in `arina/hooks.json`.
 - Rules: no prices, no claims that it's a famous artist's original. The bio line is burned in by the script; don't add other text.

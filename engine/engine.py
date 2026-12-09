@@ -130,7 +130,7 @@ def build_video(spec, outdir):
         m.update({w: RED for w in sc.get("hl_red", [])})
         hl[i] = m
     hide = [(tl["lines"][i]["t0"] - 0.03, tl["lines"][i]["t1"] + 0.2) for i, sc in enumerate(spec["scenes"])
-            if sc.get("no_captions") or sc["type"] == "cta"]
+            if sc.get("no_captions") or sc["type"] in ("cta", "neon")]
     cap = Captions(TL, hl, hide)
     SC = []
     for i, sc in enumerate(spec["scenes"]):
@@ -474,7 +474,15 @@ def build_video(spec, outdir):
                      scale=1.0 if s["idx"] == 0 else slam_scale(t, s["t0"], 0.2))
         return out
 
-    R = {"cartoon": sc_cartoon, "ask": sc_ask, "title": sc_title, "chat": sc_chat, "split": sc_split, "counter": sc_counter, "list": sc_list,
+    def sc_neon(img, t, s):
+        import neon
+        p = dict(s)
+        if s["idx"] == 0:
+            p["instant"] = True
+        ws = [{"w": w["w"], "t0": w["t0"] - s["t0"]} for w in s["words"]]
+        return neon.render(s["set"], t - s["t0"], s["t1"] - s["t0"], p, ws)
+
+    R = {"neon": sc_neon, "cartoon": sc_cartoon, "ask": sc_ask, "title": sc_title, "chat": sc_chat, "split": sc_split, "counter": sc_counter, "list": sc_list,
          "orders": sc_orders, "height": sc_height, "cta": sc_cta, "icon": sc_title}
 
     def frame(t):
@@ -550,7 +558,7 @@ def build_audio(spec, outdir, total):
                 for q in range(4):
                     add(m, A.pluck(A.CHORDS[bi][1][q % 3] * 2), b + q * beat / 4, 0.7)
         b += beat
-    bg = os.path.join(HERE, "music", "background.mp3")
+    bg = os.path.join(HERE, "music", spec.get("music", "background") + ".mp3")
     if os.path.exists(bg):
         # the owner's own background track: looped, replaces the synthesized music
         raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", bg, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
@@ -582,14 +590,14 @@ def build_audio(spec, outdir, total):
                 add(fx, A.key_click(0.3), ts + 0.45 + 0.09 * k2)
             add(fx, A.pop(0.6), ts + 0.45 + 0.09 * len(kw) + 0.11)
             add(fx, A.boom(0.6, 0.9), ts + 0.45 + 0.09 * len(kw) + 0.11)
-        elif s["type"] in ("title", "icon", "list") and i:
+        elif s["type"] in ("title", "icon", "list", "neon") and i:
             add(fx, A.thunk(0.45), ts + 0.05)
     x, sr = sf.read(os.path.join(outdir, "vo.wav"), dtype="float32")
     x = resample_poly(x, SR, sr)
     vo = np.zeros(n)
     vo[: min(n, len(x))] = x[:n]
     vo = vo / (np.abs(vo).max() + 1e-9) * 0.85
-    m = m / (np.abs(m).max() + 1e-9) * (0.28 if os.path.exists(bg) else 0.42)
+    m = m / (np.abs(m).max() + 1e-9) * ((0.36 if spec.get("music") == "energetic" else 0.28) if os.path.exists(bg) else 0.42)
     fx = fx / (np.abs(fx).max() + 1e-9) * 0.5
     e = np.convolve(np.abs(vo), np.ones(int(0.05 * SR)) / int(0.05 * SR), mode="same")
     act = np.convolve((e > 0.01).astype(float), np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
