@@ -1,0 +1,14 @@
+{
+ "name": "monik-003", "brand": "monik", "voice": "af_heart", "speed": 1.12,
+ "caption": "Pick one. Fast. Which product page sells: 1, 2 or 3? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #productpage #shopify #marketingpsychology",
+ "tiktok_title": "Pick one fast: which page sells?",
+ "scenes": [
+  {"type": "title", "say": "Pick one. Fast. Which product page sells?", "icon": "phone", "lines": ["PICK ONE. FAST.", "1, 2 OR 3?"], "colors": ["white", "gold"], "hl": ["Fast."]},
+  {"type": "list", "say": "Imagine she tests three pages for the same lamp. One: blurry photos and a wall of text. Two: clear photos and one big benefit. Three: ten colours and five pop-ups.", "label": "IMAGINE: 3 PAGES", "items": ["1  Blurry photos, wall of text", "2  Clear photos, one benefit", "3  Ten colours, five pop-ups"], "hl": ["three"]},
+  {"type": "title", "say": "Most people pick number two.", "lines": ["MOST PEOPLE PICK", "NUMBER 2"], "colors": ["white", "green"], "hl": ["two."]},
+  {"type": "title", "say": "Because buyers decide in seconds. Clear beats clever.", "lines": ["CLEAR", "BEATS CLEVER"], "colors": ["white", "gold"], "drop": true, "hl": ["Clear"]},
+  {"type": "list", "say": "So she stopped guessing. She tested one page at a time and kept what people actually clicked.", "label": "WHAT SHE LEARNED", "items": ["x Guessing what works", "Test one page at a time", "One clear benefit", "Photos people trust"], "hl": ["tested"]},
+  {"type": "ask", "say": "Be honest. Which one did you pick?", "lines": ["WHICH ONE", "DID YOU PICK?"], "hl": ["pick?"]},
+  {"type": "cta", "say": "Comment e-commerce for more information.", "say_tts": "Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

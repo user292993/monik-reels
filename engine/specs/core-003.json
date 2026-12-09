@@ -1,0 +1,13 @@
+{
+ "name": "core-003", "brand": "core", "voice": "af_heart", "speed": 1.12,
+ "caption": "The average US man is 5'9\". Above or below? Comment your height. Height Booster. Link in bio. #height #averageheight #confidence #mensstyle #heightbooster",
+ "tiktok_title": "Average height: above or below?",
+ "scenes": [
+  {"type": "title", "say": "The average man in the US is five foot nine.", "icon": "person", "lines": ["AVERAGE US MAN:", "5'9\""], "colors": ["white", "gold"], "hl": ["five", "nine."]},
+  {"type": "ask", "say": "Above or below? Comment your height.", "lines": ["ABOVE OR BELOW?", "COMMENT YOUR HEIGHT"], "hl": ["height."]},
+  {"type": "title", "say": "That's about one hundred seventy-five centimetres. And roughly half of all men are below it.", "lines": ["ABOUT 175 CM", "HALF ARE BELOW"], "colors": ["white", "red"], "hl": ["half"]},
+  {"type": "height", "say": "Height Booster insoles add three, five or seven centimetres while you wear them.", "label": "HEIGHT BOOSTER", "cm": 7, "drop": true, "hl": ["seven"]},
+  {"type": "list", "say": "Hidden inside your shoes. Nobody sees them.", "label": "HOW IT WORKS", "items": ["Hidden inside your shoes", "+3, +5 or +7 cm", "Nobody sees them"]},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole", "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

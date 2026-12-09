@@ -54,5 +54,34 @@
   "ask": "What's your real height?",
   "cta": "link in bio",
   "length_s": 25.6
+ },
+ {
+  "name": "monik-003",
+  "brand": "monik",
+  "posted": "2026-12-09T14:48+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 460870176,
+  "format": "interactive 'pick one' + fictional story (3 product pages -> clear beats clever)",
+  "hook": "Pick one. Fast. Which product page sells?",
+  "ask": "Which one did you pick?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 27.9
+ },
+ {
+  "name": "core-003",
+  "brand": "core",
+  "posted": "2026-12-09T14:44+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b195b2c39b2f95cd67f6af6",
+  "format": "stat + ask right after hook (experiment), short 18.6s",
+  "hook": "The average man in the US is five foot nine.",
+  "ask": "Above or below? Comment your height.",
+  "cta": "link in bio",
+  "length_s": 18.6
  }
 ]
