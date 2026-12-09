@@ -33,6 +33,34 @@ Scene types:
 - Every scene needs `say` (the voiceover). Optional: `say_tts` (pronunciation variant), `hl` / `hl_red` (caption words to colour), `drop: true` on the turning-point scene (music drop), `pause`.
 - `voice` "af_heart", `speed` 1.12. Aim for 20–30 seconds, 6–9 scenes. The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
 
+### Storytelling, easy language and the hook (both brands, every video; the owner's top priority)
+The owner wants videos that are easy to understand and told like a good storyteller, with a strong hook. Check every spec against this before rendering.
+
+**Easy language**
+- Use words a 12-year-old knows. No jargon (no "ROAS", "conversion", "CTR", "funnel", "optimise"). If a technical idea is needed, say it plainly: "she changed the photos", not "she optimised the creatives".
+- Short sentences: at most about 12 words, one idea per sentence, one idea per scene.
+- Write it the way you'd tell a friend: "So she tried again." Avoid stiff phrases like "furthermore" or "it is important to".
+- The on-screen `lines` repeat the key words of the voiceover (max ~6 words per line), so people get it even with the sound off.
+- Self-check: read every `say` line out loud in your head. If a sentence needs reading twice, rewrite it.
+
+**Storytelling**
+- One hero (give them a simple first name, e.g. Lena, Tom, Sara, Max), one clear want, one problem, one turning point, one payoff. Tell it in order. Leave out any side plots.
+- Use concrete, visual details a viewer can picture: "11 pm, in his car, after his shift", not "after work one day".
+- Keep viewers watching with small cliffhangers between scenes: "But then…", "That's when she noticed something.", "He almost quit. Almost."
+- The payoff must answer the question the hook raised, near the end, before the `ask` scene.
+- MONIK: the story stays clearly fictional ("Imagine…", "This is Lena. She's made up, but maybe you know her."). Caption still ends "(Fictional story. Results vary.)". The turning point is always learning and effort.
+- Core Confidence: tell a short, relatable everyday scene about a guy (a group photo, a first date, a wedding, a job interview), then the product as the simple fix. Use a true fact inside the story where it fits. Never present the hero as a real customer, never call it a review, and make no claims beyond "+3, +5 or +7 cm while you wear them".
+
+**The hook (scene 1)**
+- In under 2 seconds it must raise a question the viewer wants answered. Start in the middle of the action or with the surprising ending, not with background.
+- Hook patterns that work: conflict already happening ("His friends laughed when he quit his job."), surprising result first ("She sold more after she deleted half her page."), an awkward moment ("In every group photo, Tom stands on his toes."), a direct challenge ("You'll pick wrong. Watch.").
+- Bad hooks: background setup ("Two years ago, there was a guy…"), plain statistics with no person or tension, anything that needs the next scene to make sense.
+- Spoken hook and on-screen text say the same thing. Max 10 spoken words.
+
+Example (MONIK, tone only, don't reuse): "His friends laughed when he quit the burger shop." → "This is Tom. He's made up. But you might know him." → "His first store? Zero sales in a month." → "So every night he learned one thing. How to pick a product. How to write a page people trust." → "But then, one morning, his phone buzzed." → ask: "Would you have laughed at Tom?" → cta.
+
+Example (Core, tone only): "In every group photo, Max stands on his toes." → "He's 5'7. His friends are all taller." → "At his brother's wedding, he didn't want that again." → "So he put Height Booster insoles in his shoes. Plus 5 centimetres. Nobody could see them." → "In the photo, he just stood there. Relaxed." → ask: "Do you stand on your toes in photos?" → cta.
+
 ### Engagement questions (both brands, every video)
 - Every video gets exactly one `ask` scene, usually right before the `cta` (or right after the hook as an experiment), plus the same question in the caption.
 - Make it a genuine, easy, personal question people want to answer: e.g. Core Confidence: "Comment your height and age", "What height would you want to be?", "Shorter or taller than your dad?"; MONIK: "Would you have laughed at him?", "What would you sell first?", "Day 1 or day 100 of your store?".
