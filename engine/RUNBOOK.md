@@ -31,7 +31,7 @@ Scene types:
 - `ask`: an engagement question card ("COMMENT BELOW" + speech bubble). `lines` (the question, ALL CAPS, 1–2 short lines), `say`.
 - `cta`: MONIK: `keyword` "E-COMMERCE" (comment box). Core: `"mode": "bio"`, `lines` ["HEIGHT BOOSTER", "LINK IN BIO"], `icon` "insole".
 - Every scene needs `say` (the voiceover). Optional: `say_tts` (pronunciation variant), `hl` / `hl_red` (caption words to colour), `drop: true` on the turning-point scene (music drop), `pause`.
-- `voice` "af_heart", `speed` 1.12. Aim for 20–30 seconds, 6–9 scenes. The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
+- Voice (owner request 2026-12-09, both brands): deep, masculine storyteller with energy, not relaxed: `"voice": "am_onyx", "speed": 1.15, "pitch": 0.92` (pitch < 1 = deeper). Aim for 20–30 seconds, 6–9 scenes. The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
 
 ### Storytelling, easy language and the hook (both brands, every video; the owner's top priority)
 The owner wants videos that are easy to understand and told like a good storyteller, with a strong hook. Check every spec against this before rendering.
@@ -60,6 +60,12 @@ The owner wants videos that are easy to understand and told like a good storytel
 Example (MONIK, tone only, don't reuse): "His friends laughed when he quit the burger shop." → "This is Tom. He's made up. But you might know him." → "His first store? Zero sales in a month." → "So every night he learned one thing. How to pick a product. How to write a page people trust." → "But then, one morning, his phone buzzed." → ask: "Would you have laughed at Tom?" → cta.
 
 Example (Core, tone only): "In every group photo, Max stands on his toes." → "He's 5'7. His friends are all taller." → "At his brother's wedding, he didn't want that again." → "So he put Height Booster insoles in his shoes. Plus 5 centimetres. Nobody could see them." → "In the photo, he just stood there. Relaxed." → ask: "Do you stand on your toes in photos?" → cta.
+
+### TikTok slang tone (owner request 2026-12-09, both brands)
+- Talk like a friend on TikTok: "bro", "you and bro", "no cap", "lowkey", "POV", "it's giving", "real ones know". Use 1–3 slang words per video, never so many it gets hard to follow. Easy-language rules still apply.
+- MONIK: use the school vs. building contrast: "Everyone's in class. You and bro are building a store.", "School won't teach you how to sell online.", "University teaches theory. We learn to sell." Cartoon labels can be "YOU" / "BRO".
+- Core Confidence: same friendly slang ("bro, stop standing on your toes", "no cap, nobody could tell"), but about height and confidence, not e-commerce.
+- Still no income promises: don't say "we'll be rich" or that e-commerce earns more than a degree (no earnings claims; platforms remove get-rich content and it's an advertising-law risk for a course). Say what people learn and build instead.
 
 ### Engagement questions (both brands, every video)
 - Every video gets exactly one `ask` scene, usually right before the `cta` (or right after the hook as an experiment), plus the same question in the caption.
@@ -104,7 +110,7 @@ python3 engine.py still specs/<name>.json 0 /tmp/<name>_0.png   # check the hook
 ```
 Look at the hook frame (Read the png). Fix the spec only if text overflows or is unreadable. Don't re-render otherwise.
 
-Background music: if `engine/music/background.mp3` exists, the engine uses it (quietly, under the voice) instead of its own music. Don't remove it.
+Background music: `engine/music/background.mp3` is the owner's chosen sound (updated 2026-12-09) for MONIK and Core Confidence; the engine loops it quietly under the voice. Don't remove or replace it. Arina never uses it (she has `arina/sound.mp3`).
 
 ## 4. Publish the files
 

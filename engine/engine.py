@@ -70,16 +70,27 @@ def _word_times(show, say, x, sr):
     return out
 
 
+def _pitch(x, sr, f):
+    """Lower (f<1) or raise the voice pitch without changing its speed (ffmpeg asetrate + atempo)."""
+    if abs(f - 1.0) < 1e-3:
+        return x
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
+                        "-af", f"asetrate={sr * f:.0f},aresample={sr},atempo={1 / f:.5f}", "-f", "f32le", "-"],
+                       input=x.astype(np.float32).tobytes(), capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.float32).copy()
+
+
 def prep(spec, outdir):
     import soundfile as sf
     from kokoro_onnx import Kokoro
     k = Kokoro(os.path.join(MODEL_DIR, "kokoro-v1.0.onnx"), os.path.join(MODEL_DIR, "voices-v1.0.bin"))
-    voice, speed = spec.get("voice", "af_heart"), spec.get("speed", 1.15)
+    voice, speed = spec.get("voice", "am_onyx"), spec.get("speed", 1.15)
     sr, t, track, scenes = 24000, 0.0, [], []
     for i, sc in enumerate(spec["scenes"]):
         show = sc.get("show", sc["say"])
         x, sr = k.create(sc.get("say_tts", sc["say"]), voice=voice, speed=speed, lang="en-us")
         x = _trim(np.asarray(x, np.float32), sr)
+        x = _pitch(x, sr, spec.get("pitch", 1.0))
         d = len(x) / sr
         ws = _word_times(show, sc.get("say_tts", sc["say"]), x, sr)
         for w in ws:
