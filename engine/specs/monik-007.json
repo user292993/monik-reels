@@ -1,0 +1,116 @@
+{
+ "name": "monik-007",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "energetic",
+ "caption": "What happens when red-hot metal touches ice-cold water? Would you have quit like bro? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #mindset #bro #physics",
+ "tiktok_title": "Red-hot metal meets ice water?",
+ "scenes": [
+  {
+   "type": "neon",
+   "set": "ring",
+   "center": "?",
+   "lines": [
+    "RED-HOT METAL",
+    "MEETS ICE WATER?"
+   ],
+   "red": [
+    "RED-HOT"
+   ],
+   "say": "What happens when red-hot metal touches ice cold water?"
+  },
+  {
+   "type": "neon",
+   "set": "burst",
+   "arrow": "STEAM",
+   "lines": [
+    "IT HISSES.",
+    "INSTANT STEAM."
+   ],
+   "red": [
+    "HISSES."
+   ],
+   "say": "It hisses. The water turns to steam instantly."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "stand",
+   "prop": "none",
+   "lines": [
+    "THE SHOCK MAKES",
+    "STEEL HARDER."
+   ],
+   "red": [
+    "HARDER."
+   ],
+   "say": "Twist. That shock makes the steel harder. Blacksmiths do it on purpose. Don't try it."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "slump",
+   "prop": "desk",
+   "lines": [
+    "FIRST STORE.",
+    "ZERO SALES."
+   ],
+   "red": [
+    "ZERO"
+   ],
+   "say": "Same with you and bro. Everyone's in class. You're building a store. Zero sales."
+  },
+  {
+   "type": "neon",
+   "set": "days",
+   "from": 1,
+   "to": 90,
+   "label": "DAY",
+   "lines": [
+    "BRO QUIT.",
+    "YOU KEPT LEARNING."
+   ],
+   "red": [
+    "QUIT."
+   ],
+   "pause": 0.5,
+   "say": "Bro quit. You kept learning. Products. Pages. Ads."
+  },
+  {
+   "type": "neon",
+   "set": "path",
+   "goal": "YOUR OWN STORE",
+   "lines": [
+    "HOT, THEN COLD.",
+    "NOW YOU'RE STEEL."
+   ],
+   "red": [
+    "STEEL."
+   ],
+   "drop": true,
+   "say": "Hot, then cold. That's what made you hard to break."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "stand",
+   "lines": [
+    "WOULD YOU HAVE",
+    "QUIT LIKE BRO?"
+   ],
+   "red": [
+    "QUIT"
+   ],
+   "say": "Real talk. Would you have quit like bro?"
+  },
+  {
+   "type": "cta",
+   "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.",
+   "keyword": "E-COMMERCE",
+   "pause": 0.1
+  }
+ ]
+}

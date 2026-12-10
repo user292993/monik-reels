@@ -225,5 +225,55 @@
   "music_offset": 35.2,
   "length_s": 10.6,
   "emotion": "sadness/sympathy"
+ },
+ {
+  "name": "monik-007",
+  "brand": "monik",
+  "posted": "2026-12-10T22:59+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 463106376,
+  "format": "curiosity hook (red-hot metal + ice water) -> true answer (steam; quenching hardens steel) -> you and bro store story (zero sales, bro quits, you keep learning) -> 'hard to break'",
+  "hook": "What happens when red-hot metal touches ice cold water?",
+  "ask": "Would you have quit like bro?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 30.4,
+  "style": "neon-story",
+  "music": "energetic",
+  "emotion": "frustration -> pride"
+ },
+ {
+  "name": "core-007",
+  "brand": "core",
+  "posted": "2026-12-10T22:53+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1b1f70530e41ba4fdb3c10",
+  "format": "interactive parents' height formula ((dad+mom+5in)/2, +/-3in) -> twist (genes give a number, shoes add to it) -> tall set +5 cm",
+  "part": 1,
+  "hook": "How tall should you be? Your parents already decided.",
+  "ask": "Your dad's height, your mom's, and yours. Comment what you get. Follow for part two.",
+  "cta": "link in bio",
+  "length_s": 32.4,
+  "style": "neon-fact",
+  "emotion": "curiosity -> frustration -> hope"
+ },
+ {
+  "name": "arina-004",
+  "brand": "arina",
+  "posted": "2026-12-10T22:54+01:00",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1b1f7b1f13833596b2f88b",
+  "clip": "painting-01.mp4",
+  "hook": "Please don't scroll. A real human painted this 🙏",
+  "question": "Do you think I deserve it?",
+  "music_offset": 27.5,
+  "length_s": 10.6,
+  "emotion": "sympathy"
  }
 ]

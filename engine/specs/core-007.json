@@ -1,0 +1,126 @@
+{
+ "name": "core-007",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "How tall should you be? Do the parents' height formula with me. Dad, mom, you: comment what you get. Height Booster. Link in bio. #height #heightformula #confidence #mensstyle #heightbooster",
+ "tiktok_title": "How tall should you be? Do the math.",
+ "scenes": [
+  {
+   "type": "neon",
+   "set": "ring",
+   "center": "?",
+   "lines": [
+    "HOW TALL",
+    "SHOULD YOU BE?"
+   ],
+   "red": [
+    "YOU"
+   ],
+   "say": "How tall should you be? Your parents already decided."
+  },
+  {
+   "type": "neon",
+   "set": "words",
+   "red": [
+    "twist."
+   ],
+   "say": "Doctors use a simple formula. Do it with me."
+  },
+  {
+   "type": "neon",
+   "set": "ring",
+   "center": "69 + 64",
+   "lines": [
+    "DAD 5'9. MOM 5'4.",
+    "ADD THEM UP."
+   ],
+   "red": [
+    "ADD"
+   ],
+   "say": "Dad is five nine. Mom is five four. Add them up in inches."
+  },
+  {
+   "type": "neon",
+   "set": "ring",
+   "center": "+5 ÷ 2",
+   "lines": [
+    "PLUS 5 INCHES.",
+    "DIVIDE BY TWO."
+   ],
+   "red": [
+    "TWO."
+   ],
+   "say": "Add five inches. Then divide by two."
+  },
+  {
+   "type": "neon",
+   "set": "ring",
+   "center": "5'9",
+   "lines": [
+    "YOUR TARGET:",
+    "ABOUT 5'9."
+   ],
+   "red": [
+    "5'9."
+   ],
+   "say": "That's about five nine. Give or take three inches."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "slump",
+   "prop": "none",
+   "lines": [
+    "CAME OUT SHORTER?",
+    "HERE'S THE TWIST."
+   ],
+   "red": [
+    "SHORTER?"
+   ],
+   "pause": 0.5,
+   "say": "Came out shorter? Twist. Your genes gave you a number. Your shoes can add to it."
+  },
+  {
+   "type": "neon",
+   "set": "tall",
+   "cm": 5,
+   "lines": [
+    "HEIGHT BOOSTER.",
+    "PLUS 5 CM."
+   ],
+   "red": [],
+   "drop": true,
+   "say": "Height Booster insoles hide in your shoes. Plus three, five or seven centimetres while you wear them."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "stand",
+   "lines": [
+    "DAD. MOM. YOU.",
+    "COMMENT YOUR MATH."
+   ],
+   "red": [
+    "MATH."
+   ],
+   "say": "Your dad's height, your mom's, and yours. Comment what you get. Follow for part two."
+  },
+  {
+   "type": "cta",
+   "mode": "bio",
+   "say": "Height Booster. Link in bio.",
+   "icon": "insole",
+   "lines": [
+    "HEIGHT BOOSTER",
+    "LINK IN BIO"
+   ],
+   "colors": [
+    "white",
+    "gold"
+   ],
+   "pause": 0.1
+  }
+ ]
+}
