@@ -62,6 +62,20 @@ Example (MONIK, tone only, don't reuse): "His friends laughed when he quit the b
 
 Example (Core, tone only): "In every group photo, Max stands on his toes." → "He's 5'7. His friends are all taller." → "At his brother's wedding, he didn't want that again." → "So he put Height Booster insoles in his shoes. Plus 5 centimetres. Nobody could see them." → "In the photo, he just stood there. Relaxed." → ask: "Do you stand on your toes in photos?" → cta.
 
+### Viral structure: triple hook + open and close loops (owner request 2026-12-10, MONIK and Core, every video; overrides older hook advice where they clash)
+From the owner's reference video ("метод тройного хука": a hook that is physically impossible to scroll past):
+1. **Context, instantly.** Within the first half of the first sentence the viewer must know what the video is about. Say it, show it (the neon visual), write it on screen (`lines`) and put it in the caption/title at the same time: all four say the same thing. Never start with a setup that only makes sense later.
+2. **Interest (the bait).** Right after the context, give a reason to keep listening in ONE of three ways: a proof or a number that backs what you're about to say ("Only 1 in 7 men is 6 feet."), a specific pain or desire ("You stand on your toes in every photo."), or something unexpected/shocking.
+3. **The twist (the strike).** Like fishing: the hook goes one way, then you pull the other way. Just as the viewer leans in, say something that turns the direction around ("Your genes decide your height. But not how tall you stand in the photo.", "The scary thing saved you. The safe thing did nothing."). Context → interest → twist all happen in the first 2–3 sentences.
+- Self-check: read your first one or two sentences on their own. Is the topic clear immediately? Is there a reason to keep listening? Is there a turn? If not, rewrite before rendering.
+
+**Open and close loops** (keep them watching to the end):
+- Every few seconds, open a question the viewer wants answered ("But that's not the crazy part.", "Remember that number. You'll need it.", "Why? I'll show you in a second.") and close it later in the video. Open the next loop BEFORE you close the current one, so there is always one question hanging.
+- The hook's loop is closed only near the end (the payoff), just before the `ask`. Never leave a loop unanswered inside the video: viewers feel tricked.
+- The `ask` opens a final loop in the comments (a question they answer with their own number or opinion). For multi-part ideas, end with "Follow for part 2" and actually make part 2 in a later run (log `part` in history.json).
+
+**Height reference (owner's example of a good height video, Core):** an interactive calculation the viewer does with you: "Your dad is 5'6". Your mum, 5'1". How tall are you? Comment what you get." → the formula on screen, step by step ((dad + mum) / 2 + 6.5 cm for boys, ±8 cm) → the result as a "target height" → "Come on: your dad's height, your mum's, and yours in the comments. Follow for part 2." Why it works: the viewer participates (does the math for his own family), every step opens a small loop, and the comment ask is easy and personal. For Core use it honestly: the mid-parental formula is a real estimate with a wide range; never say the insoles change natural height. The twist fits naturally: "Your genes gave you a number. Your shoes can add 3, 5 or 7 cm to it." Neon scenes: `ring` / `words` for the numbers, `tall` for the product moment.
+
 ### Emotion (owner request 2026-12-10, every video, all three accounts)
 Every video must make the viewer feel something strong: anger, sadness, frustration, embarrassment, then relief or pride. Pick ONE main emotion per video before writing, and write it in history.json (`emotion` field) so the learnings can compare which emotion performs best.
 - Show the feeling with a concrete moment, don't name it: "His dad looked at the flop and said nothing." hits harder than "he was sad".
@@ -188,14 +202,15 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 A third account. No voiceover, no AI story: her own clips with a hook caption, emoji and her sound.
 - Skip if her most recent post in `history.json` (brand "arina") is less than 4 hours old.
 - Channel: Buffer TikTok channel `6b1998175ead0a865d71599b` (arinaserzante), organization `6b186cd31b3f709fe6783e79`.
-- Look (owner request 2026-12-09): the heading (hook) at the top, "wait for it..." under it, and a SMALL 3-2-1 countdown under it (owner request 2026-12-10) that ends as she starts turning the painting. The bio line is white with a black outline on each letter. No floating emoji or emoji burst. Don't put emoji in the heading.
-- Hooks must make viewers feel something, e.g. anger that AI is replacing real artists and sympathy for her: "AI is taking over real talent... please stay for 10 seconds". Keep them honest: the paintings are really hers, painted by hand; never invent facts (how long it took, view counts, events). Add new ones to `arina/hooks.json` in the same tone.
-- Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, music_offset (every clip once before repeats, hook not used in the last 4 posts).
-- Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset>` (~20 s). Check one frame: `python3 arina.py still ../arina/clips/<clip> "<hook>" 0.5 /tmp/<name>_0.png`.
+- Look (owner example 2026-12-10, match it 1:1; replaces the older look): TikTok's classic text, white TikTok Sans with a thin dark outline and soft shadow, no white boxes, centred near the top (first line at ~12% of the height). Under the hook: "wait for it..." and a small 3-2-1 in the same style, with NO animation (each number just appears for one second, ending as she starts turning the canvas). When the painting faces the camera, the hook is replaced at the same spot by the question (e.g. "Do you think I deserve it?") and "Link for paintings and prints in bio ✨" appears low on the screen (~80% height, centred), until the end. Emoji: iPhone (Apple) emoji only, from `models/emoji` (setup.sh); one emoji at the end of the hook is fine, none floating or bursting.
+- Open and close loops: the hook opens a loop (a tension or question: rejected 6 times, AI vs. real), the reveal closes it, and the question after the reveal opens a new loop in the comments.
+- Hooks must make viewers feel something, e.g. anger that AI is replacing real artists and sympathy for her: "AI is taking over real talent... please stay for 10 seconds". Keep them honest: the paintings are really hers, painted by hand; never invent facts (how long it took, view counts, events). Add new ones to `arina/hooks.json` as {"hook", "question"} pairs in the same tone.
+- Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, question, music_offset (every clip once before repeats, hook not used in the last 4 posts).
+- Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset> "<question>"` (~20 s). Check one frame before and one after the reveal (`ffmpeg -ss` on the output).
 - Publish it on the `media` branch together with the other videos of this run (step 4), then post:
   - Buffer: upload_asset + create_post (schedulingType automatic, mode shareNow), metadata tiktok {title: short version of the hook}. Don't set isAiGenerated (it's her real video).
   - Metricool: createScheduledPost, provider tiktok, tiktokData {privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, title}.
-  - Post caption: the hook + "#art #painting #oilpainting #artist #realart #noai".
+  - Post caption: the hook + the question + "#art #painting #oilpainting #artist #realart #noai". Log `question` in history.json.
 - Record in `history.json`: name, brand "arina", posted, where, post id, clip, hook, music_offset.
 - New clips: put more of her videos in `arina/clips/` (same format: back of the canvas, then she turns it); hooks live in `arina/hooks.json`.
 - Rules: no prices, no claims that it's a famous artist's original. The bio line is burned in by the script; don't add other text.

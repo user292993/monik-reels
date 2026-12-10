@@ -1,12 +1,15 @@
 """Arina Serzante painting-reveal videos.
 Takes one of her clips (she holds a canvas back-to-camera, then turns it around), adds:
-  - a TikTok-style hook caption (TikTok Sans, black text on white boxes, emoji) until the painting is turned,
-  - "wait for it..." and a big 3-2-1 countdown that ends as she starts turning the canvas (no floating emoji),
-  - a small "link for prints and paintings in my bio" line during the last 5 seconds,
+  - (owner example 2026-12-10, matched 1:1) TikTok classic text: white TikTok Sans with a thin dark outline, no box,
+    centred near the top. The hook (open loop) stays until the painting is turned; then the same spot shows the
+    question (new loop for the comments), e.g. "Do you think I deserve it?",
+  - "wait for it..." and a small static 3-2-1 (no animation) under the hook, ending as she starts turning the canvas,
+  - "Link for paintings and prints in bio ✨" low on the screen from the reveal on,
+  - iPhone (Apple) emoji only, from models/emoji (setup.sh),
   - her chosen sound instead of the clip audio (no voiceover).
 Usage:
-  python3 arina.py make <clip.mp4> "<hook>" <out.mp4> [music_offset_s]
-  python3 arina.py still <clip.mp4> "<hook>" <t> <out.png>
+  python3 arina.py make <clip.mp4> "<hook>" <out.mp4> [music_offset_s] ["<question after the reveal>"]
+  python3 arina.py still <clip.mp4> "<hook>" <t> <out.png> ["<question>"]
   python3 arina.py reveal <clip.mp4>          # prints detected reveal time
 """
 import math, os, random, subprocess, sys
@@ -20,7 +23,9 @@ F_TT = os.path.join(HERE, "fonts", "TikTokSans-Bold.woff")
 F_TT_X = os.path.join(HERE, "fonts", "TikTokSans-ExtraBold.woff")
 F_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 MUSIC = os.path.join(ROOT, "arina", "sound.mp3")
-BIO_TEXT = "link for prints and paintings in my bio 🖼️👆"
+BIO_TEXT = "Link for paintings and prints in bio ✨"
+DEFAULT_Q = "Do you think I deserve it?"
+EMOJI_DIR = os.path.join(HERE, "models", "emoji")
 
 
 def probe(path):
@@ -93,6 +98,14 @@ _ec = {}
 def emoji_img(seq, size):
     k = (seq, size)
     if k not in _ec:
+        cps = [f"{ord(c):x}" for c in seq]
+        for name in ("-".join(cps), "-".join(c for c in cps if c != "fe0f")):
+            fp = os.path.join(EMOJI_DIR, name + ".png")
+            if os.path.exists(fp):
+                im = Image.open(fp).convert("RGBA")
+                s = int(size * 1.12)
+                _ec[k] = im.resize((s, s), Image.LANCZOS)
+                return _ec[k]
         f = font(F_EMOJI, 109)
         im = Image.new("RGBA", (180 * max(1, len(seq)), 160), (0, 0, 0, 0))
         ImageDraw.Draw(im).text((10, 10), seq, font=f, embedded_color=True)
@@ -152,22 +165,25 @@ def wrap(s, size, maxw, path=F_TT):
     return lines
 
 
-def tiktok_box_text(s, size=58, maxw=860):
-    """TikTok 'background' text style: black text on white rounded boxes, one box per line, centred."""
+def tiktok_classic_text(s, size=62, maxw=900):
+    """TikTok 'classic' text as in the owner's example: white TikTok Sans, thin dark outline + soft shadow,
+    no box, lines centred."""
+    from PIL import ImageFilter
     lines = wrap(s, size, maxw)
-    imgs = [line_img(l, size, (12, 12, 12)) for l in lines]
-    padx, pady, r = int(size * 0.42), int(size * 0.16), int(size * 0.32)
-    lh = imgs[0].height + 2 * pady
-    w = max(i.width for i in imgs) + 2 * padx
-    out = Image.new("RGBA", (w + 4, lh * len(imgs) + 4), (0, 0, 0, 0))
-    d = ImageDraw.Draw(out)
+    st = max(2, size // 22)
+    imgs = [line_img(l, size, (255, 255, 255), F_TT, st, (25, 25, 25)) for l in lines]
+    lh = int(size * 1.12)
+    w = max(i.width for i in imgs) + 24
+    h = lh * (len(imgs) - 1) + imgs[0].height + 24
+    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     for k, im in enumerate(imgs):
-        bw = im.width + 2 * padx
-        x0 = (w - bw) // 2
-        d.rounded_rectangle([x0, k * lh, x0 + bw, (k + 1) * lh + (2 if k < len(imgs) - 1 else 0)], r, fill=(255, 255, 255))
-    for k, im in enumerate(imgs):
-        out.alpha_composite(im, ((w - im.width) // 2, k * lh + pady))
-    return out
+        out.alpha_composite(im, ((w - im.width) // 2, 12 + k * lh))
+    sh = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    sh.putalpha(out.getchannel("A").point(lambda v: int(v * 0.35)).filter(ImageFilter.GaussianBlur(5)))
+    res = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    res.alpha_composite(sh, (0, 3))
+    res.alpha_composite(out)
+    return res
 
 
 def paste_scaled(base, im, cx, cy, scale=1.0, alpha=1.0):
@@ -192,52 +208,43 @@ def back_out(k):
 
 
 # ------------------------------------------------------------------ overlay
-_cc = {}
+HOOK_TOP = 175      # top of the heading block (owner example: first line centred at ~12% of the height)
+BIO_Y = 1525        # centre of the bio line (owner example: ~80% of the height)
 
 
-def count_img(num):
-    if num not in _cc:
-        _cc[num] = line_img(num, 84, (255, 255, 255), F_TT_X, 4)
-    return _cc[num]
-
-
-
-def overlay(base, t, hook_im, bio_im, t_rev, dur, seed):
-    # hook: pops in, stays until just after the turn, then slides up and fades
-    k_in = back_out(t / 0.35)
-    out_k = ease_out((t - (t_rev + 0.25)) / 0.35)
-    if out_k < 1:
-        paste_scaled(base, hook_im, W / 2, 330 - 60 * out_k, 0.85 + 0.15 * k_in, (1 - out_k) * min(1, t / 0.12 + 0.01))
-    # "wait for it" under the heading (no emoji), then a big 3-2-1 that ends as she starts turning the canvas
+def overlay(base, t, hook_im, q_im, small, bio_im, t_rev, dur, seed):
+    """No animation: texts simply appear and disappear (owner request 2026-12-10)."""
     t_turn = t_rev - 0.7
-    if 0.8 < t < t_turn:
-        a = min(1, (t - 0.8) / 0.25)
-        nudge = line_img("wait for it...", 46, (255, 255, 255), F_TT_X, 5)
-        paste_scaled(base, nudge, W / 2, 330 + hook_im.height / 2 + 70, 1.0, a)
-    for i, num in enumerate(("3", "2", "1")):
-        t0 = t_turn - 3 + i
-        d = t - t0
-        if 0 <= d < 1.0:
-            sc = back_out(d / 0.25) * (1 + 0.08 * d)
-            a = 1 - max(0, (d - 0.75) / 0.25)
-            paste_scaled(base, count_img(num), W / 2, 330 + hook_im.height / 2 + 160, max(0.01, sc), max(0, a))
-    # bio line in the last 5 seconds
-    tb = dur - 5.0
-    if t >= tb:
-        a = ease_out((t - tb) / 0.3)
-        paste_scaled(base, bio_im, W / 2, 1430 + 20 * (1 - a), 1.0, a)
+    if t < t_rev:
+        base.alpha_composite(hook_im, (int(W / 2 - hook_im.width / 2), HOOK_TOP))
+        y = HOOK_TOP + hook_im.height - 6
+        if 0.8 < t < t_turn:
+            wi = small["wait"]
+            base.alpha_composite(wi, (int(W / 2 - wi.width / 2), y))
+        for i, num in enumerate(("3", "2", "1")):
+            t0 = t_turn - 3 + i
+            if t0 <= t < t0 + 1.0:
+                ci = small[num]
+                base.alpha_composite(ci, (int(W / 2 - ci.width / 2), y + small["wait"].height - 10))
+    else:
+        base.alpha_composite(q_im, (int(W / 2 - q_im.width / 2), HOOK_TOP + 30))
+        base.alpha_composite(bio_im, (int(W / 2 - bio_im.width / 2), int(BIO_Y - bio_im.height / 2)))
 
 
-def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=1):
+def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=1, question=None):
     dur = probe(clip)
     t_rev = detect_reveal(clip)
-    hook_im = tiktok_box_text(hook)
-    bio_im = line_img(BIO_TEXT, 46, (255, 255, 255), F_TT_X, 3)
+    hook_im = tiktok_classic_text(hook)
+    q_im = tiktok_classic_text(question or DEFAULT_Q)
+    bio_im = tiktok_classic_text(BIO_TEXT, 44, 1000)
+    small = {"wait": tiktok_classic_text("wait for it...", 44)}
+    for n in ("3", "2", "1"):
+        small[n] = tiktok_classic_text(n, 54)
     if still_t is not None:
         for n, f in enumerate(frames(clip, W, H)):
             if n / FPS >= still_t:
                 img = Image.fromarray(f).convert("RGBA")
-                overlay(img, n / FPS, hook_im, bio_im, t_rev, dur, seed)
+                overlay(img, n / FPS, hook_im, q_im, small, bio_im, t_rev, dur, seed)
                 img.convert("RGB").save(still_out)
                 return t_rev
         return t_rev
@@ -247,7 +254,7 @@ def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=
                            stdin=subprocess.PIPE)
     for n, f in enumerate(frames(clip, W, H)):
         img = Image.fromarray(f).convert("RGBA")
-        overlay(img, n / FPS, hook_im, bio_im, t_rev, dur, seed)
+        overlay(img, n / FPS, hook_im, q_im, small, bio_im, t_rev, dur, seed)
         enc.stdin.write(np.asarray(img.convert("RGB")).tobytes())
     enc.stdin.close()
     if enc.wait() != 0:
@@ -264,9 +271,11 @@ def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "make":
-        build(sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5]) if len(sys.argv) > 5 else 0.0)
+        build(sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5]) if len(sys.argv) > 5 else 0.0,
+              question=sys.argv[6] if len(sys.argv) > 6 else None)
     elif cmd == "still":
-        build(sys.argv[2], sys.argv[3], None, still_t=float(sys.argv[4]), still_out=sys.argv[5])
+        build(sys.argv[2], sys.argv[3], None, still_t=float(sys.argv[4]), still_out=sys.argv[5],
+              question=sys.argv[6] if len(sys.argv) > 6 else None)
     elif cmd == "pick":
         # choose the next clip (shuffle bag: every clip once before repeats, never the last one twice),
         # a hook not used in the last 4 posts, and a random start in the sound
@@ -280,11 +289,12 @@ if __name__ == "__main__":
         if used and len(pool) > 1 and used[-1] in pool:
             pool.remove(used[-1])
         hooks = json.load(open(os.path.join(ROOT, "arina", "hooks.json")))
+        hooks = [x if isinstance(x, dict) else {"hook": x, "question": DEFAULT_Q} for x in hooks]
         recent = [h["hook"] for h in hist[-4:]]
-        hpool = [x for x in hooks if x not in recent] or hooks
+        hpool = [x for x in hooks if x["hook"] not in recent] or hooks
         music_len = probe(MUSIC)
         n = 1 + max([int(h["name"].split("-")[1]) for h in hist] or [0])
-        print(json.dumps({"name": f"arina-{n:03d}", "clip": random.choice(pool), "hook": random.choice(hpool),
+        print(json.dumps({"name": f"arina-{n:03d}", "clip": random.choice(pool), **random.choice(hpool),
                           "music_offset": round(random.uniform(0, max(0, music_len - 12)), 1)}, ensure_ascii=False))
     elif cmd == "reveal":
         print(round(detect_reveal(sys.argv[2]), 2))

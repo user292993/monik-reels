@@ -1,10 +1,11 @@
 [
- "AI is taking over real talent... please stay for 10 seconds",
- "Everyone thinks it's AI. It's not. I painted this by hand.",
- "Real artists are being replaced by AI... just watch until the end",
- "Please don't scroll. A real human painted this.",
- "AI makes art in 2 seconds. I made this by hand, stroke by stroke.",
- "They say AI art is the future... but can it do this?",
- "Nobody sees real artists anymore... please wait for it",
- "No AI. No filters. Just me and a brush."
+ {"hook": "I got rejected from art school 6 times... 🥲", "question": "Do you think I deserve it?"},
+ {"hook": "AI is taking over real talent... please stay for 10 seconds 🥲", "question": "Could AI paint this?"},
+ {"hook": "Everyone thinks it's AI. It's not. I painted this by hand 😔", "question": "Would you have guessed it's real?"},
+ {"hook": "Real artists are being replaced by AI... just watch until the end 😔", "question": "Is real art still worth it?"},
+ {"hook": "Please don't scroll. A real human painted this 🙏", "question": "Do you think I deserve it?"},
+ {"hook": "AI makes art in 2 seconds. I made this by hand 🎨", "question": "Would you hang this on your wall?"},
+ {"hook": "They say AI art is the future... but can it do this? 🤔", "question": "So... can it?"},
+ {"hook": "Nobody sees real artists anymore... please wait for it 😢", "question": "Do you think I deserve it?"},
+ {"hook": "No AI. No filters. Just me and a brush 🖌️", "question": "What should I paint next?"}
 ]
