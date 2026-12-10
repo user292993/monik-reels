@@ -1,0 +1,22 @@
+{
+ "name": "core-006", "brand": "core", "voice": "am_michael", "pitch": 1.0, "speed": 1.25,
+ "caption": "Ten-year reunion. The guy who called him shorty is there. Ever been called shorty? Comment your height. Height Booster. Link in bio. #height #reunion #confidence #mensstyle #heightbooster",
+ "tiktok_title": "10-year reunion. His bully is there.",
+ "scenes": [
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "door", "lines": ["10-YEAR REUNION.", "HIS BULLY IS THERE."], "red": ["BULLY"],
+   "say": "Ten year reunion. The guy who called him shorty is there."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["EVER CALLED SHORTY?", "COMMENT YOUR HEIGHT."], "red": ["HEIGHT."],
+   "say": "Ever been called shorty? Comment your height."},
+  {"type": "neon", "set": "words", "red": ["front"],
+   "say": "Sam. Five foot six. Every school photo? Front row. Every time."},
+  {"type": "neon", "set": "crowd", "lit": 0.15, "lines": ["HE ALMOST", "STAYED HOME."], "red": ["HOME."], "pause": 0.5,
+   "say": "Bro almost stayed home. He didn't want to feel small again."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER.", "PLUS 7 CM."], "red": [], "drop": true,
+   "say": "So he put Height Booster insoles in his shoes. Hidden. Plus seven centimetres."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["EYE TO EYE.", "FIRST TIME EVER."], "red": ["EYE."],
+   "say": "At the door, the bully stopped. For the first time, they were eye to eye."},
+  {"type": "neon", "set": "words", "red": ["smiled."],
+   "say": "No cap. Nobody could tell. Sam just smiled."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole", "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

@@ -177,5 +177,53 @@
   "music_offset": 4.9,
   "length_s": 10.6,
   "emotion": "anger/sympathy"
+ },
+ {
+  "name": "monik-006",
+  "brand": "monik",
+  "posted": "2026-12-10T15:04+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 462454481,
+  "format": "curiosity hook (lightning hits your car) -> true answer (metal shell, not tires) -> risk drift (safe-looking vs scary) -> e-commerce",
+  "hook": "What happens if lightning hits your car while you're inside?",
+  "ask": "What scares you more? Starting, or never trying?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 38.8,
+  "style": "neon-motivation",
+  "music": "risk",
+  "emotion": "fear -> hope"
+ },
+ {
+  "name": "core-006",
+  "brand": "core",
+  "posted": "2026-12-10T14:59+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1ab02e619aa8b764fec186",
+  "format": "neon story (10-year reunion with the bully) + ask right after hook -> tall set +7 cm -> eye to eye",
+  "hook": "Ten year reunion. The guy who called him shorty is there.",
+  "ask": "Ever been called shorty? Comment your height.",
+  "cta": "link in bio",
+  "length_s": 27.6,
+  "style": "neon-story",
+  "emotion": "anger -> pride"
+ },
+ {
+  "name": "arina-003",
+  "brand": "arina",
+  "posted": "2026-12-10T14:59+01:00",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1ab03810743a008f04650a",
+  "clip": "painting-05.mp4",
+  "hook": "Nobody sees real artists anymore... please wait for it",
+  "music_offset": 35.2,
+  "length_s": 10.6,
+  "emotion": "sadness/sympathy"
  }
 ]

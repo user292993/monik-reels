@@ -1,0 +1,25 @@
+{
+ "name": "monik-006", "brand": "monik", "voice": "am_michael", "pitch": 1.0, "speed": 1.25, "music": "risk",
+ "caption": "What happens if lightning hits your car while you're inside? What scares you more: starting, or never trying? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #risk #mindset #physics",
+ "tiktok_title": "What if lightning hits your car?",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["WHAT IF LIGHTNING", "HITS YOUR CAR?"], "red": ["LIGHTNING"],
+   "say": "What happens if lightning hits your car while you're inside?"},
+  {"type": "neon", "set": "burst", "arrow": "NOT THE TIRES", "lines": ["THE RUBBER TIRES?", "THEY DON'T SAVE YOU."], "red": ["DON'T"],
+   "say": "Most people think the rubber tires save you. They don't."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["THE METAL SHELL", "SAVES YOU."], "red": ["METAL"],
+   "say": "The metal body carries it around you. Then into the ground. Hands off the metal. And never test this."},
+  {"type": "neon", "set": "words", "red": ["nothing."], "pause": 0.5,
+   "say": "Here's the crazy part. The scary-looking metal protected you. The safe-looking rubber did nothing."},
+  {"type": "neon", "set": "crowd", "lit": 0.85, "lines": ["\"SAFE\" 9 TO 5?", "\"SCARY\" OWN STORE?"], "red": ["SCARY\""],
+   "say": "Same with life, bro. A 9 to 5 looks safe. Your own store looks scary.", "say_tts": "Same with life, bro. A nine to five looks safe. Your own store looks scary."},
+  {"type": "neon", "set": "days", "from": 1, "to": 365, "label": "DAY", "lines": ["THE REAL RISK?", "NEVER TRYING."], "red": ["NEVER"],
+   "say": "But the real risk? Never trying at all. Year after year."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["LEARN FIRST.", "SMALLER RISK."], "red": ["SMALLER"], "drop": true,
+   "say": "Learning first makes the risk smaller. Products. Pages. Ads. Step by step."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["WHAT SCARES YOU MORE?", "STARTING OR NEVER?"], "red": ["NEVER?"],
+   "say": "Real talk. What scares you more? Starting, or never trying?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}
