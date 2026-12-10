@@ -525,7 +525,7 @@ def render_part(spec, outdir, f0, f1, path):
     frame, total, _ = build_video(spec, outdir)
     from lib import W, H, FPS
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-pix_fmt", "yuv420p", path + ".part.mp4"]
+           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-profile:v", "high", "-pix_fmt", "yuv420p", path + ".part.mp4"]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for n in range(f0, f1):
         p.stdin.write(frame(n / FPS).tobytes())
@@ -665,7 +665,7 @@ def make(spec_path, workers=2):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", vid], check=True)
     final = os.path.join(HERE, "out", name + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", os.path.join(outdir, "mix_n.wav"), "-map", "0:v",
-                    "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", final],
+                    "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final],
                    check=True)
     print("done", final, f"{total:.1f}s", os.path.getsize(final) // 1024 // 1024, "MB")
 

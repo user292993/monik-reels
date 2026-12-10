@@ -36,7 +36,7 @@ def probe(path):
 
 def frames(path, w, h, fps=FPS):
     """Yield RGB frames scaled/cropped to w x h."""
-    vf = f"fps={fps},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}"
+    vf = f"fps={fps},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},unsharp=5:5:0.5"
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                          stdout=subprocess.PIPE)
     n = w * h * 3
@@ -250,7 +250,7 @@ def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=
         return t_rev
     tmp = out + ".v.mp4"
     enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                            "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp],
+                            "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-profile:v", "high", "-pix_fmt", "yuv420p", tmp],
                            stdin=subprocess.PIPE)
     for n, f in enumerate(frames(clip, W, H)):
         img = Image.fromarray(f).convert("RGBA")
@@ -261,7 +261,7 @@ def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=
         sys.exit("encode failed")
     af = f"atrim=start={music_offset}:duration={dur},asetpts=PTS-STARTPTS,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.6)}:d=0.6,loudnorm=I=-14:TP=-1.5"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-i", MUSIC, "-filter_complex", f"[1:a]{af}[a]", "-map", "0:v",
-                    "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", "-movflags", "+faststart", out],
+                    "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", out],
                    check=True)
     os.remove(tmp)
     print(f"done {out} {dur:.1f}s reveal at {t_rev:.2f}s")

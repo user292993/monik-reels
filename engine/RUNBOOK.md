@@ -41,7 +41,7 @@ The owner wants videos that are easy to understand and told like a good storytel
 - Use words a 12-year-old knows. No jargon (no "ROAS", "conversion", "CTR", "funnel", "optimise"). If a technical idea is needed, say it plainly: "she changed the photos", not "she optimised the creatives".
 - Short sentences: at most about 12 words, one idea per sentence, one idea per scene.
 - Write it the way you'd tell a friend: "So she tried again." Avoid stiff phrases like "furthermore" or "it is important to".
-- The on-screen `lines` repeat the key words of the voiceover (max ~6 words per line), so people get it even with the sound off.
+- Top text (owner request 2026-12-10): the on-screen `lines` are KEYWORDS only, never full sentences: 1–3 words per line, max 2 lines (e.g. ["RED-HOT METAL", "ICE WATER?"], ["ZERO SALES"], ["+5 CM"]). The subtitles at the bottom already carry the full sentence.
 - Self-check: read every `say` line out loud in your head. If a sentence needs reading twice, rewrite it.
 
 **Storytelling**
@@ -122,7 +122,7 @@ Scene type `cartoon` with `set`:
 ### MONIK ACADEMY: energetic "neon" style (owner reference, 2026-12-09)
 Black background, spotlight, glowing white stick figures, red neon accents (Core: gold accent on the insoles), big words that pop in as they're spoken, a camera punch on every cut. Full example: `specs/sample-neon-monik.json`. Spec-level: `"music": "energetic"` (uses `music/energetic.mp3`, the owner's energetic sound) and `"speed": 1.18`.
 - Scene type `neon` with `set`: `words` (only the spoken words, big, appearing one by one), `spot` (spotlight + figure; `prop` desk/door/couch/calendar/start/none, `pose` stand/slump/walk), `ring` (glowing ring; `center` text or `count` [from, to]), `crowd` (grid of figures, `lit` share turns red, `note`), `days` (hourglasses + calendar counting `from`→`to`, `label`), `path` (figure walks to a star, `goal`, `note`), `burst` (noise lines fade, one arrow out, `arrow` label).
-- Every neon scene takes `lines` (1–2 short ALL CAPS lines; use the spoken key words so they pop in on time) and `red` (words in red neon). Subtitles (owner request 2026-12-10) now run at the bottom of every neon scene too, on a dark backing, so keep `say` sentences short.
+- Every neon scene takes `lines` (KEYWORDS only: 1–3 words per line, max 2 lines, ALL CAPS; use spoken key words so they pop in on time; a `words` scene may also go without `lines`) and `red` (words in red neon). Subtitles (owner request 2026-12-10) now run at the bottom of every neon scene too, on a dark backing, so keep `say` sentences short.
 - Short, punchy sentences, 8–9 scenes, ~25–30 s. Slang and "you and bro" fit this style well.
 - Ending: the ask (a neon `spot` scene), then the `cta`: "Learn e-commerce with MONIK Academy. Comment e-commerce for more information." (`say_tts`: "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.").
 - Check three frames: hook (t=0.3), one middle scene, and the ask.
@@ -187,9 +187,11 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 
 ## 5. Post
 
-- MONIK ACADEMY: Metricool createScheduledPost, blogId `8690898`, date = now + 3 minutes (Europe/Berlin), providers tiktok + instagram, media [link], autoPublish true. `tiktokData`: privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, isAigc true, title (required, short). `instagramData`: type REEL, showReelOnFeed true, isAiGenerated true.
-- Core Confidence: Buffer upload_asset (organization `6b186cd31b3f709fe6783e79`, the link), then create_post channel `6b1871715ead0a865d60511b`, schedulingType automatic, mode shareNow, assets [{video:{id}}], metadata tiktok {isAiGenerated: true, title}.
+- MONIK ACADEMY: Metricool createScheduledPost, blogId `8690898`, date = now + 3 minutes (Europe/Berlin), providers tiktok + instagram, media [link], autoPublish true. `tiktokData`: privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand false, commercialContentThirdParty false, isAigc false, title (required, short). `instagramData`: type REEL, showReelOnFeed true, isAiGenerated false.
+- Core Confidence: Buffer upload_asset (organization `6b186cd31b3f709fe6783e79`, the link), then create_post channel `6b1871715ead0a865d60511b`, schedulingType automatic, mode shareNow, assets [{video:{id}}], metadata tiktok {isAiGenerated: false, isBrandOrganic: false, isBrandedContent: false, title}.
 - Captions: one-line hook + CTA + 4–5 relevant hashtags.
+- Labels (owner request 2026-12-10): never mark posts as AI-generated and never as an ad / promotional / branded content, on any account or tool (Metricool isAigc/isAiGenerated false, commercialContent* false; Buffer isAiGenerated/isBrandOrganic/isBrandedContent false). The owner sets these himself when needed.
+- Quality (owner request 2026-12-10): videos are encoded at high quality (CRF 17/16, preset medium, 192k audio); don't lower it. Arina's clips in `arina/clips/` are only 480x848, which limits her quality; replace them with her full-resolution originals (1080x1920) when she provides them.
 
 ## 6. Record and report
 
@@ -209,8 +211,8 @@ A third account. No voiceover, no AI story: her own clips with a hook caption, e
 - Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, question, music_offset (every clip once before repeats, hook not used in the last 4 posts).
 - Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset> "<question>"` (~20 s). Check one frame before and one after the reveal (`ffmpeg -ss` on the output).
 - Publish it on the `media` branch together with the other videos of this run (step 4), then post:
-  - Buffer: upload_asset + create_post (schedulingType automatic, mode shareNow), metadata tiktok {title: short version of the hook}. Don't set isAiGenerated (it's her real video).
-  - Metricool: createScheduledPost, provider tiktok, tiktokData {privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, title}.
+  - Buffer: upload_asset + create_post (schedulingType automatic, mode shareNow), metadata tiktok {title: short version of the hook, isAiGenerated: false, isBrandOrganic: false, isBrandedContent: false}.
+  - Metricool: createScheduledPost, provider tiktok, tiktokData {privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand false, isAigc false, title}.
   - Post caption: the hook + the question + "#art #painting #oilpainting #artist #realart #noai". Log `question` in history.json.
 - Record in `history.json`: name, brand "arina", posted, where, post id, clip, hook, music_offset.
 - New clips: put more of her videos in `arina/clips/` (same format: back of the canvas, then she turns it); hooks live in `arina/hooks.json`.
