@@ -1,11 +1,11 @@
 [
- {"hook": "I got rejected from art school 6 times... 🥲", "question": "Do you think I deserve it?"},
- {"hook": "AI is taking over real talent... please stay for 10 seconds 🥲", "question": "Could AI paint this?"},
- {"hook": "Everyone thinks it's AI. It's not. I painted this by hand 😔", "question": "Would you have guessed it's real?"},
- {"hook": "Real artists are being replaced by AI... just watch until the end 😔", "question": "Is real art still worth it?"},
- {"hook": "Please don't scroll. A real human painted this 🙏", "question": "Do you think I deserve it?"},
- {"hook": "AI makes art in 2 seconds. I made this by hand 🎨", "question": "Would you hang this on your wall?"},
- {"hook": "They say AI art is the future... but can it do this? 🤔", "question": "So... can it?"},
- {"hook": "Nobody sees real artists anymore... please wait for it 😢", "question": "Do you think I deserve it?"},
- {"hook": "No AI. No filters. Just me and a brush 🖌️", "question": "What should I paint next?"}
+ {"hook": "People scroll past real art now because they think it's AI 😔", "question": "Be honest: did you think this was AI?", "emotion": "sadness"},
+ {"hook": "AI copies artists' work in seconds. I painted this by hand 😤", "question": "Should AI be allowed to copy real artists?", "emotion": "anger"},
+ {"hook": "If you think AI can replace painters, watch this 😤", "question": "Still think AI can replace this?", "emotion": "anger"},
+ {"hook": "AI art gets millions of views. Real painters get silence 😢", "question": "When did you last support a real artist?", "emotion": "sadness"},
+ {"hook": "Everyone says \"just use AI\". This is why I still paint by hand 🥲", "question": "Would you rather own this or an AI print?", "emotion": "sympathy"},
+ {"hook": "Every brushstroke here is mine. No AI. No filter 🖌️", "question": "Can you feel the difference from AI?", "emotion": "pride"},
+ {"hook": "AI can make a picture. It can't make this 🎨", "question": "Can you see what AI could never fake?", "emotion": "pride"},
+ {"hook": "Most people will scroll past this. The ones who stay get it 🥲", "question": "You stayed. What do you feel looking at it?", "emotion": "sympathy"},
+ {"hook": "Real artists are losing work to AI. I refuse to stop 😤", "question": "Is a hand-painted original worth more than AI?", "emotion": "anger"}
 ]

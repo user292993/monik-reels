@@ -2,7 +2,7 @@
 Takes one of her clips (she holds a canvas back-to-camera, then turns it around), adds:
   - (owner example 2026-12-10, matched 1:1) TikTok classic text: white TikTok Sans with a thin dark outline, no box,
     centred near the top. The hook (open loop) stays until the painting is turned; then the same spot shows the
-    question (new loop for the comments), e.g. "Do you think I deserve it?",
+    question (new loop for the comments), e.g. "Be honest: did you think this was AI?",
   - "wait for it..." and a small static 3-2-1 (no animation) under the hook, ending as she starts turning the canvas,
   - "Link for paintings and prints in bio ✨" low on the screen from the reveal on,
   - iPhone (Apple) emoji only, from models/emoji (setup.sh),
@@ -24,7 +24,7 @@ F_TT_X = os.path.join(HERE, "fonts", "TikTokSans-ExtraBold.woff")
 F_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 MUSIC = os.path.join(ROOT, "arina", "sound.mp3")
 BIO_TEXT = "Link for paintings and prints in bio ✨"
-DEFAULT_Q = "Do you think I deserve it?"
+DEFAULT_Q = "Be honest: did you think this was AI?"
 EMOJI_DIR = os.path.join(HERE, "models", "emoji")
 
 
