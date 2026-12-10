@@ -197,7 +197,7 @@ _cc = {}
 
 def count_img(num):
     if num not in _cc:
-        _cc[num] = line_img(num, 300, (255, 255, 255), F_TT_X, 14)
+        _cc[num] = line_img(num, 84, (255, 255, 255), F_TT_X, 4)
     return _cc[num]
 
 
@@ -220,7 +220,7 @@ def overlay(base, t, hook_im, bio_im, t_rev, dur, seed):
         if 0 <= d < 1.0:
             sc = back_out(d / 0.25) * (1 + 0.08 * d)
             a = 1 - max(0, (d - 0.75) / 0.25)
-            paste_scaled(base, count_img(num), W / 2, 960, max(0.01, sc), max(0, a))
+            paste_scaled(base, count_img(num), W / 2, 330 + hook_im.height / 2 + 160, max(0.01, sc), max(0, a))
     # bio line in the last 5 seconds
     tb = dur - 5.0
     if t >= tb:
@@ -232,7 +232,7 @@ def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=
     dur = probe(clip)
     t_rev = detect_reveal(clip)
     hook_im = tiktok_box_text(hook)
-    bio_im = line_img(BIO_TEXT, 40, (255, 255, 255), F_TT, 5)
+    bio_im = line_img(BIO_TEXT, 46, (255, 255, 255), F_TT_X, 3)
     if still_t is not None:
         for n, f in enumerate(frames(clip, W, H)):
             if n / FPS >= still_t:

@@ -31,7 +31,8 @@ Scene types:
 - `ask`: an engagement question card ("COMMENT BELOW" + speech bubble). `lines` (the question, ALL CAPS, 1–2 short lines), `say`.
 - `cta`: MONIK: `keyword` "E-COMMERCE" (comment box). Core: `"mode": "bio"`, `lines` ["HEIGHT BOOSTER", "LINK IN BIO"], `icon` "insole".
 - Every scene needs `say` (the voiceover). Optional: `say_tts` (pronunciation variant), `hl` / `hl_red` (caption words to colour), `drop: true` on the turning-point scene (music drop), `pause`.
-- Voice (owner request 2026-12-09, both brands): deep, masculine storyteller with energy, not relaxed: `"voice": "am_onyx", "speed": 1.15, "pitch": 0.92` (pitch < 1 = deeper). Aim for 20–30 seconds, 6–9 scenes. The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
+- Voice (owner request 2026-12-10, replaces the deep voice): a normal male voice, a bit faster: `"voice": "am_michael", "speed": 1.25, "pitch": 1.0` on every MONIK and Core spec (also in neon videos; ignore older `"speed": 1.18`).
+- Sentences: end every sentence with . ? or ! inside `say`. The engine voices each sentence on its own with a short breath between, so "Only 1 in 7 men is 6 feet tall. Are you? Comment your height." is read as three sentences. Never write a run-on like "1 in 7 men is 6 feet tall are you comment your height". Aim for 20–30 seconds, 6–9 scenes. The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
 
 ### Storytelling, easy language and the hook (both brands, every video; the owner's top priority)
 The owner wants videos that are easy to understand and told like a good storyteller, with a strong hook. Check every spec against this before rendering.
@@ -107,7 +108,7 @@ Scene type `cartoon` with `set`:
 ### MONIK ACADEMY: energetic "neon" style (owner reference, 2026-12-09)
 Black background, spotlight, glowing white stick figures, red neon accents (Core: gold accent on the insoles), big words that pop in as they're spoken, a camera punch on every cut. Full example: `specs/sample-neon-monik.json`. Spec-level: `"music": "energetic"` (uses `music/energetic.mp3`, the owner's energetic sound) and `"speed": 1.18`.
 - Scene type `neon` with `set`: `words` (only the spoken words, big, appearing one by one), `spot` (spotlight + figure; `prop` desk/door/couch/calendar/start/none, `pose` stand/slump/walk), `ring` (glowing ring; `center` text or `count` [from, to]), `crowd` (grid of figures, `lit` share turns red, `note`), `days` (hourglasses + calendar counting `from`→`to`, `label`), `path` (figure walks to a star, `goal`, `note`), `burst` (noise lines fade, one arrow out, `arrow` label).
-- Every neon scene takes `lines` (1–2 short ALL CAPS lines; use the spoken key words so they pop in on time) and `red` (words in red neon). Neon scenes have no bottom captions; the `lines` are the text, so they must carry the meaning with the sound off.
+- Every neon scene takes `lines` (1–2 short ALL CAPS lines; use the spoken key words so they pop in on time) and `red` (words in red neon). Subtitles (owner request 2026-12-10) now run at the bottom of every neon scene too, on a dark backing, so keep `say` sentences short.
 - Short, punchy sentences, 8–9 scenes, ~25–30 s. Slang and "you and bro" fit this style well.
 - Ending: the ask (a neon `spot` scene), then the `cta`: "Learn e-commerce with MONIK Academy. Comment e-commerce for more information." (`say_tts`: "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.").
 - Check three frames: hook (t=0.3), one middle scene, and the ask.
@@ -119,6 +120,13 @@ Since 2026-12-10 everything is neon, so only rotate styles 2 and 3 (style 1 is r
 3. `neon-motivation`: energetic neon direct talk to the viewer, like the reference ("What actually hurts is knowing exactly what to do and still doing the opposite."), with figures, rings and calendars as the visuals, ending on e-commerce.
 For Core, rotate `neon-story` (an awkward moment, then the fix) and `neon-fact` (a true surprising fact, then the fix) the same way. Until each style has 3 posts, pick the style with the fewest posts. After that, compare views, average watch time, comments and shares per style in learnings.md, and make the leading style 2 of every 3 MONIK videos, still rotating the others.
 
+### MONIK ACADEMY hooks: curiosity first (owner request 2026-12-10)
+Start MONIK videos with a "what happens if…" curiosity question, then slowly drift to risk, and from risk to e-commerce. The owner's hook list (use them, and write new ones in the same spirit):
+- What happens if you shoot a bullet into a curved pipe pointing straight at you? / What happens if you hit a pressurized tank with a hammer? / What happens when red-hot metal touches ice-cold water? / Can ordinary glass actually stop a bullet? / What happens if you drop molten metal into water? / What happens if a giant balloon suddenly explodes next to you? / What happens when metal gets caught in an industrial shredder? / What happens if lightning strikes a car while you're inside?
+- Mind-blowing physics: What happens if you drop a coin from the tallest building in the world? / Can water actually cut through solid metal? / What happens when you drop a basketball onto a trampoline from extreme heights? / Why can a bullet ricochet in a completely unexpected direction? / What happens when two extremely powerful magnets collide? / Can a single sheet of paper hold the weight of a human? / What happens when a wheel spins faster than it was designed to?
+- Extreme situations: What happens if glass breaks underwater? / Could you survive inside a car that's rolling over? / What happens if you step onto thin ice above a strong current? / Why is standing next to a tensioned cable so dangerous? / What happens when you get too close to a gas explosion? / What happens if you touch a wire that looks completely harmless? / Could an elevator actually fall if one of its cables snaps?
+Structure (25–35 s): 1) the question as the hook (spoken + on screen). 2) Answer it in 2–3 short, TRUE sentences; check the answer with a web search before writing, and never say anything a viewer could get hurt copying (frame dangerous ones as "never try this"). The answer must be given, or viewers feel tricked. 3) The drift: what the answer teaches about risk ("The danger isn't where you look. It's what you don't see coming." / "Most people never take the risk at all."). 4) Bridge to e-commerce: the risk of starting your own online store vs. the bigger risk of never trying; learning first makes the risk smaller. 5) `ask`, then `cta` ("Comment e-commerce for more information"). Use neon scenes (`ring`, `burst`, `spot`, `path`, `words`) as visuals. Don't reuse a hook used in the last 10 posts; log it in history.json.
+
 ### MONIK ACADEMY rules
 - Story formats the owner wants: underdog stories (laughed at / doubted, fails at first, keeps learning, finally succeeds and e.g. arrives at the reunion in a dream car), and "then vs now" stories (two years ago working at a fast-food job, today waking up to orders / on a yacht).
 - Always clearly fictional: a "he/she/POV/imagine" story, never presented as a real student, real customer or the owner's own result. Caption ends with "(Fictional story. Results vary.)".
@@ -126,6 +134,15 @@ For Core, rotate `neon-story` (an awkward moment, then the fix) and `neon-fact` 
 - No real brand names (say "dream car", not a brand). No real people.
 - Ending always: "Comment e-commerce for more information." (`say_tts`: "Comment, e-commerce, for more information.") Do not mention the website or price.
 - Mix in other formats too when learnings suggest it (e.g. a surprising marketing-psychology fact).
+
+### Core Confidence: a real story, not a before/after (owner request 2026-12-10)
+"Max was 5'5, got insoles, now he's tall" has no sense and nobody watches it. Every Core video needs a small story with stakes:
+- A concrete situation that matters to him (his sister's wedding photos, a first date with someone he really likes, a job interview, a reunion with the guy who bullied him, meeting her parents).
+- A problem with a consequence he's afraid of (he'll be the shortest in the photo again, she'll see him in flat shoes, the ex will be there).
+- One moment of tension or a twist (the cousin says "stand in front", she says "you seem different today", the bully looks up at him for the first time).
+- The fix comes in as part of the story, not as an ad: the insoles are what he changed, in one or two sentences.
+- A payoff that answers the hook and a feeling at the end (relief, pride, a small win). Then the `ask`, then the `cta`.
+- The viewer must be able to retell it in one sentence ("Leo was always in the back of every photo, until his sister's wedding"). If you can't, rewrite.
 
 ### Core Confidence rules
 - Hook with an interesting, TRUE fact or relatable moment (height, posture, confidence, first impressions, style tricks). If unsure a fact is true, don't use it; check with a quick web search when needed.
@@ -171,7 +188,7 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 A third account. No voiceover, no AI story: her own clips with a hook caption, emoji and her sound.
 - Skip if her most recent post in `history.json` (brand "arina") is less than 4 hours old.
 - Channel: Buffer TikTok channel `6b1998175ead0a865d71599b` (arinaserzante), organization `6b186cd31b3f709fe6783e79`.
-- Look (owner request 2026-12-09): the heading (hook) at the top, "wait for it..." under it, and a big 3-2-1 countdown that ends as she starts turning the painting. No floating emoji or emoji burst. Don't put emoji in the heading.
+- Look (owner request 2026-12-09): the heading (hook) at the top, "wait for it..." under it, and a SMALL 3-2-1 countdown under it (owner request 2026-12-10) that ends as she starts turning the painting. The bio line is white with a black outline on each letter. No floating emoji or emoji burst. Don't put emoji in the heading.
 - Hooks must make viewers feel something, e.g. anger that AI is replacing real artists and sympathy for her: "AI is taking over real talent... please stay for 10 seconds". Keep them honest: the paintings are really hers, painted by hand; never invent facts (how long it took, view counts, events). Add new ones to `arina/hooks.json` in the same tone.
 - Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, music_offset (every clip once before repeats, hook not used in the last 4 posts).
 - Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset>` (~20 s). Check one frame: `python3 arina.py still ../arina/clips/<clip> "<hook>" 0.5 /tmp/<name>_0.png`.

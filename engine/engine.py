@@ -84,15 +84,33 @@ def prep(spec, outdir):
     import soundfile as sf
     from kokoro_onnx import Kokoro
     k = Kokoro(os.path.join(MODEL_DIR, "kokoro-v1.0.onnx"), os.path.join(MODEL_DIR, "voices-v1.0.bin"))
-    voice, speed = spec.get("voice", "am_onyx"), spec.get("speed", 1.15)
+    voice, speed = "am_michael", 1.25  # owner request 2026-12-10: normal voice, a bit faster
     sr, t, track, scenes = 24000, 0.0, [], []
+    split = lambda txt: [p for p in re.split(r"(?<=[.!?])\s+", txt.strip()) if p]
     for i, sc in enumerate(spec["scenes"]):
         show = sc.get("show", sc["say"])
-        x, sr = k.create(sc.get("say_tts", sc["say"]), voice=voice, speed=speed, lang="en-us")
-        x = _trim(np.asarray(x, np.float32), sr)
-        x = _pitch(x, sr, spec.get("pitch", 1.0))
+        say = sc.get("say_tts", sc["say"])
+        # each sentence is voiced on its own, with a short breath between, so sentences never run together
+        s_say, s_show = split(say), split(show)
+        if len(s_say) != len(s_show):
+            s_say, s_show = [say], [show]
+        pieces, ws, off = [], [], 0.0
+        for j, (ps, pw) in enumerate(zip(s_say, s_show)):
+            x, sr = k.create(ps, voice=voice, speed=speed, lang="en-us")
+            x = _trim(np.asarray(x, np.float32), sr)
+            x = _pitch(x, sr, 1.0)  # normal pitch (owner request 2026-12-10)
+            for w in _word_times(pw, ps, x, sr):
+                w["t0"] += off
+                w["t1"] += off
+                ws.append(w)
+            pieces.append(x)
+            off += len(x) / sr
+            if j < len(s_say) - 1:
+                gap = 0.3 if ps.endswith("?") else 0.22
+                pieces.append(np.zeros(int(gap * sr), np.float32))
+                off += gap
+        x = np.concatenate(pieces)
         d = len(x) / sr
-        ws = _word_times(show, sc.get("say_tts", sc["say"]), x, sr)
         for w in ws:
             w["t0"] = round(w["t0"] + t, 3)
             w["t1"] = round(w["t1"] + t, 3)
@@ -133,8 +151,10 @@ def build_video(spec, outdir):
         m.update({w: RED for w in sc.get("hl_red", [])})
         hl[i] = m
     hide = [(tl["lines"][i]["t0"] - 0.03, tl["lines"][i]["t1"] + 0.2) for i, sc in enumerate(spec["scenes"])
-            if sc.get("no_captions") or sc["type"] in ("cta", "neon")]
+            if sc.get("no_captions") or sc["type"] == "cta"]
     cap = Captions(TL, hl, hide)
+    if NEON:
+        cap.box, cap.y = True, 1440
     SC = []
     for i, sc in enumerate(spec["scenes"]):
         L = tl["lines"][i]

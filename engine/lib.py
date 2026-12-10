@@ -684,7 +684,13 @@ class Captions:
                 im = self.img(i, size)
                 if im.width > CAP_MAXW:
                     im = self.img(i, int(size * CAP_MAXW / im.width))
-                paste(img, im, W / 2 - 30, CAP_Y)
+                y = getattr(self, "y", CAP_Y)
+                if getattr(self, "box", False):
+                    pad_x, pad_y = 30, 16
+                    bg = Image.new("RGBA", (im.width + 2 * pad_x, im.height + 2 * pad_y), (0, 0, 0, 0))
+                    rrect(ImageDraw.Draw(bg), (0, 0, bg.width - 1, bg.height - 1), 26, fill=(0, 0, 0, 175))
+                    paste(img, bg, W / 2 - 30, y)
+                paste(img, im, W / 2 - 30, y)
                 return
 
 
