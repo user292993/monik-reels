@@ -129,5 +129,53 @@
   "ask": "Happened to you? Comment your height.",
   "cta": "link in bio",
   "length_s": 19.7
+ },
+ {
+  "name": "monik-005",
+  "brand": "monik",
+  "posted": "2026-12-10T06:50+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 461909978,
+  "format": "neon underdog story (dad: get a real job -> zero sales -> learns nightly -> first real order)",
+  "hook": "His dad said: get a real job. Max said nothing.",
+  "ask": "Would you have laughed at Max?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 32.4,
+  "style": "neon-story",
+  "music": "energetic",
+  "emotion": "anger"
+ },
+ {
+  "name": "core-005",
+  "brand": "core",
+  "posted": "2026-12-10T06:45+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1a3c84daef79825d7e79b5",
+  "format": "neon fact (1 in 7 US men is 6 ft) + ask right after hook + wedding-photo moment -> tall set",
+  "hook": "Only one in seven American men is six feet tall.",
+  "ask": "Are you? Comment your height.",
+  "cta": "link in bio",
+  "length_s": 23.2,
+  "style": "neon-fact",
+  "emotion": "embarrassment"
+ },
+ {
+  "name": "arina-002",
+  "brand": "arina",
+  "posted": "2026-12-10T06:45+01:00",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1a3c8e263843d08b42a8ce",
+  "clip": "painting-04.mp4",
+  "hook": "AI is taking over real talent... please stay for 10 seconds",
+  "music_offset": 4.9,
+  "length_s": 10.6,
+  "emotion": "anger/sympathy"
  }
 ]

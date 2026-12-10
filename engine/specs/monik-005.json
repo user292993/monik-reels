@@ -1,0 +1,24 @@
+{
+ "name": "monik-005", "brand": "monik", "voice": "am_onyx", "pitch": 0.92, "speed": 1.15, "music": "energetic",
+ "caption": "\"Get a real job.\" Max said nothing. Would you have laughed at Max? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #motivation #bro #mindset",
+ "tiktok_title": "\"Get a real job.\" Max said nothing.",
+ "scenes": [
+  {"type": "neon", "set": "spot", "prop": "desk", "pose": "slump", "lines": ["\"GET A REAL JOB.\"", "MAX SAID NOTHING."], "red": ["JOB.\""],
+   "say": "His dad said: get a real job. Max said nothing."},
+  {"type": "neon", "set": "words", "red": ["you"], "say": "Max is made up. But maybe you know him."},
+  {"type": "neon", "set": "crowd", "lit": 0.15, "lines": ["EVERYONE'S IN CLASS.", "MAX AND BRO? BUILDING."], "red": ["BUILDING."],
+   "say": "Everyone's in class. Max and bro? Building a store."},
+  {"type": "neon", "set": "ring", "center": "0", "lines": ["FIRST MONTH:", "ZERO SALES."], "red": ["ZERO"], "pause": 0.5,
+   "say": "First month? Zero sales. His dad just shook his head."},
+  {"type": "neon", "set": "days", "from": 1, "to": 100, "label": "DAY", "lines": ["EVERY NIGHT.", "ONE NEW SKILL."], "red": ["SKILL."], "drop": true,
+   "say": "So every night, he learned one thing. Products. Pages. Ads."},
+  {"type": "neon", "set": "burst", "arrow": "E-COMMERCE", "lines": ["UNIVERSITY", "VS E-COMMERCE"], "red": ["E-COMMERCE"],
+   "say": "Bro's take? University doesn't bring as much as e-commerce."},
+  {"type": "neon", "set": "path", "goal": "HIS OWN STORE", "lines": ["ONE MORNING:", "A REAL ORDER."], "red": ["ORDER."],
+   "say": "Then one morning, his phone buzzed. A real order. Nobody's laughing now."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["WOULD YOU HAVE", "LAUGHED AT MAX?"], "red": ["LAUGHED"],
+   "say": "Real talk. Would you have laughed at Max?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

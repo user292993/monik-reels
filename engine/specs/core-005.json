@@ -1,0 +1,19 @@
+{
+ "name": "core-005", "brand": "core", "voice": "am_onyx", "pitch": 0.92, "speed": 1.15,
+ "caption": "Only 1 in 7 American men is 6 feet tall. Are you? Comment your height. Height Booster. Link in bio. #height #6feet #confidence #mensstyle #heightbooster",
+ "tiktok_title": "Only 1 in 7 men is 6 feet tall.",
+ "scenes": [
+  {"type": "neon", "set": "crowd", "lit": 0.14, "lines": ["ONLY 1 IN 7 MEN", "IS 6 FEET TALL."], "red": ["6", "FEET"],
+   "say": "Only one in seven American men is six feet tall."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["ARE YOU?", "COMMENT YOUR HEIGHT."], "red": ["HEIGHT."],
+   "say": "Are you? Comment your height."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "none", "lines": ["WEDDING PHOTO.", "\"BRO, STAND IN FRONT.\""], "red": ["FRONT.\""], "pause": 0.4,
+   "say": "Wedding photo. His cousin says: bro, stand in front."},
+  {"type": "neon", "set": "words", "red": ["shortest"], "say": "Leo. Five foot eight. The shortest one. Again."},
+  {"type": "neon", "set": "tall", "cm": 5, "lines": ["HEIGHT BOOSTER.", "PLUS 5 CM."], "red": [], "drop": true,
+   "say": "So next time? Height Booster insoles. Hidden in his shoes. Plus five centimetres."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["NO CAP.", "NOBODY COULD TELL."], "red": ["TELL."],
+   "say": "No cap, nobody could tell. He just stood there. Relaxed."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole", "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
