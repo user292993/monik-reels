@@ -802,7 +802,7 @@ def course_cards(img, t, t0, highlight, y0=530, title="My course"):
 def render(frame_fn, total, f0, f1, out):
     tmp = out[:-4] + ".part.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp]
+           "-i", "-"] + venc_args(17) + ["-r", str(FPS), tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for n in range(f0, f1):
         p.stdin.write(frame_fn(n / FPS).tobytes())
@@ -854,3 +854,22 @@ def mini_roller(d, cx, cy, s, tilt=0):
     for k in range(4):
         yy = cy - rh / 2 + rh * (0.2 + 0.2 * k)
         d.line([(cx - rw * 0.38, yy), (cx + rw * 0.38, yy)], fill=(210, 210, 220), width=max(1, int(s * 0.02)))
+
+
+# ---------------------------------------------------------------- encoder (owner request 2026-12-11: upload quality)
+# One place for every video encode. Rules:
+# - RGB -> YUV with the BT.709 matrix and tagged BT.709 / TV range, so TikTok/Instagram/Metricool/Buffer don't guess
+#   colours (untagged files can come out washed out or with blotchy dark gradients after their re-encode).
+# - Accurate rounding + full chroma interpolation in the RGB->YUV step, and aq-mode 3, against banding in dark neon glows.
+# - ~10 Mbps cap (TikTok/Instagram recommend roughly 5-10 Mbps for 1080x1920): higher bitrates don't survive their
+#   re-encode anyway and only make the upload tools transcode or reject large files.
+# - Fixed 2 s GOP, closed, H.264 High@4.1, yuv420p, 30 fps.
+def venc_args(crf=17, maxrate="10M", tune=None):
+    a = ["-vf", "scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int+full_chroma_inp,format=yuv420p",
+         "-c:v", "libx264", "-preset", "slow", "-crf", str(crf), "-maxrate", maxrate, "-bufsize", "20M",
+         "-profile:v", "high", "-level:v", "4.1", "-pix_fmt", "yuv420p",
+         "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-x264-params", "aq-mode=3",
+         "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
+    if tune:
+        a[a.index("-profile:v"):a.index("-profile:v")] = ["-tune", tune]
+    return a

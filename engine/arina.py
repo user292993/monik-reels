@@ -14,6 +14,7 @@ Usage:
 """
 import math, os, random, subprocess, sys
 import numpy as np
+from lib import venc_args
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -34,9 +35,21 @@ def probe(path):
     return float(out.strip())
 
 
+def probe_height(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=height",
+                        "-of", "csv=p=0", path], capture_output=True, text=True)
+    try:
+        return int(r.stdout.strip().split()[0])
+    except Exception:
+        return 1920
+
+
 def frames(path, w, h, fps=FPS):
     """Yield RGB frames scaled/cropped to w x h."""
     vf = f"fps={fps},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},unsharp=5:5:0.5"
+    if probe_height(path) < h * 0.75:  # low-res source (e.g. 480x848): remove compression blocks first, then upscale
+        vf = (f"fps={fps},hqdn3d=1.5:1.5:4:4,scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos+accurate_rnd,"
+              f"crop={w}:{h},cas=0.45")
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                          stdout=subprocess.PIPE)
     n = w * h * 3
@@ -250,7 +263,7 @@ def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=
         return t_rev
     tmp = out + ".v.mp4"
     enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                            "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-profile:v", "high", "-pix_fmt", "yuv420p", tmp],
+                            "-i", "-"] + venc_args(16, tune="film") + [tmp],
                            stdin=subprocess.PIPE)
     for n, f in enumerate(frames(clip, W, H)):
         img = Image.fromarray(f).convert("RGBA")
@@ -261,7 +274,7 @@ def build(clip, hook, out, music_offset=0.0, still_t=None, still_out=None, seed=
         sys.exit("encode failed")
     af = f"atrim=start={music_offset}:duration={dur},asetpts=PTS-STARTPTS,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.6)}:d=0.6,loudnorm=I=-14:TP=-1.5"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-i", MUSIC, "-filter_complex", f"[1:a]{af}[a]", "-map", "0:v",
-                    "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", out],
+                    "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out],
                    check=True)
     os.remove(tmp)
     print(f"done {out} {dur:.1f}s reveal at {t_rev:.2f}s")
