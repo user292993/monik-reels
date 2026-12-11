@@ -1,0 +1,123 @@
+{
+ "name": "monik-008",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "risk",
+ "caption": "Drop a coin from the tallest building. What happens? What's your coin: the fear that stops you? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #risk #mindset #physics",
+ "tiktok_title": "Drop a coin from the tallest building?",
+ "scenes": [
+  {
+   "type": "neon",
+   "set": "ring",
+   "center": "?",
+   "lines": [
+    "COIN DROP",
+    "TALLEST BUILDING"
+   ],
+   "red": [
+    "COIN"
+   ],
+   "say": "Drop a coin from the tallest building. What happens?"
+  },
+  {
+   "type": "neon",
+   "set": "burst",
+   "arrow": "MYTH",
+   "lines": [
+    "DEADLY?",
+    "NOPE."
+   ],
+   "red": [
+    "NOPE."
+   ],
+   "say": "Everyone thinks it could kill someone. It can't."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "stand",
+   "prop": "none",
+   "lines": [
+    "AIR SLOWS IT",
+    "IT STINGS"
+   ],
+   "red": [
+    "STINGS"
+   ],
+   "say": "The air slows it down. It would just sting. Still, never try it."
+  },
+  {
+   "type": "neon",
+   "set": "words",
+   "red": [
+    "fear"
+   ],
+   "pause": 0.5,
+   "say": "The crazy part? The fear was bigger than the coin."
+  },
+  {
+   "type": "neon",
+   "set": "crowd",
+   "lit": 0.85,
+   "lines": [
+    "SCARED",
+    "TO START"
+   ],
+   "red": [
+    "SCARED"
+   ],
+   "say": "Same with you and bro. Scared to start a store. Scared they'll laugh."
+  },
+  {
+   "type": "neon",
+   "set": "days",
+   "from": 1,
+   "to": 365,
+   "label": "DAY",
+   "lines": [
+    "STILL",
+    "WAITING"
+   ],
+   "red": [
+    "WAITING"
+   ],
+   "say": "So you wait. No cap, that hurts more than any flop."
+  },
+  {
+   "type": "neon",
+   "set": "path",
+   "goal": "YOUR OWN STORE",
+   "lines": [
+    "LEARN FIRST",
+    "FEAR SHRINKS"
+   ],
+   "red": [
+    "SHRINKS"
+   ],
+   "drop": true,
+   "say": "Learn first, and the fear gets small. Step by step."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "stand",
+   "lines": [
+    "YOUR COIN?",
+    "COMMENT"
+   ],
+   "red": [
+    "COIN?"
+   ],
+   "say": "What's your coin? The fear that stops you?"
+  },
+  {
+   "type": "cta",
+   "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.",
+   "keyword": "E-COMMERCE",
+   "pause": 0.1
+  }
+ ]
+}

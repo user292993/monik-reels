@@ -1,0 +1,122 @@
+{
+ "name": "core-008",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Part 2: the formula said 5'10. Leo is 5'7. Then came his sister's wedding photo. Beat your formula or missed it? Comment your number. Height Booster. Link in bio. #height #heightformula #confidence #mensstyle #heightbooster",
+ "tiktok_title": "Part 2: the formula lied to Leo",
+ "scenes": [
+  {
+   "type": "neon",
+   "set": "ring",
+   "center": "5'10?",
+   "lines": [
+    "FORMULA: 5'10",
+    "LEO: 5'7"
+   ],
+   "red": [
+    "5'7"
+   ],
+   "say": "Part two. The formula said five ten. Leo is five seven."
+  },
+  {
+   "type": "neon",
+   "set": "words",
+   "red": [
+    "three"
+   ],
+   "say": "Three inches short. In every photo."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "slump",
+   "prop": "none",
+   "lines": [
+    "SISTER'S",
+    "WEDDING"
+   ],
+   "red": [
+    "WEDDING"
+   ],
+   "say": "Then, his sister's wedding. The big family photo."
+  },
+  {
+   "type": "neon",
+   "set": "crowd",
+   "lit": 0.15,
+   "lines": [
+    "\"STAND IN",
+    "FRONT, LEO\""
+   ],
+   "red": [
+    "FRONT,"
+   ],
+   "pause": 0.5,
+   "say": "Last time, his cousin laughed. Stand in front, Leo."
+  },
+  {
+   "type": "neon",
+   "set": "words",
+   "red": [
+    "shoes."
+   ],
+   "say": "His genes gave him a number. This time, he changed his shoes."
+  },
+  {
+   "type": "neon",
+   "set": "tall",
+   "cm": 7,
+   "lines": [
+    "HEIGHT BOOSTER",
+    "+7 CM"
+   ],
+   "red": [],
+   "drop": true,
+   "say": "Height Booster insoles. Hidden inside. Plus seven centimetres while he wears them."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "stand",
+   "prop": "none",
+   "lines": [
+    "BACK ROW",
+    "EYE TO EYE"
+   ],
+   "red": [
+    "EYE"
+   ],
+   "say": "Photo time. Back row. Eye to eye with his cousin. No tiptoes."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "stand",
+   "lines": [
+    "BEAT YOUR",
+    "FORMULA?"
+   ],
+   "red": [
+    "FORMULA?"
+   ],
+   "say": "Beat your formula, or missed it? Comment your number."
+  },
+  {
+   "type": "cta",
+   "mode": "bio",
+   "say": "Height Booster. Link in bio.",
+   "icon": "insole",
+   "lines": [
+    "HEIGHT BOOSTER",
+    "LINK IN BIO"
+   ],
+   "colors": [
+    "white",
+    "gold"
+   ],
+   "pause": 0.1
+  }
+ ]
+}

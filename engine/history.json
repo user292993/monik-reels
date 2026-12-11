@@ -96,7 +96,7 @@
   ],
   "buffer_post_id": "6b199856c66f35512b1597ad",
   "clip": "painting-02.mp4",
-  "hook": "how long do you think this took me? ⏳🎨",
+  "hook": "how long do you think this took me? \u23f3\ud83c\udfa8",
   "music_offset": 28.8,
   "length_s": 10.6
  },
@@ -270,10 +270,60 @@
   ],
   "buffer_post_id": "6b1b1f7b1f13833596b2f88b",
   "clip": "painting-01.mp4",
-  "hook": "Please don't scroll. A real human painted this 🙏",
+  "hook": "Please don't scroll. A real human painted this \ud83d\ude4f",
   "question": "Do you think I deserve it?",
   "music_offset": 27.5,
   "length_s": 10.6,
   "emotion": "sympathy"
+ },
+ {
+  "name": "monik-008",
+  "brand": "monik",
+  "posted": "2026-12-11T06:59+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 463461870,
+  "format": "curiosity hook (coin from tallest building) -> true answer (myth: air slows it, just stings) -> drift (fear bigger than the danger) -> you and bro scared to start -> learn first, fear shrinks",
+  "hook": "Drop a coin from the tallest building. What happens?",
+  "ask": "What's your coin? The fear that stops you?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 29.2,
+  "style": "neon-motivation",
+  "music": "risk",
+  "emotion": "fear -> hope"
+ },
+ {
+  "name": "core-008",
+  "brand": "core",
+  "posted": "2026-12-11T06:55+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1b9059661563a3c287cde6",
+  "format": "part 2 of the parents' formula: neon story (formula 5'10, Leo 5'7, sister's wedding photo, cousin: stand in front) -> tall set +7 cm -> back row, eye to eye",
+  "part": 2,
+  "hook": "Part two. The formula said five ten. Leo is five seven.",
+  "ask": "Beat your formula, or missed it? Comment your number.",
+  "cta": "link in bio",
+  "length_s": 30.1,
+  "style": "neon-story",
+  "emotion": "embarrassment -> pride"
+ },
+ {
+  "name": "arina-005",
+  "brand": "arina",
+  "posted": "2026-12-11T06:55+01:00",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1b9064661563a3c287ce97",
+  "clip": "painting-03.mp4",
+  "hook": "People scroll past real art now because they think it's AI \ud83d\ude14",
+  "question": "Be honest: did you think this was AI?",
+  "music_offset": 23.5,
+  "length_s": 10.6,
+  "emotion": "sadness"
  }
 ]

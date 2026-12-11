@@ -191,7 +191,7 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 - Core Confidence: Buffer upload_asset (organization `6b186cd31b3f709fe6783e79`, the link), then create_post channel `6b1871715ead0a865d60511b`, schedulingType automatic, mode shareNow, assets [{video:{id}}], metadata tiktok {isAiGenerated: false, isBrandOrganic: false, isBrandedContent: false, title}.
 - Captions: one-line hook + CTA + 4–5 relevant hashtags.
 - Labels (owner request 2026-12-10): never mark posts as AI-generated and never as an ad / promotional / branded content, on any account or tool (Metricool isAigc/isAiGenerated false, commercialContent* false; Buffer isAiGenerated/isBrandOrganic/isBrandedContent false). The owner sets these himself when needed.
-- Quality (owner request 2026-12-10): videos are encoded at high quality (CRF 17/16, preset medium, 192k audio); don't lower it. Arina's clips in `arina/clips/` are only 480x848, which limits her quality; replace them with her full-resolution originals (1080x1920) when she provides them.
+- Quality (owner request 2026-12-10): videos are encoded at high quality (CRF 17/16, preset medium, 192k audio, capped at 22 Mbps so each file stays under GitHub's 100 MB limit); don't lower it. Arina's clips in `arina/clips/` are only 480x848, which limits her quality; replace them with her full-resolution originals (1080x1920) when she provides them.
 
 ## 6. Record and report
 
