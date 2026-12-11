@@ -96,7 +96,7 @@
   ],
   "buffer_post_id": "6b199856c66f35512b1597ad",
   "clip": "painting-02.mp4",
-  "hook": "how long do you think this took me? \u23f3\ud83c\udfa8",
+  "hook": "how long do you think this took me? ⏳🎨",
   "music_offset": 28.8,
   "length_s": 10.6
  },
@@ -270,7 +270,7 @@
   ],
   "buffer_post_id": "6b1b1f7b1f13833596b2f88b",
   "clip": "painting-01.mp4",
-  "hook": "Please don't scroll. A real human painted this \ud83d\ude4f",
+  "hook": "Please don't scroll. A real human painted this 🙏",
   "question": "Do you think I deserve it?",
   "music_offset": 27.5,
   "length_s": 10.6,
@@ -320,10 +320,64 @@
   ],
   "buffer_post_id": "6b1b9064661563a3c287ce97",
   "clip": "painting-03.mp4",
-  "hook": "People scroll past real art now because they think it's AI \ud83d\ude14",
+  "hook": "People scroll past real art now because they think it's AI 😔",
   "question": "Be honest: did you think this was AI?",
   "music_offset": 23.5,
   "length_s": 10.6,
   "emotion": "sadness"
+ },
+ {
+  "name": "monik-009",
+  "brand": "monik",
+  "posted": "2026-12-11T14:54+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 463952203,
+  "format": "curiosity hook (can water cut steel?) -> true answer (waterjet: tiny hole, huge pressure, fine sand) -> loop 'not the crazy part' -> you and bro store story (bro wanted one big hit, quit; you did one small thing a day) -> water wins because it never stops",
+  "hook": "Can water cut through solid steel?",
+  "ask": "One small thing a day. What would yours be?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 36.5,
+  "style": "neon-story",
+  "music": "energetic",
+  "emotion": "frustration -> pride"
+ },
+ {
+  "name": "core-009",
+  "brand": "core",
+  "posted": "2026-12-11T14:49+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1bff7dbb52d4a6e666c72f",
+  "format": "interactive fact (arm span ~ height, try it on a wall) -> twist (nobody sees your arms in a photo) -> tall set +5 cm -> comment both numbers",
+  "hook": "Stretch your arms wide. That's about how tall you are.",
+  "ask": "Longer or shorter than your height? Comment both numbers.",
+  "cta": "link in bio",
+  "length_s": 27.4,
+  "style": "neon-fact",
+  "emotion": "curiosity -> embarrassment -> hope"
+ },
+ {
+  "name": "arina-006",
+  "brand": "arina",
+  "posted": "2026-12-11T19:30+01:00",
+  "slot": "19:30 Europe/Berlin",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1bff87eadb57b0699bf2c0",
+  "clip": "painting-04.mp4",
+  "hook": "Every brushstroke here is mine. No AI. No filter 🖌️",
+  "question": "Can you feel the difference from AI?",
+  "region_hashtags": [
+   "#ukartist",
+   "#kunst"
+  ],
+  "music_offset": 31.9,
+  "length_s": 10.6,
+  "emotion": "pride"
  }
 ]

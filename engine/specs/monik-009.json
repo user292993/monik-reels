@@ -1,0 +1,30 @@
+{
+ "name": "monik-009",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "energetic",
+ "caption": "Can water cut through solid steel? One small thing a day: what would yours be? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #mindset #bro #physics",
+ "tiktok_title": "Can water cut through steel?",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["WATER", "VS STEEL?"], "red": ["STEEL?"],
+   "say": "Can water cut through solid steel?"},
+  {"type": "neon", "set": "burst", "arrow": "WATERJET", "lines": ["YES.", "IT CUTS IT."], "red": ["YES."],
+   "say": "Yes. Factories do it every day. Don't try this at home."},
+  {"type": "neon", "set": "ring", "center": "TINY HOLE", "lines": ["HUGE PRESSURE.", "PLUS SAND."], "red": ["PRESSURE."],
+   "say": "They push water through a tiny hole at huge pressure. Add fine sand, and it slices steel. But that's not the crazy part."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "desk", "lines": ["FIRST STORE.", "ZERO SALES."], "red": ["ZERO"],
+   "say": "Now you and bro. Everyone's in class. You two are building a store. Zero sales."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["BRO WANTED", "ONE BIG HIT."], "red": ["BIG"],
+   "say": "Bro wanted one big hit. It never came. So he quit."},
+  {"type": "neon", "set": "days", "from": 1, "to": 100, "label": "DAY", "lines": ["ONE THING", "A DAY."], "red": ["A DAY."], "pause": 0.5,
+   "say": "You did one small thing a day. One product. One page. One ad."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["SMALL DROPS.", "NEVER STOPS."], "red": ["NEVER"], "drop": true,
+   "say": "That's the crazy part. Water is soft. It wins because it never stops."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR ONE", "THING?"], "red": ["ONE"],
+   "say": "One small thing a day. What would yours be?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

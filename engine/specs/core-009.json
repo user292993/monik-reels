@@ -1,0 +1,24 @@
+{
+ "name": "core-009",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Stretch your arms wide. That's about how tall you are. Longer or shorter than your height? Comment both numbers. Height Booster. Link in bio. #height #armspan #confidence #mensstyle #heightbooster",
+ "tiktok_title": "Your arms know your height",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["YOUR ARMS", "= YOUR HEIGHT?"], "red": ["ARMS"],
+   "say": "Stretch your arms wide. That's about how tall you are."},
+  {"type": "neon", "set": "words", "red": ["fingertip."],
+   "say": "Fingertip to fingertip. For most guys, it's close to their height."},
+  {"type": "neon", "set": "ring", "center": "ARMS ≈ HEIGHT", "lines": ["TRY IT", "ON A WALL."], "red": ["WALL."],
+   "say": "Often even a bit longer. Try it on a wall. But that's not the point."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "none", "lines": ["NOBODY SEES", "YOUR ARMS."], "red": ["NOBODY"], "pause": 0.5,
+   "say": "Here's the twist. In a photo, nobody sees your arms. They only see how tall you stand."},
+  {"type": "neon", "set": "tall", "cm": 5, "lines": ["HEIGHT BOOSTER.", "PLUS 5 CM."], "red": [], "drop": true,
+   "say": "Height Booster insoles hide in your shoes. Plus three, five or seven centimetres while you wear them."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["ARMS VS HEIGHT.", "COMMENT BOTH."], "red": ["BOTH."],
+   "say": "Measure yours, bro. Longer or shorter than your height? Comment both numbers."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole", "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
