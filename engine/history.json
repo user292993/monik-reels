@@ -379,5 +379,40 @@
   "music_offset": 31.9,
   "length_s": 10.6,
   "emotion": "pride"
+ },
+ {
+  "name": "monik-010",
+  "brand": "monik",
+  "posted": "2026-12-11T22:53+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 464558154,
+  "format": "curiosity hook (tight cable snap-back) -> quiet danger -> never trying -> learn first",
+  "hook": "Why is standing next to a tight cable so dangerous?",
+  "ask": "What's the tight cable in your life right now?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 32.3,
+  "style": "neon-motivation",
+  "music": "risk",
+  "emotion": "fear -> hope"
+ },
+ {
+  "name": "core-010",
+  "brand": "core",
+  "posted": "2026-12-11T22:48+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1c6fc08f298016c664d6b0",
+  "format": "series part 3 story + quick-math gap (meeting her 6'3 dad)",
+  "hook": "Part three. Leo meets her dad. He's six three.",
+  "ask": "What's your gap with her dad, or your dad? Comment both heights.",
+  "cta": "link in bio",
+  "length_s": 34.0,
+  "style": "neon-story",
+  "part": 3,
+  "emotion": "embarrassment -> pride"
  }
 ]

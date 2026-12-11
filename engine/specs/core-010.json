@@ -1,0 +1,29 @@
+{
+ "name": "core-010",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. Part 3: her dad is 6'3. Leo is 5'7. What's your gap? Comment both heights. Height Booster. Link in bio. #height #confidence #mensstyle #heightbooster #meettheparents",
+ "tiktok_title": "Part 3: her dad is 6'3",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "6'3", "lines": ["HER DAD", "6'3"], "red": ["6'3"],
+   "say": "Part three. Leo meets her dad. He's six three."},
+  {"type": "neon", "set": "words", "red": ["gap?"],
+   "say": "Leo is five seven. Quick math. How big is the gap?"},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "none", "lines": ["LOOKED", "WAY UP"], "red": ["UP"],
+   "say": "At her birthday, her dad stood up to shake hands. Leo looked way up. Her brother laughed."},
+  {"type": "neon", "set": "crowd", "lit": 0.15, "lines": ["SUNDAY", "DINNER"], "red": ["DINNER"], "pause": 0.5,
+   "say": "Now it's Sunday dinner at their house. Leo didn't want that again."},
+  {"type": "neon", "set": "words", "red": ["shoes."],
+   "say": "He can't change his genes. But he can change his shoes."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER", "+7 CM"], "red": [], "drop": true,
+   "say": "Height Booster insoles. Hidden inside. Plus seven centimetres while he wears them."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["8 INCHES", "NOW ABOUT 5"], "red": ["5"],
+   "say": "The gap was eight inches. Now, about five. Her dad shook his hand. Her brother said nothing."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR GAP?", "COMMENT"], "red": ["GAP?"],
+   "say": "What's your gap with her dad, or your dad? Comment both heights."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

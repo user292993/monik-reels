@@ -1,0 +1,30 @@
+{
+ "name": "monik-010",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "risk",
+ "caption": "Why is standing next to a tight cable so dangerous? What's the tight cable in your life right now? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #risk #mindset #physics",
+ "tiktok_title": "Why is a tight cable so dangerous?",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["TIGHT CABLE", "WHY DEADLY?"], "red": ["DEADLY?"],
+   "say": "Why is standing next to a tight cable so dangerous?"},
+  {"type": "neon", "set": "burst", "arrow": "SNAP", "lines": ["IT SNAPS", "WHIPS BACK"], "red": ["SNAPS"],
+   "say": "It looks calm. But it's full of stored energy. If it snaps, it whips back faster than you can move."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["SNAP-BACK", "ZONE"], "red": ["ZONE"],
+   "say": "That's why sailors stay out of the snap-back zone. Never try this."},
+  {"type": "neon", "set": "words", "red": ["quiet"], "pause": 0.5,
+   "say": "But here's the twist. The danger was the quiet part."},
+  {"type": "neon", "set": "days", "from": 1, "to": 365, "label": "DAY", "lines": ["SAME JOB", "EVERY DAY"], "red": ["EVERY"],
+   "say": "Like you and bro. Same job you hate. Every day, the line gets tighter."},
+  {"type": "neon", "set": "crowd", "lit": 0.8, "lines": ["NEVER", "TRYING"], "red": ["NEVER"],
+   "say": "Lowkey, never trying is the real danger zone."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["LEARN FIRST", "STEP OUT"], "red": ["STEP"], "drop": true,
+   "say": "So learn to sell online first. Then step out. Step by step."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR CABLE?", "COMMENT"], "red": ["CABLE?"],
+   "say": "What's the tight cable in your life right now?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}
