@@ -202,7 +202,7 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 
 ## 7. Arina Serzante (painting reveals, TikTok), every run
 A third account. No voiceover, no AI story: her own clips with a hook caption, emoji and her sound.
-- Skip if her most recent post in `history.json` (brand "arina") is less than 4 hours old.
+- Skip if her most recent post in `history.json` (brand "arina") is scheduled less than 4 hours before the slot you would use, or is still waiting to go out.
 - Channel: Buffer TikTok channel `6b1998175ead0a865d71599b` (arinaserzante), organization `6b186cd31b3f709fe6783e79`.
 - Look (owner example 2026-12-10, match it 1:1; replaces the older look): TikTok's classic text, white TikTok Sans with a thin dark outline and soft shadow, no white boxes, centred near the top (first line at ~12% of the height). Under the hook: "wait for it..." and a small 3-2-1 in the same style, with NO animation (each number just appears for one second, ending as she starts turning the canvas). When the painting faces the camera, the hook is replaced at the same spot by the question (e.g. "Be honest: did you think this was AI?") and "Link for paintings and prints in bio ✨" appears low on the screen (~80% height, centred), until the end. Emoji: iPhone (Apple) emoji only, from `models/emoji` (setup.sh); one emoji at the end of the hook is fine, none floating or bursting.
 - Open and close loops: the hook opens a loop (a tension or question: AI vs. real, real art being ignored), the reveal closes it, and the question after the reveal opens a new loop in the comments.
@@ -211,9 +211,13 @@ A third account. No voiceover, no AI story: her own clips with a hook caption, e
 - Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, question, music_offset (every clip once before repeats, hook not used in the last 4 posts).
 - Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset> "<question>"` (~20 s). Check one frame before and one after the reveal (`ffmpeg -ss` on the output).
 - Publish it on the `media` branch together with the other videos of this run (step 4), then post:
-  - Buffer: upload_asset + create_post (schedulingType automatic, mode shareNow), metadata tiktok {title: short version of the hook, isAiGenerated: false, isBrandOrganic: false, isBrandedContent: false}.
-  - Metricool: createScheduledPost, provider tiktok, tiktokData {privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand false, isAigc false, title}.
-  - Post caption: the hook + the question + "#art #painting #oilpainting #artist #realart #noai". Log `question` in history.json.
+  - Target audience (owner request 2026-12-11): UK, Germany, Belgium, Netherlands, France and the rest of Western Europe, not Ukraine. Organic TikTok has no country setting, so steer it with timing, language and hashtags:
+    - Timing: never post right away. Schedule for the next Western-European prime slot that is at least 30 minutes ahead: 08:00, 13:00 or 19:30 Europe/Berlin (= 07:00, 12:00, 18:30 in the UK).
+    - Language: hook, question and caption in English only; no Ukrainian or Russian words.
+    - Region hashtags: add 2 of these per post, rotating: #ukartist #londonart #artuk #germanartist #kunst #belgiumart #dutchart #europeanart.
+  - Buffer: upload_asset + create_post (schedulingType automatic, mode customScheduled, dueAt = that slot with the +01:00 offset), metadata tiktok {title: short version of the hook, isAiGenerated: false, isBrandOrganic: false, isBrandedContent: false}.
+  - Metricool: createScheduledPost at that same slot, provider tiktok, tiktokData {privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand false, isAigc false, title}.
+  - Post caption: the hook + the question + "#art #painting #oilpainting #artist #realart #noai" + the 2 region hashtags. Log `question`, `slot` and the region hashtags in history.json.
 - Record in `history.json`: name, brand "arina", posted, where, post id, clip, hook, music_offset.
 - New clips: put more of her videos in `arina/clips/` (same format: back of the canvas, then she turns it); hooks live in `arina/hooks.json`.
 - Rules: no prices, no claims that it's a famous artist's original. The bio line is burned in by the script; don't add other text.
