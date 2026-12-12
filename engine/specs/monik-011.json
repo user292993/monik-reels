@@ -1,0 +1,30 @@
+{
+ "name": "monik-011",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "energetic",
+ "caption": "What happens if a wheel spins too fast? Are you going too fast, or not moving at all? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #mindset #physics #bro",
+ "tiktok_title": "What if a wheel spins too fast?",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["WHEEL", "TOO FAST?"], "red": ["FAST?"],
+   "say": "What happens if a wheel spins too fast?"},
+  {"type": "neon", "set": "burst", "arrow": "BURST", "lines": ["IT BURSTS"], "red": ["BURSTS"],
+   "say": "It doesn't just wobble. It tears itself apart. Pieces fly out like bullets."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["SPEED", "LIMIT"], "red": ["LIMIT"],
+   "say": "That's why every grinding wheel has a max speed printed on it. Never go past it."},
+  {"type": "neon", "set": "words", "red": ["fast."], "pause": 0.5,
+   "say": "But here's the twist. It didn't break because it was weak. It broke because it went too fast."},
+  {"type": "neon", "set": "crowd", "lit": 0.7, "lines": ["ALL IN", "DAY ONE"], "red": ["ALL"],
+   "say": "Like you and bro. Bro goes all in on day one. No plan. No skills."},
+  {"type": "neon", "set": "days", "from": 1, "to": 30, "label": "DAY", "lines": ["BURNT OUT"], "red": ["BURNT"],
+   "say": "One month later? Burnt out. He quits. So what's the right speed?"},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["LEARN FIRST", "THEN SPEED UP"], "red": ["LEARN"], "drop": true,
+   "say": "Learn to sell online first. Build your skills. Then speed up. That's how you don't break."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR SPEED?", "COMMENT"], "red": ["SPEED?"],
+   "say": "Are you going too fast, or not moving at all?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

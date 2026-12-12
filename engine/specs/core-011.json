@@ -1,0 +1,29 @@
+{
+ "name": "core-011",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. Part 4: her ex is 6'1. Leo is 5'7. Above or below 5'9? Height Booster. Link in bio. #height #confidence #mensstyle #heightbooster #heightdifference",
+ "tiktok_title": "Part 4: her ex is 6'1",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "6'1", "lines": ["HER EX", "6'1"], "red": ["6'1"],
+   "say": "Part four. Her ex shows up. He's six one."},
+  {"type": "neon", "set": "words", "red": ["gap?"],
+   "say": "Leo is five seven. Six inches. Can he close the gap?"},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "none", "lines": ["SIDE", "BY SIDE"], "red": ["SIDE"],
+   "say": "At her friend's party, they ended up side by side. Someone took a photo. Leo wanted to disappear."},
+  {"type": "neon", "set": "crowd", "lit": 0.15, "lines": ["HER", "BIRTHDAY"], "red": ["BIRTHDAY"], "pause": 0.5,
+   "say": "Next week is her birthday. The ex is invited too."},
+  {"type": "neon", "set": "words", "red": ["shoes."],
+   "say": "Leo can't change his genes. But he can change his shoes."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER", "+7 CM"], "red": [], "drop": true,
+   "say": "Height Booster insoles. Hidden inside. Plus seven centimetres while he wears them."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["6 INCHES", "NOW ABOUT 3"], "red": ["3"],
+   "say": "Seven centimetres is almost three inches. The gap was six. Now, about three. In the photo, Leo just smiled."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["ABOVE 5'9?", "COMMENT"], "red": ["5'9?"],
+   "say": "Are you above or below five nine? Comment your height and age."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
