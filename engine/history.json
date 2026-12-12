@@ -524,5 +524,41 @@
   "music_offset": 13.9,
   "length_s": 10.6,
   "emotion": "sympathy"
+ },
+ {
+  "name": "monik-013",
+  "brand": "monik",
+  "posted": "2026-12-12T22:51+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 465634628,
+  "format": "curiosity hook (one sheet of paper hold a person?) -> true answer (flat no, rolled into tubes yes) -> twist (not stronger, new shape) -> you and bro feel too weak -> learn one skill a day",
+  "hook": "Can one sheet of paper hold a person?",
+  "ask": "What's the first skill you'd learn?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 27.1,
+  "style": "neon-motivation",
+  "music": "energetic",
+  "emotion": "self-doubt -> hope"
+ },
+ {
+  "name": "core-013",
+  "brand": "core",
+  "posted": "2026-12-12T22:47+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1dc0e4e4127730e1852b16",
+  "format": "new series part 1 (Sam 5'6, little brother 5'11, Christmas family photo) with number in the hook + brother-compare ask",
+  "hook": "Part one. Sam's little brother is five eleven. Sam is five six.",
+  "ask": "Taller or shorter than your brother? Comment both heights. Follow for part two.",
+  "cta": "link in bio",
+  "length_s": 32.9,
+  "style": "neon-story",
+  "part": 1,
+  "series": "sam-brother",
+  "emotion": "embarrassment -> hope"
  }
 ]

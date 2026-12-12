@@ -1,0 +1,28 @@
+{
+ "name": "monik-013",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "energetic",
+ "caption": "Can one sheet of paper hold a person? What would shape you: one skill a day? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #mindset #physics #bro",
+ "tiktok_title": "Can paper hold a person?",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["PAPER", "HOLD YOU?"], "red": ["YOU?"],
+   "say": "Can one sheet of paper hold a person?"},
+  {"type": "neon", "set": "words", "red": ["pencil."],
+   "say": "Flat? No way. It bends under a pencil."},
+  {"type": "neon", "set": "burst", "arrow": "ROLL IT", "lines": ["ROLL IT", "INTO TUBES"], "red": ["TUBES"],
+   "say": "But roll a few sheets into tubes. Now a grown man can stand on them."},
+  {"type": "neon", "set": "words", "red": ["shape."], "pause": 0.5,
+   "say": "Here's the twist. The paper didn't get stronger. It got a new shape."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "couch", "lines": ["TOO WEAK", "TO START?"], "red": ["WEAK"],
+   "say": "That's you and bro right now. You think you're too weak to start a store."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["LEARN", "EVERY DAY"], "red": ["LEARN"], "drop": true,
+   "say": "No cap. You don't need to be strong. You need shape. Learn one skill a day."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR SKILL?", "COMMENT"], "red": ["SKILL?"],
+   "say": "What's the first skill you'd learn?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "core-013",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. Part 1: his little brother is 5'11. Sam is 5'6. Taller or shorter than your brother? Height Booster. Link in bio. #height #brothers #christmasphoto #confidence #heightbooster",
+ "tiktok_title": "Part 1: my little brother is taller",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "5'11", "lines": ["LITTLE BRO", "5'11"], "red": ["5'11"],
+   "say": "Part one. Sam's little brother is five eleven. Sam is five six."},
+  {"type": "neon", "set": "words", "red": ["photo."],
+   "say": "Same mom. Same dad. And Christmas means one thing. The family photo."},
+  {"type": "neon", "set": "crowd", "lit": 0.15, "lines": ["LINE UP!"], "red": ["LINE"], "pause": 0.4,
+   "say": "Last year, Grandma said it out loud. Sam, stand in front with the kids."},
+  {"type": "neon", "set": "words", "red": ["genes."],
+   "say": "Here's the thing. Brothers get a different mix of the same genes. So one can be way taller."},
+  {"type": "neon", "set": "words", "red": ["photo."],
+   "say": "Sam can't change his genes. But he can change this year's photo."},
+  {"type": "neon", "set": "tall", "cm": 5, "lines": ["HEIGHT BOOSTER", "+5 CM"], "red": [], "drop": true,
+   "say": "Height Booster insoles. Hidden in his shoes. Plus five centimetres while he wears them."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["TALLER THAN", "YOUR BRO?"], "red": ["BRO?"],
+   "say": "Taller or shorter than your brother? Comment both heights. Follow for part two."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
