@@ -560,5 +560,26 @@
   "part": 1,
   "series": "sam-brother",
   "emotion": "embarrassment -> hope"
+ },
+ {
+  "name": "yt-001",
+  "brand": "yt",
+  "posted": "2026-12-12T23:50+01:00",
+  "where": [
+   "youtube"
+  ],
+  "video_id": "08jT4BGfe2k",
+  "url": "https://www.youtube.com/watch?v=08jT4BGfe2k",
+  "topic": "wallabies carried across the sea 42,000 years ago (Science, 2026-12-03)",
+  "hook": "Forty two thousand years ago, someone put live wallabies in a boat.",
+  "emotion": "awe -> sadness",
+  "sources": [
+   "Science 2026-12-03 Kaharudin et al.",
+   "ANU news release",
+   "Science News"
+  ],
+  "length_s": 38.8,
+  "music": "risk",
+  "style": "neon-fact"
  }
 ]

@@ -1,0 +1,139 @@
+{
+ "name": "yt-001",
+ "brand": "facts",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.15,
+ "music": "risk",
+ "title": "42,000 years ago, people sailed wallabies across the sea",
+ "description": "42,000 years ago, people carried live wallabies more than 100 km across open sea to the Tanimbar Islands in Indonesia. It's 20,000 years older than any animal sea trip we knew about. The wallabies lived there for tens of thousands of years, then vanished between the 1600s and 1800s.\n\nSource: Kaharudin et al., \"Deliberate translocation of two wallaby species to Wallacea 42,000 years ago\", Science, 3 December 2026. Australian National University news release.\n\nWould you have gotten in that boat? Tell me in the comments.\n\n#shorts #facts #history #archaeology #animals",
+ "scenes": [
+  {
+   "type": "neon",
+   "set": "ring",
+   "center": "42,000",
+   "lines": [
+    "42,000 YEARS AGO"
+   ],
+   "red": [
+    "42,000"
+   ],
+   "say": "Forty two thousand years ago, someone put live wallabies in a boat."
+  },
+  {
+   "type": "neon",
+   "set": "path",
+   "goal": "100 KM OF OPEN SEA",
+   "lines": [
+    "100 KM",
+    "OPEN SEA"
+   ],
+   "red": [
+    "SEA"
+   ],
+   "say": "And sailed them across more than one hundred kilometres of open sea."
+  },
+  {
+   "type": "neon",
+   "set": "words",
+   "red": [
+    "purpose."
+   ],
+   "say": "Wallabies can't swim that far. So people carried them. On purpose."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "prop": "none",
+   "pose": "stand",
+   "lines": [
+    "TINY ISLAND",
+    "INDONESIA"
+   ],
+   "red": [
+    "INDONESIA"
+   ],
+   "say": "Scientists found their bones on a tiny island in Indonesia. The study came out this month."
+  },
+  {
+   "type": "neon",
+   "set": "ring",
+   "count": [
+    0,
+    20000
+   ],
+   "lines": [
+    "20,000 YEARS",
+    "OLDER"
+   ],
+   "red": [
+    "OLDER"
+   ],
+   "say": "That's twenty thousand years older than any animal sea trip we knew about. But that's not the sad part."
+  },
+  {
+   "type": "neon",
+   "set": "ring",
+   "count": [
+    1,
+    40000
+   ],
+   "lines": [
+    "THEY MADE IT."
+   ],
+   "red": [],
+   "say": "The wallabies made it. They had babies. They lived on that island for about forty thousand years."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "prop": "none",
+   "pose": "slump",
+   "lines": [
+    "THEN...",
+    "GONE."
+   ],
+   "red": [
+    "GONE."
+   ],
+   "pause": 0.6,
+   "drop": true,
+   "say": "Then, just a few hundred years ago, they were gone. Not one left."
+  },
+  {
+   "type": "neon",
+   "set": "words",
+   "red": [
+    "boat."
+   ],
+   "say": "Forty thousand years of survival. Ending long after that first boat."
+  },
+  {
+   "type": "neon",
+   "set": "spot",
+   "pose": "stand",
+   "lines": [
+    "WOULD YOU",
+    "GET IN?"
+   ],
+   "red": [
+    "GET IN?"
+   ],
+   "say": "Would you have gotten in that boat? Tell me below."
+  },
+  {
+   "type": "cta",
+   "mode": "bio",
+   "say": "Follow for a new fact every eight hours.",
+   "lines": [
+    "FOLLOW",
+    "3 FACTS A DAY"
+   ],
+   "colors": [
+    "white",
+    "gold"
+   ],
+   "pause": 0.1
+  }
+ ]
+}
