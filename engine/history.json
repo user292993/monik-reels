@@ -414,5 +414,60 @@
   "style": "neon-story",
   "part": 3,
   "emotion": "embarrassment -> pride"
+ },
+ {
+  "name": "monik-011",
+  "brand": "monik",
+  "posted": "2026-12-12T06:53+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 464870848,
+  "format": "curiosity hook (wheel spins too fast -> bursts, max speed rating) -> twist (broke because too fast, not weak) -> bro all in day one, burnt out -> learn first then speed up",
+  "hook": "What happens if a wheel spins too fast?",
+  "ask": "Are you going too fast, or not moving at all?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 37.4,
+  "style": "neon-motivation",
+  "music": "energetic",
+  "emotion": "frustration -> hope"
+ },
+ {
+  "name": "core-011",
+  "brand": "core",
+  "posted": "2026-12-12T06:48+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1ce043f30f22d706aac406",
+  "format": "series part 4 story (her ex is 6'1, party photo) + cm-to-inch gap math + 'above or below 5'9?' ask",
+  "hook": "Part four. Her ex shows up. He's six one.",
+  "ask": "Are you above or below five nine? Comment your height and age.",
+  "cta": "link in bio",
+  "length_s": 35.8,
+  "style": "neon-story",
+  "part": 4,
+  "emotion": "embarrassment -> pride"
+ },
+ {
+  "name": "arina-007",
+  "brand": "arina",
+  "posted": "2026-12-12T08:00+01:00",
+  "slot": "08:00 Europe/Berlin",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1ce04e669944ad5fb7afa3",
+  "clip": "painting-05.mp4",
+  "hook": "AI art gets millions of views. Real painters get silence 😢",
+  "question": "When did you last support a real artist?",
+  "region_hashtags": [
+   "#germanartist",
+   "#dutchart"
+  ],
+  "music_offset": 33.0,
+  "length_s": 10.6,
+  "emotion": "sadness"
  }
 ]
