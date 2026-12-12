@@ -469,5 +469,60 @@
   "music_offset": 33.0,
   "length_s": 10.6,
   "emotion": "sadness"
+ },
+ {
+  "name": "monik-012",
+  "brand": "monik",
+  "posted": "2026-12-12T14:54+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 465206673,
+  "format": "curiosity hook (elevator cable snaps) -> true answer (several cables + safety brake) -> twist (safe because of backups) -> bro scared, waits a year -> you learn first = your cables",
+  "hook": "What happens if an elevator cable snaps?",
+  "ask": "What's stopping you from pressing the button?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 41.4,
+  "style": "neon-story",
+  "music": "risk",
+  "emotion": "fear -> hope"
+ },
+ {
+  "name": "core-012",
+  "brand": "core",
+  "posted": "2026-12-12T14:50+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1d5117eb81417f3710a124",
+  "format": "series part 5 finale (her birthday photo, ex is there, she picks Leo) + dream-height ask",
+  "hook": "Final part. Her birthday photo. And her ex is there.",
+  "ask": "What height would you want to be? Comment your height and your dream height.",
+  "cta": "link in bio",
+  "length_s": 34.6,
+  "style": "neon-story",
+  "part": 5,
+  "emotion": "embarrassment -> pride"
+ },
+ {
+  "name": "arina-008",
+  "brand": "arina",
+  "posted": "2026-12-12T19:30+01:00",
+  "slot": "19:30 Europe/Berlin",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1d5122bc9ba00e326bf6fc",
+  "clip": "painting-03.mp4",
+  "hook": "Everyone says \"just use AI\". This is why I still paint by hand 🥲",
+  "question": "Would you rather own this or an AI print?",
+  "region_hashtags": [
+   "#londonart",
+   "#europeanart"
+  ],
+  "music_offset": 13.9,
+  "length_s": 10.6,
+  "emotion": "sympathy"
  }
 ]

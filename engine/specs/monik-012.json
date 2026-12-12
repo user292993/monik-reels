@@ -1,0 +1,30 @@
+{
+ "name": "monik-012",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "risk",
+ "caption": "What happens if an elevator cable snaps? What's stopping you from pressing the button? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #risk #bro #physics",
+ "tiktok_title": "What if an elevator cable snaps?",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["ELEVATOR", "CABLE SNAPS?"], "red": ["SNAPS?"],
+   "say": "What happens if an elevator cable snaps?"},
+  {"type": "neon", "set": "ring", "count": [1, 8], "lines": ["UP TO 8", "CABLES"], "red": ["8"],
+   "say": "Most people think it falls. It doesn't. It hangs on several cables. Each one alone can hold the car."},
+  {"type": "neon", "set": "burst", "arrow": "BRAKE", "lines": ["SAFETY", "BRAKE"], "red": ["BRAKE"],
+   "say": "And if they all snap? A safety brake grabs the rails. The car stops."},
+  {"type": "neon", "set": "words", "red": ["backups."], "pause": 0.5,
+   "say": "But here's the twist. It's not safe because nothing breaks. It's safe because it has backups."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "couch", "lines": ["BRO", "IS SCARED"], "red": ["SCARED"],
+   "say": "Now imagine you and bro. Bro wants his own online store. But he's scared. What if it fails?"},
+  {"type": "neon", "set": "days", "from": 1, "to": 365, "label": "DAY", "lines": ["STILL", "WAITING"], "red": ["WAITING"],
+   "say": "So he waits. A month. A year. He never presses the button."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["LEARN", "FIRST"], "red": ["LEARN"], "drop": true,
+   "say": "You do it different. You build your cables first. How to pick a product. How to write a page people trust. Now one mistake can't drop you."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["WHAT STOPS", "YOU?"], "red": ["YOU?"],
+   "say": "What's stopping you from pressing the button?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

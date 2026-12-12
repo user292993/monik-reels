@@ -1,0 +1,27 @@
+{
+ "name": "core-012",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. Final part: her birthday photo, and her ex is there. What height would you want to be? Height Booster. Link in bio. #height #confidence #mensstyle #heightbooster #partytime",
+ "tiktok_title": "Final part: the birthday photo",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "PHOTO", "lines": ["HER BIRTHDAY", "PHOTO"], "red": ["PHOTO"],
+   "say": "Final part. Her birthday photo. And her ex is there."},
+  {"type": "neon", "set": "words", "red": ["again."],
+   "say": "Leo is five seven. Her ex is six one. Leo knows this photo. He's lost it before. Again?"},
+  {"type": "neon", "set": "crowd", "lit": 0.15, "lines": ["LINE UP!"], "red": ["LINE"], "pause": 0.4,
+   "say": "Her mom grabs the camera. Everyone, line up! The ex steps right next to her."},
+  {"type": "neon", "set": "words", "red": ["toes."],
+   "say": "Old Leo would stand at the back. On his toes. But not this time."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER", "+7 CM"], "red": [], "drop": true,
+   "say": "Height Booster insoles. Hidden in his shoes. Plus seven centimetres while he wears them."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["SHE PICKED", "LEO"], "red": ["LEO"],
+   "say": "Then she pulls Leo to her side. In the photo, he's not on his toes. He's just standing there. Proud."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR DREAM", "HEIGHT?"], "red": ["HEIGHT?"],
+   "say": "What height would you want to be? Comment your height and your dream height."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
