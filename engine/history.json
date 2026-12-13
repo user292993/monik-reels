@@ -714,5 +714,39 @@
   "music_offset": 25.9,
   "length_s": 10.6,
   "emotion": "anger"
+ },
+ {
+  "name": "monik-016",
+  "brand": "monik",
+  "posted": "2026-12-13T22:52+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 466760520,
+  "format": "curiosity hook (touch a harmless-looking wire?) -> true answer (can look dead but be live, invisible, muscles lock so you can't let go; never touch) -> twist (your most dangerous wire looks harmless: the comfy routine) -> learn first",
+  "hook": "What happens if you touch a wire that looks harmless?",
+  "ask": "What's the harmless wire you can't let go of?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 34.3,
+  "style": "neon-motivation",
+  "music": "risk",
+  "emotion": "fear -> hope"
+ },
+ {
+  "name": "core-016",
+  "brand": "core",
+  "posted": "2026-12-13T22:48+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1f1297bee0e9daae067612",
+  "format": "one-off interactive number fact (Dutch men ~183 cm, tallest in world, NCD-RisC) + do-the-math '183 minus your height' + Tom 172 in Amsterdam, +7 cm, gap 4",
+  "hook": "The average Dutch man is about 1 metre 83.",
+  "ask": "What's your gap to a Dutch man? Comment your number.",
+  "cta": "link in bio",
+  "length_s": 35.5,
+  "style": "neon-fact",
+  "emotion": "embarrassment -> pride"
  }
 ]

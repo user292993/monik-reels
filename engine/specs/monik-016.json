@@ -1,0 +1,32 @@
+{
+ "name": "monik-016",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "risk",
+ "caption": "What happens if you touch a wire that looks harmless? What's the harmless wire you can't let go of? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #mindset #risk #physics",
+ "tiktok_title": "The wire that looks harmless",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["HARMLESS", "WIRE?"], "red": ["WIRE?"],
+   "say": "What happens if you touch a wire that looks harmless?"},
+  {"type": "neon", "set": "burst", "arrow": "LIVE", "lines": ["LOOKS", "DEAD"], "red": ["DEAD"],
+   "say": "It can look dead. But it can still be live."},
+  {"type": "neon", "set": "words", "red": ["see"],
+   "say": "Electricity has no colour. No sound. You can't see it."},
+  {"type": "neon", "set": "words", "red": ["go."],
+   "say": "If it grabs you, your muscles lock. You can't let go. Never touch it."},
+  {"type": "neon", "set": "words", "red": ["harmless"], "pause": 0.5,
+   "say": "Here's the twist. Your most dangerous wire looks harmless too."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "couch", "lines": ["ONE MORE", "SCROLL"], "red": ["SCROLL"],
+   "say": "One more scroll. One more year at a job you hate. Lowkey comfy."},
+  {"type": "neon", "set": "days", "from": 1, "to": 365, "label": "SAME YEAR", "lines": ["CAN'T", "LET GO"], "red": ["GO"],
+   "say": "It doesn't hurt. It just holds you. And you can't let go."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["LEARN", "FIRST"], "red": ["LEARN"], "drop": true,
+   "say": "So you and bro learn first. One skill a day. Then you build."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR", "WIRE?"], "red": ["WIRE?"],
+   "say": "What's the harmless wire you can't let go of?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}
