@@ -637,5 +637,26 @@
   "music_offset": 18.0,
   "length_s": 10.6,
   "emotion": "anger"
+ },
+ {
+  "name": "yt-002",
+  "brand": "yt",
+  "posted": "2026-12-13T09:10+01:00",
+  "where": [
+   "youtube"
+  ],
+  "video_id": "2no_ioAJRYQ",
+  "url": "https://www.youtube.com/watch?v=2no_ioAJRYQ",
+  "topic": "new garter snake species found in 1965 museum jar (ZooKeys, Dec 2026)",
+  "hook": "In 1965, a snake went into a museum jar.",
+  "emotion": "awe -> sadness",
+  "sources": [
+   "ZooKeys 1299:67 (2026) Davis, Kutok, Karl et al.",
+   "UIUC/INHS news release via ScienceDaily + EurekAlert 2026-12-09",
+   "Popular Science 2026-12-08"
+  ],
+  "length_s": 42.0,
+  "music": "energetic",
+  "style": "neon-fact"
  }
 ]
