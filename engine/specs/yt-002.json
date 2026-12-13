@@ -1,0 +1,33 @@
+{
+ "name": "yt-002",
+ "brand": "facts",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.15,
+ "music": "energetic",
+ "title": "A snake sat in a museum jar for 60 years. It was a new species #shorts",
+ "description": "In 1965, a garter snake from Mexico's cloud forests went into a museum collection. In 2022, a student sorting old specimens noticed it was different, found six more in the wild, and DNA showed it was a new species. Scientists have now named it Thamnophis citlaltepetl, but more than half of Mexico's original cloud forest is gone and only about 5% of it is protected.\n\nSources: Davis, Kutok, Karl et al., ZooKeys 1299: 67 (2026), doi:10.3897/zookeys.1299.200673. University of Illinois / Illinois Natural History Survey news release via ScienceDaily and EurekAlert (9 December 2026). Popular Science, 8 December 2026.\n\nWhat else do you think is hiding in museum jars? Tell me in the comments.\n\n#shorts #facts #snakes #science #animals",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "1965", "lines": ["1965", "MUSEUM JAR"], "red": ["1965"],
+   "say": "In 1965, a snake went into a museum jar."},
+  {"type": "neon", "set": "words", "red": ["shelf."],
+   "say": "Nobody knew it was a new species. One expert was puzzled. Then it went back on the shelf."},
+  {"type": "neon", "set": "spot", "prop": "none", "pose": "stand", "lines": ["2022", "A STUDENT"], "red": ["STUDENT"],
+   "say": "Then, in 2022, a student sorting old jars spotted something odd."},
+  {"type": "neon", "set": "path", "goal": "MEXICO CLOUD FOREST", "lines": ["SIX", "MORE"], "red": ["MORE"],
+   "say": "He went back to the cloud forests of Mexico. And found six more."},
+  {"type": "neon", "set": "ring", "center": "5%", "lines": ["DNA", "5% DIFFERENT"], "red": ["5%"],
+   "say": "Its DNA was about five percent different from its closest cousins. A brand new garter snake."},
+  {"type": "neon", "set": "words", "red": ["part."], "pause": 0.5,
+   "say": "This month, it finally got a name. But that's not the sad part."},
+  {"type": "neon", "set": "ring", "center": "50%+", "lines": ["HALF", "GONE"], "red": ["GONE"], "drop": true,
+   "say": "More than half of its cloud forest home is already gone."},
+  {"type": "neon", "set": "spot", "prop": "none", "pose": "slump", "lines": ["ONLY 5%", "PROTECTED"], "red": ["5%"],
+   "say": "And only about five percent of Mexico's cloud forest is protected."},
+  {"type": "neon", "set": "words", "red": ["time."],
+   "say": "It waited sixty years for a name. Now its home is running out of time."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["WHAT ELSE", "IS HIDING?"], "red": ["HIDING?"],
+   "say": "What else is hiding in museum jars? Tell me below."},
+  {"type": "cta", "mode": "bio", "say": "Follow for a new fact every eight hours.", "lines": ["FOLLOW", "3 FACTS A DAY"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

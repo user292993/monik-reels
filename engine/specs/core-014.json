@@ -1,0 +1,29 @@
+{
+ "name": "core-014",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. Part 2: Sam is 12 cm shorter than his little brother. Christmas photo time. What's the gap between you and your brother? Height Booster. Link in bio. #height #brothers #christmasphoto #confidence #heightbooster",
+ "tiktok_title": "Part 2: 12 cm shorter than my little brother",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "12 CM", "lines": ["12 CM", "SHORTER"], "red": ["12"],
+   "say": "Part two. Sam is twelve centimetres shorter than his little brother."},
+  {"type": "neon", "set": "crowd", "lit": 0.15, "lines": ["PHOTO TIME"], "red": ["PHOTO"],
+   "say": "Christmas Eve. Grandma claps. Photo time. Everyone lines up."},
+  {"type": "neon", "set": "words", "red": ["again?"], "pause": 0.4,
+   "say": "His brother Ben grins. Bro, front row again?"},
+  {"type": "neon", "set": "words", "red": ["seven."],
+   "say": "But this year, Sam did the math. Twelve minus seven."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER", "+7 CM"], "red": [], "drop": true,
+   "say": "Height Booster insoles. Hidden in his shoes. Plus seven centimetres while he wears them."},
+  {"type": "neon", "set": "ring", "center": "5 CM", "lines": ["GAP:", "5 CM"], "red": ["5"],
+   "say": "Now the gap is just five. Ben looks at him twice."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["BACK ROW"], "red": ["BACK"],
+   "say": "Then Grandma says it. Sam, back row with the tall ones. No cap, he smiled."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR GAP?", "COMMENT"], "red": ["GAP?"],
+   "say": "What's the gap between you and your brother? Comment it. Follow for part three."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

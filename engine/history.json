@@ -581,5 +581,61 @@
   "length_s": 38.8,
   "music": "risk",
   "style": "neon-fact"
+ },
+ {
+  "name": "monik-014",
+  "brand": "monik",
+  "posted": "2026-12-13T06:57+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 465915975,
+  "format": "curiosity hook (two strong magnets collide?) -> true answer (they can shatter, chips fly, pinch; never try) -> twist (danger is the pull you don't see) -> pull of comfort for you and bro -> learn first",
+  "hook": "What happens when two super strong magnets collide?",
+  "ask": "What pulls you back the most?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 31.0,
+  "style": "neon-motivation",
+  "music": "risk",
+  "emotion": "fear -> hope"
+ },
+ {
+  "name": "core-014",
+  "brand": "core",
+  "posted": "2026-12-13T06:53+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1e32cb57640054285b78c5",
+  "format": "series part 2 (Sam 12 cm shorter than little brother, Christmas Eve photo, 12 minus 7 math, Grandma: back row) with number in hook + gap ask",
+  "hook": "Part two. Sam is twelve centimetres shorter than his little brother.",
+  "ask": "What's the gap between you and your brother? Comment it. Follow for part three.",
+  "cta": "link in bio",
+  "length_s": 33.1,
+  "style": "neon-story",
+  "part": 2,
+  "series": "sam-brother",
+  "emotion": "embarrassment -> pride"
+ },
+ {
+  "name": "arina-009",
+  "brand": "arina",
+  "posted": "2026-12-13T08:00+01:00",
+  "slot": "08:00 Europe/Berlin",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1e32d574fb1334093477e8",
+  "clip": "painting-02.mp4",
+  "hook": "AI copies artists' work in seconds. I painted this by hand 😤",
+  "question": "Should AI be allowed to copy real artists?",
+  "region_hashtags": [
+   "#artuk",
+   "#belgiumart"
+  ],
+  "music_offset": 18.0,
+  "length_s": 10.6,
+  "emotion": "anger"
  }
 ]

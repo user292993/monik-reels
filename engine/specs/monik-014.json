@@ -1,0 +1,30 @@
+{
+ "name": "monik-014",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "risk",
+ "caption": "What happens when two super strong magnets collide? What pulls you back the most? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #mindset #physics #risk",
+ "tiktok_title": "When two strong magnets collide",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["TWO MAGNETS", "COLLIDE?"], "red": ["COLLIDE?"],
+   "say": "What happens when two super strong magnets collide?"},
+  {"type": "neon", "set": "burst", "arrow": "SNAP", "lines": ["THEY", "SHATTER"], "red": ["SHATTER"],
+   "say": "They don't just click. They can shatter. Sharp chips fly out."},
+  {"type": "neon", "set": "words", "red": ["this."],
+   "say": "A finger in between gets pinched hard. Never try this."},
+  {"type": "neon", "set": "words", "red": ["see."], "pause": 0.5,
+   "say": "Here's the twist. The danger isn't the magnet. It's the pull you don't see."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "couch", "lines": ["THE PULL", "OF COMFORT"], "red": ["COMFORT"],
+   "say": "You and bro feel that pull every day. Scroll. Sleep. Repeat."},
+  {"type": "neon", "set": "words", "red": ["years."],
+   "say": "It feels safe. But it slowly eats your best years."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["LEARN", "FIRST"], "red": ["LEARN"], "drop": true,
+   "say": "No cap. Learning first makes the risk smaller. Start with one skill."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["WHAT PULLS", "YOU BACK?"], "red": ["BACK?"],
+   "say": "What pulls you back the most?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}
