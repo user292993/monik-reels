@@ -1,0 +1,33 @@
+{
+ "name": "yt-003",
+ "brand": "facts",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.15,
+ "music": "risk",
+ "title": "This fish hatched in the 1800s. It's still swimming #shorts",
+ "description": "Scientists counted the yearly growth rings in the ear stones of blue suckers from Montana's Missouri River and found fish about 130 years old, hatched in the 1800s, far older than anyone thought. Most of the oldest fish hatched before the big dams were built, and young blue suckers are now scarce.\n\nSources: Communications Biology (November 2026), University of Minnesota Duluth, Montana Fish, Wildlife & Parks and University of Hawai'i at Manoa. ScienceDaily, 4 December 2026. Wired2Fish, 7 December 2026. A-Z Animals, December 2026.\n\nWhat's the oldest animal you've ever seen? Tell me in the comments.\n\n#shorts #facts #fish #science #animals",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "130", "lines": ["130 YEARS", "OLD FISH"], "red": ["130"],
+   "say": "A fish in a Montana river is about one hundred thirty years old."},
+  {"type": "neon", "set": "words", "red": ["flew."],
+   "say": "It hatched in the eighteen hundreds. Before the first airplane flew."},
+  {"type": "neon", "set": "spot", "prop": "none", "pose": "stand", "lines": ["BLUE SUCKER"], "red": ["SUCKER"],
+   "say": "It's called a blue sucker. A big fish of the Missouri River."},
+  {"type": "neon", "set": "ring", "center": "1 RING", "lines": ["EAR STONES", "1 RING = 1 YEAR"], "red": ["RING"],
+   "say": "Scientists counted rings in its tiny ear stones. One ring for every year."},
+  {"type": "neon", "set": "words", "red": ["long."],
+   "say": "Nobody thought this fish could live that long. Not even close."},
+  {"type": "neon", "set": "words", "red": ["part."], "pause": 0.5,
+   "say": "But that's not the sad part."},
+  {"type": "neon", "set": "ring", "center": "DAMS", "lines": ["BEFORE", "THE DAMS"], "red": ["DAMS"], "drop": true,
+   "say": "Most of the oldest fish hatched before the big dams were built."},
+  {"type": "neon", "set": "spot", "prop": "none", "pose": "slump", "lines": ["FEW", "YOUNG FISH"], "red": ["FEW"],
+   "say": "The dams changed the river. Now young blue suckers are hard to find."},
+  {"type": "neon", "set": "words", "red": ["follow."],
+   "say": "The old ones keep swimming. But very few young ones follow."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["OLDEST ANIMAL", "YOU'VE SEEN?"], "red": ["OLDEST"],
+   "say": "What's the oldest animal you've ever seen? Tell me below."},
+  {"type": "cta", "mode": "bio", "say": "Follow for a new fact every eight hours.", "lines": ["FOLLOW", "3 FACTS A DAY"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

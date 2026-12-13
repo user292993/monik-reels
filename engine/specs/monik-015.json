@@ -1,0 +1,30 @@
+{
+ "name": "monik-015",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "energetic",
+ "caption": "What happens if you step on thin ice over a strong current? Which one is thin ice for you: the job or the store? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #mindset #bro #risk",
+ "tiktok_title": "Thin ice over a strong current",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["THIN ICE", "STRONG CURRENT?"], "red": ["CURRENT?"],
+   "say": "What happens if you step on thin ice over a strong current?"},
+  {"type": "neon", "set": "burst", "arrow": "CRACK", "lines": ["LOOKS", "SOLID"], "red": ["SOLID"],
+   "say": "It looks solid. But the moving water eats it from below."},
+  {"type": "neon", "set": "words", "red": ["there."],
+   "say": "It can crack without warning. The cold makes you gasp. Never walk there."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "desk", "lines": ["BRO PLAYED", "SAFE"], "red": ["SAFE"],
+   "say": "Bro said a store was thin ice. So he stayed at the job he hated."},
+  {"type": "neon", "set": "words", "red": ["ice."], "pause": 0.5,
+   "say": "Here's the twist. The job was the thin ice."},
+  {"type": "neon", "set": "days", "from": 1, "to": 900, "label": "SAME DAY", "lines": ["SAME DAY", "AGAIN"], "red": ["AGAIN"],
+   "say": "Same day, again and again. It melted his years from below."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["LEARN", "FIRST"], "red": ["LEARN"], "drop": true,
+   "say": "You did it different. You learned first. One skill a day. No cap."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["JOB OR", "STORE?"], "red": ["STORE?"],
+   "say": "Which one is thin ice for you? The job, or the store?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

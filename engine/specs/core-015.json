@@ -1,0 +1,29 @@
+{
+ "name": "core-015",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. Final part: Ben posts the Christmas photo. Sam is in the back row. Front row or back row in your family photo? Height Booster. Link in bio. #height #brothers #christmasphoto #confidence #heightbooster",
+ "tiktok_title": "Final part: the Christmas photo is out",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "BACK ROW", "lines": ["BACK ROW", "FIRST TIME"], "red": ["BACK"],
+   "say": "Final part. Sam is in the back row. For the first time ever."},
+  {"type": "neon", "set": "words", "red": ["chat."],
+   "say": "His little brother Ben posts the Christmas photo in the family chat."},
+  {"type": "neon", "set": "crowd", "lit": 0.15, "lines": ["20 YEARS", "FRONT ROW"], "red": ["FRONT"],
+   "say": "Twenty years of photos. Sam was always in the front row. Always."},
+  {"type": "neon", "set": "words", "red": ["tall?"], "pause": 0.5,
+   "say": "Then their uncle replies. Wait. When did Sam get so tall?"},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER", "+7 CM"], "red": [], "drop": true,
+   "say": "Nobody knew. Height Booster insoles, hidden in his shoes. Plus seven centimetres while he wears them."},
+  {"type": "neon", "set": "ring", "center": "5 CM", "lines": ["GAP:", "5 CM"], "red": ["5"],
+   "say": "The gap to Ben is just five now. Ben sends one word. Respect."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["HE SMILED"], "red": ["SMILED"],
+   "say": "Sam saves the photo. No cap, he finally likes how he looks."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["FRONT ROW", "OR BACK?"], "red": ["BACK?"],
+   "say": "Front row or back row in your family photo? Comment your height."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

@@ -658,5 +658,61 @@
   "length_s": 42.0,
   "music": "energetic",
   "style": "neon-fact"
+ },
+ {
+  "name": "monik-015",
+  "brand": "monik",
+  "posted": "2026-12-13T15:05+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 466263380,
+  "format": "curiosity hook (thin ice over strong current?) -> true answer (current thins ice from below, cracks without warning, cold shock; never walk there) -> twist (bro's safe job was the thin ice) -> you learned first",
+  "hook": "What happens if you step on thin ice over a strong current?",
+  "ask": "Which one is thin ice for you? The job, or the store?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 31.7,
+  "style": "neon-story",
+  "music": "energetic",
+  "emotion": "fear -> hope"
+ },
+ {
+  "name": "core-015",
+  "brand": "core",
+  "posted": "2026-12-13T15:00+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1ea4fe74fb133409573d9d",
+  "format": "series finale (Sam back row in Christmas photo, uncle: when did Sam get so tall?, gap 5 cm, brother: respect)",
+  "hook": "Final part. Sam is in the back row. For the first time ever.",
+  "ask": "Front row or back row in your family photo? Comment your height.",
+  "cta": "link in bio",
+  "length_s": 34.7,
+  "style": "neon-story",
+  "part": 3,
+  "series": "sam-brother",
+  "emotion": "embarrassment -> pride"
+ },
+ {
+  "name": "arina-010",
+  "brand": "arina",
+  "posted": "2026-12-13T19:30+01:00",
+  "slot": "19:30 Europe/Berlin",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1ea50a74fb133409574719",
+  "clip": "painting-01.mp4",
+  "hook": "If you think AI can replace painters, watch this 😤",
+  "question": "Still think AI can replace this?",
+  "region_hashtags": [
+   "#dutchart",
+   "#europeanart"
+  ],
+  "music_offset": 25.9,
+  "length_s": 10.6,
+  "emotion": "anger"
  }
 ]
