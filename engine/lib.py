@@ -171,14 +171,16 @@ def _vignette():
 
 VIG = _vignette()
 _rng = np.random.default_rng(7)
-GRAIN = [(_rng.normal(0, 4.0, (H // 2, W // 2, 1))).astype(np.float32) for _ in range(6)]
+# 2026-12-14: the old animated film grain (sigma 4, new pattern every frame) was removed.
+# Moving noise eats most of the bitrate when TikTok/Instagram/YouTube re-encode at a few Mbps,
+# so text edges and neon glows came out blocky and smeared. Only a very light, STATIC dither
+# is kept against banding in the dark gradients (static = costs almost nothing after re-encode).
+DITHER = _rng.uniform(-0.75, 0.75, (H, W, 1)).astype(np.float32)
 
 
 def finish(img, t):
     a = np.asarray(img, dtype=np.float32)
-    g = GRAIN[int(t * FPS) % len(GRAIN)]
-    g = np.repeat(np.repeat(g, 2, axis=0), 2, axis=1)
-    a = a * VIG + g
+    a = a * VIG + DITHER
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
