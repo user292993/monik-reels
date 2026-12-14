@@ -1,0 +1,30 @@
+{
+ "name": "monik-018",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "risk",
+ "caption": "What happens if you drop molten metal into water? What's the hidden water in your plan? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #physics #bro #risk",
+ "tiktok_title": "Molten metal into water?",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["MOLTEN METAL", "IN WATER?"], "red": ["WATER?"],
+   "say": "What happens if you drop molten metal into water?"},
+  {"type": "neon", "set": "burst", "arrow": "BOOM", "lines": ["INSTANT", "STEAM"], "red": ["STEAM"],
+   "say": "The water under it turns to steam. Instantly."},
+  {"type": "neon", "set": "words", "red": ["explodes."],
+   "say": "Steam needs over a thousand times more space. So it explodes. Never try this."},
+  {"type": "neon", "set": "words", "red": ["drops"], "pause": 0.4,
+   "say": "In factories, a few drops on a wet tool can do it."},
+  {"type": "neon", "set": "spot", "pose": "walk", "prop": "start", "lines": ["NO", "LEARNING"], "red": ["LEARNING"],
+   "say": "Bro jumped into a store with zero learning. Fast and hot."},
+  {"type": "neon", "set": "words", "red": ["see."], "pause": 0.5,
+   "say": "Here's the twist. The danger was the stuff he didn't see."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["DRY IT", "FIRST"], "red": ["FIRST"], "drop": true,
+   "say": "You learned first. Products. Photos. Ads. No cap, no boom."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["HIDDEN", "WATER?"], "red": ["WATER?"],
+   "say": "What's the hidden water in your plan?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

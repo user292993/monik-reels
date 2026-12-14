@@ -802,5 +802,79 @@
   "music_offset": 24.5,
   "length_s": 10.6,
   "emotion": "anger"
+ },
+ {
+  "name": "yt-003",
+  "brand": "yt",
+  "posted": "2026-12-14T14:45+01:00",
+  "where": [
+   "youtube"
+  ],
+  "video_id": "LuJ4VGT0NpQ",
+  "url": "https://www.youtube.com/watch?v=LuJ4VGT0NpQ",
+  "topic": "blue suckers about 130 years old in Montana's Missouri River (Communications Biology, Nov 2026)",
+  "hook": "This fish hatched in the 1800s. It's still swimming.",
+  "emotion": "awe -> sadness",
+  "sources": [
+   "Communications Biology (Nov 2026)",
+   "ScienceDaily 2026-12-04",
+   "Wired2Fish 2026-12-07"
+  ],
+  "length_s": 34.9,
+  "music": "risk",
+  "style": "neon-fact",
+  "note": "rendered 2026-12-13, uploaded after the daily-limit reset"
+ },
+ {
+  "name": "monik-018",
+  "brand": "monik",
+  "posted": "2026-12-14T14:53+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 467729208,
+  "style": "neon-story",
+  "music": "risk",
+  "emotion": "shock -> relief",
+  "format": "curiosity hook (molten metal into water?) -> true answer (water under it flashes to steam, >1000x volume, explodes; never try) -> twist (danger is what you don't see) -> bro jumped in with zero learning, you learned first",
+  "hook": "What happens if you drop molten metal into water?",
+  "ask": "What's the hidden water in your plan?",
+  "cta": "Comment e-commerce for more information.",
+  "length_s": 31.3
+ },
+ {
+  "name": "core-018",
+  "brand": "core",
+  "posted": "2026-12-14T14:49+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1ff3fd31b709bd68389580",
+  "style": "neon-fact",
+  "emotion": "embarrassment -> pride",
+  "format": "one-off interactive number fact (men in England ~176 cm, NHS Health Survey for England 2019/2021: 175.5/175.9) + '176 minus your height' + Jack 169 at London office party photo, +7 cm, gap 0",
+  "hook": "The average man in England is about 1 metre 76.",
+  "ask": "What's your gap to an English man? Comment your number.",
+  "cta": "Height Booster. Link in bio.",
+  "length_s": 37.5
+ },
+ {
+  "name": "arina-012",
+  "brand": "arina",
+  "posted": "2026-12-14T19:30+01:00",
+  "slot": "19:30 Europe/Berlin",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1ff4086f546ceb92c4c899",
+  "clip": "painting-05.mp4",
+  "hook": "Every brushstroke here is mine. No AI. No filter 🖌️",
+  "question": "Can you feel the difference from AI?",
+  "music_offset": 15.2,
+  "region_hashtags": [
+   "#kunst",
+   "#belgiumart"
+  ]
  }
 ]
