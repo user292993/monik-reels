@@ -15,6 +15,7 @@ Sets (p["set"]):
   path   : segmented road, the figure walks to a glowing star; "goal" (under the star), "note" (under the road)
   tall   : (Core) hero between taller friends rises `cm` on glowing insoles, "+N CM"; `others` (default 2)
   burst  : figure surrounded by noise lines that fade, then one arrow out; "arrow" (label at the arrow)
+  versus : split screen, left = hard way (red, slumps), right = better way (glow burst at "turn"); "left", "right", "tags" [l, r], "rise" (px)
 Every set takes "lines" (1-2 big headline lines, ALL CAPS; words appear in time with the voice) and "red"
 (words drawn in red neon). Without "lines", the spoken words are used.
 """
@@ -405,7 +406,60 @@ def s_tall(c, t, dur, p, k):
         c.drawString(s, x - f.measureText(s) / 2, FLOOR - up - 330, f, paint((255, 196, 60)))
 
 
-SETS = {"tall": s_tall, "spot": s_spot, "ring": s_ring, "crowd": s_crowd, "days": s_days, "path": s_path, "burst": s_burst}
+GREEN = (60, 230, 120)
+
+
+def _tag(c, x, y, text, col, a=255):
+    """Rounded stat card (e.g. 5'4 in red, 5'8 in green) centred at x, bottom at y."""
+    f = skia.Font(TF_BLACK, 64)
+    w = f.measureText(text) + 56
+    r = skia.Rect.MakeLTRB(x - w / 2, y - 92, x + w / 2, y)
+    c.drawRoundRect(r, 18, 18, paint(col, 0.55 * a, blur=16))
+    c.drawRoundRect(r, 18, 18, paint(col, a))
+    c.drawString(text, x - f.measureText(text) / 2, y - 24, f, paint((0, 0, 0), a))
+
+
+def s_versus(c, t, dur, p, k):
+    """Split-screen comparison (owner request 2026-12-14, after the vidIQ outlier analysis):
+    left = the hard / wrong way (red, figure slumps), right = the better way (white/green, figure rises
+    with a glow burst at `turn` share of the scene). Params: left, right (column labels), tags [l, r]
+    (stat cards over the figures, e.g. ["5'4", "5'8"]), turn (0..1, default 0.45), rise (px, default 0)."""
+    L, R = W * 0.27, W * 0.73
+    c.drawLine(W / 2, 760, W / 2, FLOOR, paint(WHITE, 60, 3))
+    floor(c)
+    f = skia.Font(TF_BLACK, 58)
+    for x, lab, col in ((L, p.get("left", ""), RED), (R, p.get("right", ""), WHITE)):
+        if lab:
+            c.drawString(lab, x - f.measureText(lab) / 2, 840, f, paint(col, 150, blur=12))
+            c.drawString(lab, x - f.measureText(lab) / 2, 840, f, paint(col))
+    turn = p.get("turn", 0.45)
+    kk = ease((k - turn) / 0.18)
+    # left: struggles, then slumps
+    figure(c, L, FLOOR, 1.15, "slump" if k > turn * 0.5 else "stand", 0, (200, 200, 210))
+    # right: dim until the turn, then a burst + glow and an optional rise
+    rise = p.get("rise", 0) * kk
+    if kk > 0:
+        p2 = skia.Paint(AntiAlias=True)
+        p2.setShader(skia.GradientShader.MakeRadial(skia.Point(R, FLOOR - 150 - rise), 380, [C(255, 255, 255, 70 * kk), C(0, 0, 0, 0)]))
+        c.drawRect(skia.Rect.MakeWH(W, H), p2)
+        if kk < 1:
+            for i in range(10):
+                a = i * 36 + 8
+                r0, r1 = 160 + 260 * kk, 230 + 330 * kk
+                cx, cy = R, FLOOR - 150 - rise
+                c.drawLine(cx + r0 * math.cos(math.radians(a)), cy + r0 * math.sin(math.radians(a)),
+                           cx + r1 * math.cos(math.radians(a)), cy + r1 * math.sin(math.radians(a)), paint(WHITE, 220 * (1 - kk), 6))
+    if rise > 0:
+        c.drawRoundRect(skia.Rect.MakeLTRB(R - 50, FLOOR - rise, R + 50, FLOOR), 8, 8, paint((255, 196, 60), 200, blur=14))
+        c.drawRoundRect(skia.Rect.MakeLTRB(R - 50, FLOOR - rise, R + 50, FLOOR), 8, 8, paint((255, 196, 60)))
+    figure(c, R, FLOOR - rise, 1.15, "stand", 0, WHITE, 110 + 145 * kk)
+    tags = p.get("tags")
+    if tags:
+        _tag(c, L, FLOOR - 390, tags[0], RED)
+        _tag(c, R, FLOOR - 390 - rise, tags[1], GREEN if kk > 0 or not p.get("rise") else DIM)
+
+
+SETS = {"versus": s_versus, "tall": s_tall, "spot": s_spot, "ring": s_ring, "crowd": s_crowd, "days": s_days, "path": s_path, "burst": s_burst}
 
 
 def render(kind, t, dur, p, words):
