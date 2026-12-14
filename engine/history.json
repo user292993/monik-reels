@@ -748,5 +748,59 @@
   "length_s": 35.5,
   "style": "neon-fact",
   "emotion": "embarrassment -> pride"
+ },
+ {
+  "name": "monik-017",
+  "brand": "monik",
+  "posted": "2026-12-14T06:53+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 467132212,
+  "format": "curiosity hook (can ordinary glass stop a bullet?) -> true answer (one sheet shatters; bullet-resistant glass = many thin glass/plastic layers that each absorb part of the hit) -> twist (you don't need to be strong, you need layers) -> one skill a day",
+  "hook": "Can ordinary glass actually stop a bullet?",
+  "ask": "What's your first layer going to be?",
+  "cta": "comment E-COMMERCE",
+  "length_s": 34.6,
+  "style": "neon-motivation",
+  "music": "energetic",
+  "emotion": "frustration -> hope"
+ },
+ {
+  "name": "core-017",
+  "brand": "core",
+  "posted": "2026-12-14T06:49+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b1f8362409ff95798b3fc9f",
+  "format": "one-off interactive number fact (German men 1.79 m, Destatis Mikrozensus 2025) + '179 minus your height' + Ali 171 at Berlin Christmas market selfie, +7 cm, gap 1",
+  "hook": "The average German man is 1 metre 79.",
+  "ask": "What's your gap to a German man? Comment your number.",
+  "cta": "link in bio",
+  "length_s": 38.7,
+  "style": "neon-fact",
+  "emotion": "embarrassment -> pride"
+ },
+ {
+  "name": "arina-011",
+  "brand": "arina",
+  "posted": "2026-12-14T08:00+01:00",
+  "slot": "08:00 Europe/Berlin",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b1f836c5764005428c08832",
+  "clip": "painting-04.mp4",
+  "hook": "Real artists are losing work to AI. I refuse to stop 😤",
+  "question": "Is a hand-painted original worth more than AI?",
+  "region_hashtags": [
+   "#londonart",
+   "#germanartist"
+  ],
+  "music_offset": 24.5,
+  "length_s": 10.6,
+  "emotion": "anger"
  }
 ]

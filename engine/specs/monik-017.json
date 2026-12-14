@@ -1,0 +1,32 @@
+{
+ "name": "monik-017",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "energetic",
+ "caption": "Can ordinary glass stop a bullet? What's your first layer going to be? Comment E-COMMERCE for more information. (Fictional story. Results vary.) #ecommerce #onlinebusiness #mindset #physics #bro",
+ "tiktok_title": "Can glass stop a bullet?",
+ "scenes": [
+  {"type": "neon", "set": "ring", "center": "?", "lines": ["GLASS VS", "BULLET?"], "red": ["BULLET?"],
+   "say": "Can ordinary glass actually stop a bullet?"},
+  {"type": "neon", "set": "burst", "arrow": "SHATTERS", "lines": ["ONE", "LAYER"], "red": ["LAYER"],
+   "say": "No. One sheet of glass just shatters."},
+  {"type": "neon", "set": "words", "red": ["layers"],
+   "say": "But bulletproof glass is not one sheet. It's many thin layers. Glass, then plastic, then glass."},
+  {"type": "neon", "set": "words", "red": ["stops."], "pause": 0.4,
+   "say": "Each layer takes a little hit. And the bullet stops."},
+  {"type": "neon", "set": "words", "red": ["thin"], "pause": 0.5,
+   "say": "Here's the twist. You don't need to be strong. You need layers."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "couch", "lines": ["ONE BIG", "LEAP?"], "red": ["LEAP?"],
+   "say": "Bro waits for one big brave move. It never comes."},
+  {"type": "neon", "set": "days", "from": 1, "to": 30, "label": "ONE SKILL A DAY", "lines": ["LAYER", "BY LAYER"], "red": ["LAYER"],
+   "say": "You add one thin layer a day. Products. Photos. Ads. No cap."},
+  {"type": "neon", "set": "path", "goal": "YOUR OWN STORE", "lines": ["HITS", "DON'T BREAK"], "red": ["BREAK"], "drop": true,
+   "say": "So when the first flop hits, you don't break. You keep building."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["FIRST", "LAYER?"], "red": ["LAYER?"],
+   "say": "What's your first layer going to be?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}
