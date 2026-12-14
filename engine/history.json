@@ -876,5 +876,69 @@
    "#kunst",
    "#belgiumart"
   ]
+ },
+ {
+  "name": "monik-019",
+  "brand": "monik",
+  "posted": "2026-12-14T22:52+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 468494352,
+  "look": "phone",
+  "structure": "guess-the-number",
+  "trigger": "guess before the reveal",
+  "episode": "Day 1",
+  "style": "neon-story",
+  "music": "energetic",
+  "emotion": "frustration -> relief",
+  "format": "matrix hook (Day 1, zero orders) -> bro's 2 am text -> 1,000 looked, 0 bought, guess why -> reveal: blurry copied photos, learned real ones -> order #1",
+  "hook": "Me and bro. Day 1 of escaping the matrix. Zero orders.",
+  "ask": "Did you guess it? Comment what you'd fix first.",
+  "cta": "Comment e-commerce for more information.",
+  "length_s": 22.8
+ },
+ {
+  "name": "core-019",
+  "brand": "core",
+  "posted": "2026-12-14T22:48+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b206420c949f595f7e18b02",
+  "look": "phone",
+  "structure": "personal number",
+  "trigger": "personal number",
+  "style": "neon-fact",
+  "emotion": "embarrassment -> pride",
+  "format": "one-off interactive number fact (US men ~175 cm, CDC NHANES) + '175 minus your height' + Mike 168 bottom-left in the bar group pic, +7 cm, gap 0; versus hook + chat + counter + split",
+  "hook": "The average American man is 1 metre 75.",
+  "ask": "What's your gap? Comment your number.",
+  "cta": "Height Booster. Link in bio.",
+  "length_s": 24.6
+ },
+ {
+  "name": "yt-004",
+  "brand": "yt",
+  "posted": null,
+  "status": "pending_upload",
+  "where": [
+   "youtube (pending)"
+  ],
+  "video_url": "https://raw.githubusercontent.com/user292993/monik-reels/yt-media/yt-004.mp4",
+  "topic": "deepest explosive volcanic eruption ever found, ~6,000 m down in the Mariana Trench (Frontiers in Earth Science, Nov 2026)",
+  "hook": "Scientists found signs of a volcanic explosion six kilometres under the sea.",
+  "emotion": "awe -> mystery",
+  "sources": [
+   "Frontiers in Earth Science 2026 (Stern, UT Dallas)",
+   "ScienceDaily 2026-12-09",
+   "Live Science 2026-11-23",
+   "Honolulu Star-Advertiser 2026-11-27"
+  ],
+  "length_s": 39.3,
+  "music": "energetic",
+  "style": "neon-fact",
+  "note": "Windsor daily upload limit reached at 22:48 Berlin; upload in the next run after 09:00 Berlin (the 14:40 run)"
  }
 ]

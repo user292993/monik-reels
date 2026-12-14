@@ -1,19 +1,13 @@
 {
- "name": "yt-003",
+ "name": "yt-004",
  "status": "pending_upload",
- "reason": "Windsor daily YouTube limit (1/day) reached 2026-12-13 15:00 Berlin",
- "video_url": "https://raw.githubusercontent.com/user292993/monik-reels/yt-media/yt-003.mp4",
- "spec": "engine/specs/yt-003.json",
- "topic": "blue suckers in Montana's Missouri River live ~130 years (Communications Biology, Nov 2026)",
- "hook": "A fish in a Montana river is about one hundred thirty years old.",
- "emotion": "awe -> sadness",
- "sources": [
-  "Communications Biology, Nov 2026 (UMN Duluth, Montana FWP, U Hawaii)",
-  "ScienceDaily 2026-12-04",
-  "Wired2Fish 2026-12-07",
-  "A-Z Animals Dec 2026"
- ],
- "length_s": 34.9,
- "music": "risk",
+ "reason": "Windsor daily YouTube limit (1/day) reached 2026-12-14 22:48 Berlin",
+ "video_url": "https://raw.githubusercontent.com/user292993/monik-reels/yt-media/yt-004.mp4",
+ "spec": "engine/specs/yt-004.json",
+ "topic": "deepest explosive volcanic eruption, Mariana Trench (Frontiers in Earth Science, Nov 2026)",
+ "hook": "Scientists found signs of a volcanic explosion six kilometres under the sea.",
+ "emotion": "awe -> mystery",
+ "length_s": 39.3,
+ "music": "energetic",
  "style": "neon-fact"
 }

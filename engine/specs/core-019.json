@@ -1,0 +1,27 @@
+{
+ "name": "core-019",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. The average American man is about 175 cm (5'9). 175 minus your height: what's your gap? Height Booster. Link in bio. #height #heightbooster #confidence #usa",
+ "tiktok_title": "175 minus your height. Your gap?",
+ "scenes": [
+  {"type": "neon", "set": "versus", "instant": true, "left": "HIM", "right": "YOU?", "tags": ["175 CM", "?"], "turn": 0.7, "lines": ["US MEN", "175 CM"], "red": ["175"],
+   "say": "The average American man is 1 metre 75.",
+   "say_tts": "The average American man is one metre seventy five."},
+  {"type": "counter", "top": "175 MINUS 168", "from": 0, "to": 7, "suffix": " CM", "bottom": "MIKE'S GAP", "hl": ["math."],
+   "say": "Do the math. 175 minus your height. Mike is 168. Gap: seven.",
+   "say_tts": "Do the math. One seventy five, minus your height. Mike is one sixty eight. Gap: seven."},
+  {"type": "chat", "chat_title": "The boys", "messages": [["Ryan", "group pic from the bar"], ["Ryan", "mike where are you"], ["me", "bottom left. again."]], "hl_red": ["Again."],
+   "say": "Group photo from the bar. Mike? Bottom left. Again."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER", "+7 CM"], "red": [], "drop": true, "pause": 0.4,
+   "say": "So he slid in Height Booster insoles. Plus seven centimetres while he wears them."},
+  {"type": "split", "left": ["BEFORE", "GAP: 7", "bottom left"], "right": ["NOW", "GAP: 0", "back row"], "hl": ["Zero."],
+   "say": "His gap? Zero. Back row, with the boys."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR GAP?"], "red": ["GAP?"],
+   "say": "What's your gap? Comment your number."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}

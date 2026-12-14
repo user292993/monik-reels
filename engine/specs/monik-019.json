@@ -1,0 +1,26 @@
+{
+ "name": "monik-019",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "energetic",
+ "caption": "Day 1 of escaping the matrix: a thousand people looked at our store and nobody bought. Guess why? What would you fix first? Fictional story. Results vary. #ecommerce #onlinestore #sidehustle #shopify",
+ "tiktok_title": "Day 1. Zero orders.",
+ "scenes": [
+  {"type": "neon", "set": "matrix", "instant": true, "turn": 0.9, "lines": ["DAY 1", "0 ORDERS"], "red": ["0"],
+   "say": "Me and bro. Day 1 of escaping the matrix. Zero orders."},
+  {"type": "chat", "chat_title": "BRO", "messages": [["BRO", "store is live"], ["BRO", "still 0 orders"], ["me", "why??"]], "hl_red": ["nothing."],
+   "say": "Bro texts me at 2 am. Still nothing."},
+  {"type": "counter", "top": "PEOPLE LOOKED", "from": 0, "to": 1000, "bottom": "0 BOUGHT", "hl": ["Guess"],
+   "say": "A thousand people looked. Nobody bought. Guess why."},
+  {"type": "split", "left": ["BEFORE", "BLURRY", "copied photos"], "right": ["AFTER", "REAL PHOTOS", "shot at home"], "drop": true, "pause": 0.4, "hl_red": ["Blurry,"],
+   "say": "Blurry, copied photos. So we learned to shoot real ones."},
+  {"type": "counter", "top": "THEN, ONE NIGHT", "from": 0, "to": 1, "prefix": "ORDER #", "bottom": "NO CAP", "hl": ["one."],
+   "say": "Then, one night. Order number one."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "none", "lines": ["DID YOU", "GUESS IT?"], "red": ["GUESS"],
+   "say": "Did you guess it? Comment what you'd fix first."},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.",
+   "say_tts": "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}
