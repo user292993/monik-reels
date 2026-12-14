@@ -101,6 +101,14 @@ Every video must make the viewer feel something strong: anger, sadness, frustrat
 - Rotate questions and log which one was used in history.json (`ask` field) so the learnings can compare comment counts.
 - Avoid the bait Instagram and TikTok demote: no "like if…", "tag 3 friends", "comment YES", "share or bad luck", no vote-by-reaction.
 
+### MONIK ACADEMY theme: "me and bro escaping the matrix" (owner request 2026-12-14; the frame for EVERY MONIK video)
+- Every MONIK video is an episode of one running story: YOU (me) and BRO trying to escape the matrix. The matrix = the loop everyone is stuck in (alarm, school or the 9-5, scrolling, same day again). The way out = learning to sell online, one skill at a time. Recurring characters + episodes make people stay and come back: number them ("Day 1", "Day 12", "Part 3") and log `episode` in history.json; end some with "Follow for day N" and really make day N later.
+- Visual: the new neon `matrix` set (falling wall of routine words: 9-5, ALARM, BOSS, BILLS, SCROLL, REPEAT...; YOU in red, BRO in white; at `turn` a glowing gap opens; `"escape": true` walks them out). Use it for the hook (with `"instant": true`) or the turning point, mixed with `versus` (YOUR DAY vs BRO'S DAY, THE MATRIX vs YOUR STORE), `ring`/`counter` (orders, days), `spot`, `path`.
+- Hook examples (e-commerce from the first second, 15-20 s total): "Me and bro, day 1 of escaping the matrix. Zero orders." / "The matrix wants you scrolling. Bro's building a store." / "Same alarm. Same bus. Same day. Me and bro are out." / "Day 30 of escaping the matrix. Bro wanted to quit."
+- Story beats stay the course message: they get stuck, someone laughs, bro almost quits, they keep learning (product, photos, page, ads), first order lands. Clearly fictional, no money amounts, no "rich", no guarantees.
+- Moderation: "escaping the matrix" is fine in the voice, on screen and in the caption text, but never as a hashtag (#escapethematrix is tied to banned get-rich content) and no "red pill / blue pill", no references to real influencers. Hashtags stay #ecommerce #onlinestore #sidehustle #shopify.
+- Physics/curiosity hooks are dropped for MONIK while this theme runs (replaces the "1 in 4" test).
+
 ### Retention rules from the vidIQ outlier analysis (owner approved 2026-12-14; MONIK + Core; override older length/hook rules where they clash)
 Analysed: @autods "DROPSHIPPING vs AI DROPSHIPPING" (73K views, 30x its median; dark background, stick figures, a split screen: almost our neon style), @factopia_official "why being short is an advantage" (12M, 4,389x), @itsjaydendo height insoles skit (1.2M, 188x), @heightheory height animation (1.1M). What they all do and we didn't:
 1. **Length 15-20 s** (MONIK and Core). 5-7 scenes, about 35-50 spoken words in total. Completion rate decides reach; at 31-38 s most viewers left before half.

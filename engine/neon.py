@@ -15,6 +15,7 @@ Sets (p["set"]):
   path   : segmented road, the figure walks to a glowing star; "goal" (under the star), "note" (under the road)
   tall   : (Core) hero between taller friends rises `cm` on glowing insoles, "+N CM"; `others` (default 2)
   burst  : figure surrounded by noise lines that fade, then one arrow out; "arrow" (label at the arrow)
+  matrix : falling routine-words "code" wall, YOU + BRO; a glowing gap opens at "turn", "escape": true walks them out
   versus : split screen, left = hard way (red, slumps), right = better way (glow burst at "turn"); "left", "right", "tags" [l, r], "rise" (px)
 Every set takes "lines" (1-2 big headline lines, ALL CAPS; words appear in time with the voice) and "red"
 (words drawn in red neon). Without "lines", the spoken words are used.
@@ -459,7 +460,55 @@ def s_versus(c, t, dur, p, k):
         _tag(c, R, FLOOR - 390 - rise, tags[1], GREEN if kk > 0 or not p.get("rise") else DIM)
 
 
-SETS = {"versus": s_versus, "tall": s_tall, "spot": s_spot, "ring": s_ring, "crowd": s_crowd, "days": s_days, "path": s_path, "burst": s_burst}
+_MX_WORDS = ["9-5", "ALARM", "BOSS", "BILLS", "SCROLL", "REPEAT", "TRAFFIC", "SAME DAY", "OVERTIME", "WAIT"]
+
+
+def s_matrix(c, t, dur, p, k):
+    """'Me and bro escaping the matrix' (owner theme 2026-12-14): falling columns of daily-routine words
+    and digits; two figures (labels `hero`, `friend`, default YOU / BRO). At `turn` (0..1, default 0.5) a
+    glowing gap opens in the code wall and, if `escape` is true, they walk out through it.
+    `wall_words` overrides the falling words."""
+    words = p.get("wall_words", _MX_WORDS)
+    f = skia.Font(TF_BOLD, 34)
+    cols = 11
+    for i in range(cols):
+        x = 40 + i * 96
+        speed = 260 + (i * 73) % 180
+        off = (t * speed + i * 211) % 260
+        for j in range(-1, 9):
+            y = 600 + j * 130 + off
+            if y > FLOOR - 20 or y < 560:
+                continue
+            w = words[(i * 7 + j * 3) % len(words)] if (i + j) % 3 == 0 else "01"[(i + j) % 2]
+            a = 70 + 90 * ((j + i) % 3 == 0)
+            col = RED if (i + j) % 5 == 0 else DIM
+            c.save(); c.translate(x, y); c.rotate(90)
+            c.drawString(w, 0, 0, f, paint(col, a))
+            c.restore()
+    floor(c)
+    turn = p.get("turn", 0.5)
+    kk = ease((k - turn) / 0.25)
+    gx = W / 2
+    if kk > 0:
+        gw = 60 + 200 * kk
+        r = skia.Rect.MakeLTRB(gx - gw / 2, 760, gx + gw / 2, FLOOR)
+        c.drawRect(r, paint((0, 0, 0)))
+        c.drawRect(r, paint(WHITE, 160 * kk, blur=40))
+        c.drawRect(skia.Rect.MakeLTRB(gx - gw / 2 + 14, 774, gx + gw / 2 - 14, FLOOR), paint(WHITE, 230 * kk))
+    walk = p.get("escape", False) and kk > 0
+    m = ease((k - turn - 0.15) / 0.5) if walk else 0
+    lf = skia.Font(TF_BLACK, 46)
+    for i, (lab, x0) in enumerate(((p.get("hero", "YOU"), gx - 260), (p.get("friend", "BRO"), gx + 260))):
+        if not lab and i == 1:
+            continue
+        x = x0 + (gx - x0) * m
+        a = 255 * (1 - clamp((m - 0.85) / 0.15))
+        figure(c, x, FLOOR, 1.0, "walk" if walk else p.get("pose", "stand"), t * 9, WHITE, a)
+        if lab and a > 30:
+            c.drawString(lab, x - lf.measureText(lab) / 2, FLOOR - 330, lf, paint(RED if i == 0 else WHITE, a))
+
+
+SETS = {"matrix": s_matrix, "versus": s_versus, "tall": s_tall, "spot": s_spot, "ring": s_ring, "crowd": s_crowd, "days": s_days, "path": s_path, "burst": s_burst}
 
 
 def render(kind, t, dur, p, words):
