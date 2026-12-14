@@ -2,6 +2,9 @@
 
 Each run makes and posts **one new video for MONIK ACADEMY** and **one for Core Confidence**, after checking how earlier videos performed. Work in this order and keep it efficient: no extra renders, no full-video reviews.
 
+## THE GOAL (owner, 2026-12-14): keep people watching as long as possible
+Every decision serves one number: **how long people stay on the video** (average watch time and % of the video watched). Views follow from it. Before rendering, check the spec against "Retention rules" (15-20 s, contrast in second 0-1, something new every 1.5-2 s, open loop until the payoff, payoff by second 8-10, a loop-back ending). In learnings.md, judge every video first by % watched (avg watch time / length), then views, then comments/shares. MONIK TikTok watch time: Windsor.ai `tiktok_organic`, account `_000XcockGsHnd1aXPMSm3I13hIS4cveuS1i` (Metricool returns no TikTok watch time), same fields as Core.
+
 ## 0. Setup (fresh session)
 
 1. Attach the repo with push access (add_repo user292993/monik-reels, access "push"), clone it to `/home/claude/monik-reels`.
@@ -216,6 +219,10 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 - MONIK ACADEMY: Metricool createScheduledPost, blogId `8690898`, date = now + 3 minutes (Europe/Berlin), providers tiktok + instagram, media [link], autoPublish true. `tiktokData`: privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand false, commercialContentThirdParty false, isAigc true, title (required, short). `instagramData`: type REEL, showReelOnFeed true, isAiGenerated true.
 - Core Confidence: Buffer upload_asset (organization `6b186cd31b3f709fe6783e79`, the link), then create_post channel `6b1871715ead0a865d60511b`, schedulingType automatic, mode shareNow, assets [{video:{id}}], metadata tiktok {isAiGenerated: true, isBrandOrganic: false, isBrandedContent: false, title}.
 - Captions: one-line hook + CTA + 4–5 relevant hashtags.
+- MONIK ACADEMY caption (owner request 2026-12-14: a caption that can't get the post held back; replaces the "Comment E-COMMERCE for more information" caption ending): `<hook as one plain sentence or question> <one genuine question for the viewer> Fictional story. Results vary. #ecommerce #onlinestore #sidehustle #shopify`. The spoken CTA in the video stays as it is.
+  - Never in MONIK captions or TikTok titles: comment/DM-for-something lines ("comment X for…", "DM me", "link in bio" for the course), money or income words and signs ("money", "rich", "income", "profit", "$", "€", "passive income", "make money online", "get rich", "quit your job", "financial freedom"), guarantees ("guaranteed", "100%", "easy money", "fast"), "free", "giveaway", emoji spam, ALL CAPS sentences, more than 4 hashtags, money/MLM hashtags (#money #richlife #passiveincome #makemoneyonline #dropshipping).
+  - Example: "Same product, two stores. Only one sells. Why? Which one would you buy from? Fictional story. Results vary. #ecommerce #onlinestore #sidehustle #shopify"
+  - TikTok title: the hook only, max 6 words, no keyword or money words.
 - Caption openers (owner request 2026-12-11, always, word for word, before anything else in the caption):
   - Core Confidence: start with "Comment your height and age." then the hook, the question, "Height Booster. Link in bio." and the hashtags. Put the same opener in the spec's `caption`.
   - Arina Serzante: start with "Please rate my paintings 1-10." then the hook, the question and the hashtags.
