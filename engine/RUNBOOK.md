@@ -98,7 +98,21 @@ Every video must make the viewer feel something strong: anger, sadness, frustrat
 - Rotate questions and log which one was used in history.json (`ask` field) so the learnings can compare comment counts.
 - Avoid the bait Instagram and TikTok demote: no "like if…", "tag 3 friends", "comment YES", "share or bad luck", no vote-by-reaction.
 
-### ONE STYLE FOR ALL (owner request 2026-12-10): neon on black
+### Variety + comment triggers (owner request 2026-12-14; overrides "ONE STYLE FOR ALL" and "Engagement questions" where they clash)
+**Variety, but always quality.** Every video looked the same (neon, same voice, same structure), and TikTok/Instagram give repeated templates less reach. Rotate the LOOK, the STRUCTURE and the CTA position, and log each in history.json (`look`, `structure`) so learnings can compare them:
+- Looks (rotate, never the same look 2 videos in a row on one account): (1) `neon` (current); (2) `cartoon` (the retired cartoon metaphor scenes, see below, still in the engine); (3) `phone`: a story told on a phone screen with `chat` scenes + `counter` + `split` (THEN/NOW), with one `neon` `words` scene for the twist. Max 2 looks per video.
+- Structures (rotate): curiosity question -> answer -> twist; countdown "3 things..." (best one last, opens a loop); myth vs truth ("Everyone says X. Wrong."); POV moment ("POV: ..."); guess-the-number (viewer guesses, answer at the end).
+- Quality rules never change: 1080x1920 from the engine, venc_args(), no moving grain/noise, keyword-only top text, subtitles on, still-check the hook frame. If a look renders badly (text overflow, unreadable), fix the spec, don't post it.
+**Comment triggers (owner: "bait people to comment").** Use triggers that work WITHOUT the bait TikTok/Instagram demote (never "comment YES", "like if", "tag 3 friends", "share or bad luck"). Use 1 per video, rotate, log `trigger` in history.json:
+- Guess before the reveal: "Guess the number before I say it." (the answer comes at the end; people comment guesses early).
+- Pick a side with real stakes: "Job or store? There's no right answer. Pick one."
+- Hot take, honest: "Unpopular opinion: ..." then "Agree or not?" (a real opinion, never a fake fact; MONIK no income claims, Core no health claims).
+- Unfinished list: "I left out number 4. The best one. Guess it."
+- Personal number: "Your height minus 176. Comment your gap." (Core's best format so far).
+- Reply bait for the next video: "Best comment gets its own video." Only if the next runs really make one; log it.
+- Put the same question as the first line of the caption. Keep "Comment your height and age." (Core) and "Please rate my paintings 1-10." (Arina) openers.
+
+### (Partly replaced 2026-12-14 by "Variety + comment triggers") ONE STYLE FOR ALL (owner request 2026-12-10): neon on black
 Every MONIK ACADEMY and Core Confidence video uses the neon style only (scene type `neon`, see "energetic neon style" below), plus the `cta` scene, which turns black-and-red automatically in neon videos. Don't use `title`, `list`, `chat`, `height` or `cartoon` scenes anymore. Arina keeps her real clips.
 - MONIK: white + red neon. Sound: alternate `"music": "energetic"` and `"music": "risk"`; log it in history.json (`music` field).
 - Core Confidence: same neon look, with the `tall` set for the product moment (hero rises on glowing gold insoles, "+N CM") and the `cta` with `"mode": "bio"`. Sound: the owner's background sound (no `music` field).
