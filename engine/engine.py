@@ -80,18 +80,40 @@ def _pitch(x, sr, f):
     return np.frombuffer(r.stdout, np.float32).copy()
 
 
+def _fluent_text(s):
+    """Text the Kokoro voice reads naturally (MONIK, 2026-12-14): no symbols or internet shorthand it
+    misreads ('POV' -> 'pahv', '#1' -> 'hash one'), no pronunciation commas, one spelling of ecommerce."""
+    rep = [(r"\bPOV\b:?\s*", "Picture this: "), (r"#\s?(\d)", r"number \1"), (r"&", " and "), (r"%", " percent"),
+           (r"(?i)\be-commerce\b", "ecommerce"), (r"\bMONIK\b", "Monik"), (r"Comment,\s*ecommerce,\s*for", "Comment ecommerce for"),
+           (r"\b(\d{1,2})\s?am\b", r"\1 in the morning"), (r"\b(\d{1,2})\s?pm\b", r"\1 at night"), (r"\s{2,}", " ")]
+    for a, b in rep:
+        s = re.sub(a, b, s)
+    return s.strip()
+
+
 def prep(spec, outdir):
     import soundfile as sf
     from kokoro_onnx import Kokoro
     k = Kokoro(os.path.join(MODEL_DIR, "kokoro-v1.0.onnx"), os.path.join(MODEL_DIR, "voices-v1.0.bin"))
     voice, speed = "am_michael", 1.25  # owner request 2026-12-10: normal voice, a bit faster
+    # MONIK (owner request 2026-12-14, "weird and unclear stuff sometimes"): fluent, natural delivery.
+    # The whole scene is voiced in ONE pass so the sentences flow with natural intonation and stress
+    # (sentence-by-sentence synthesis made every fragment sound like a separate announcement), at a
+    # calmer 1.15 speed, and the text is cleaned of things the voice misreads (POV, #, &, commas hacks).
+    fluent = spec.get("brand") == "monik" or spec.get("tts") == "scene"
+    if fluent:
+        speed = spec.get("tts_speed", 1.15)
     sr, t, track, scenes = 24000, 0.0, [], []
     split = lambda txt: [p for p in re.split(r"(?<=[.!?])\s+", txt.strip()) if p]
     for i, sc in enumerate(spec["scenes"]):
         show = sc.get("show", sc["say"])
         say = sc.get("say_tts", sc["say"])
-        # each sentence is voiced on its own, with a short breath between, so sentences never run together
-        s_say, s_show = split(say), split(show)
+        if fluent:
+            say = _fluent_text(say)
+            s_say, s_show = [say], [show]
+        else:
+            # each sentence is voiced on its own, with a short breath between, so sentences never run together
+            s_say, s_show = split(say), split(show)
         if len(s_say) != len(s_show):
             s_say, s_show = [say], [show]
         pieces, ws, off = [], [], 0.0

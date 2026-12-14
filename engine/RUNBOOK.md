@@ -37,7 +37,7 @@ Scene types:
 - `cta`: MONIK: `keyword` "E-COMMERCE" (comment box). Core: `"mode": "bio"`, `lines` ["HEIGHT BOOSTER", "LINK IN BIO"], `icon` "insole".
 - Every scene needs `say` (the voiceover). Optional: `say_tts` (pronunciation variant), `hl` / `hl_red` (caption words to colour), `drop: true` on the turning-point scene (music drop), `pause`.
 - Voice (owner request 2026-12-10, replaces the deep voice): a normal male voice, a bit faster: `"voice": "am_michael", "speed": 1.25, "pitch": 1.0` on every MONIK and Core spec (also in neon videos; ignore older `"speed": 1.18`).
-- Sentences: end every sentence with . ? or ! inside `say`. The engine voices each sentence on its own with a short breath between, so "Only 1 in 7 men is 6 feet tall. Are you? Comment your height." is read as three sentences. Never write a run-on like "1 in 7 men is 6 feet tall are you comment your height". Aim for 15–20 seconds, 5–7 scenes (updated 2026-12-14). The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
+- Sentences: end every sentence with . ? or ! inside `say`. (MONIK: voiced per scene in one pass, see "MONIK voiceover: fluent, natural sentences".) For Core and YouTube the engine voices each sentence on its own with a short breath between, so "Only 1 in 7 men is 6 feet tall. Are you? Comment your height." is read as three sentences. Never write a run-on like "1 in 7 men is 6 feet tall are you comment your height". Aim for 15–20 seconds, 5–7 scenes (updated 2026-12-14). The first scene is the hook: it must be understandable in 1 second, both spoken and on screen.
 
 ### Storytelling, easy language and the hook (both brands, every video; the owner's top priority)
 The owner wants videos that are easy to understand and told like a good storyteller, with a strong hook. Check every spec against this before rendering.
@@ -103,6 +103,16 @@ Every video must make the viewer feel something strong: anger, sadness, frustrat
 - Rotate questions and log which one was used in history.json (`ask` field) so the learnings can compare comment counts.
 - Avoid the bait Instagram and TikTok demote: no "like if…", "tag 3 friends", "comment YES", "share or bad luck", no vote-by-reaction.
 
+### MONIK voiceover: fluent, natural sentences (owner request 2026-12-14 night: "he is saying weird and unclear stuff sometimes. Make the voiceover fluent and normal with correct sentences and emphasis"; overrides older MONIK voice/slang/sentence rules where they clash)
+The engine now voices each MONIK scene in ONE pass (natural intonation across sentences) at speed 1.15, and `_fluent_text()` cleans what the voice misreads. Write every MONIK `say` so it sounds like a normal person telling a friend a story:
+- Correct, complete sentences with a subject and a verb, usually 6-14 words. No chains of fragments ("Me and bro. Day 1. Zero orders." / "Then, one night." / "Fast and hot."): join them with and / but / so ("Day one of escaping the matrix, and we have zero orders."). At most one deliberate one-word reaction per video.
+- Emphasis: put the word that matters at the END of the sentence, where English stresses it naturally ("...and nobody bought."). Real questions end with "?" so the voice rises. Use commas only where a speaker would really pause; never add commas to force pronunciation.
+- No shorthand the voice mangles: never "POV" (read as "pahv"), "#", "&", "%", "$", "no cap", "lowkey", "it's giving". "bro" is fine (theme). Numbers and times as words in `say`: "day one", "two in the morning", "a thousand". No ALL CAPS words in `say`.
+- CTA: `say` "Learn e-commerce with MONIK Academy. Comment e-commerce for more information." with NO `say_tts` (the engine fixes the pronunciation; the old comma version sounded choppy).
+- Length still 15-20 s target: fewer ideas, not shorter sentences. About 45-55 spoken words including the CTA, 6 scenes.
+- Self-check before rendering: read all `say` lines in a row as one paragraph. If any sentence sounds like a robot, a headline or a text message, rewrite it as spoken English.
+- Example (monik-019 rewritten): "Day one of escaping the matrix, and we have zero orders." / "Bro texts me at two in the morning: still nothing." / "A thousand people looked, and nobody bought. Can you guess why?" / "Our photos were blurry, so we learned to take real ones. And one night, our first order came in." / "Did you guess it? Tell me what you would fix first." / CTA.
+
 ### MONIK ACADEMY theme: "me and bro escaping the matrix" (owner request 2026-12-14; the frame for EVERY MONIK video)
 - Every MONIK video is an episode of one running story: YOU (me) and BRO trying to escape the matrix. The matrix = the loop everyone is stuck in (alarm, school or the 9-5, scrolling, same day again). The way out = learning to sell online, one skill at a time. Recurring characters + episodes make people stay and come back: number them ("Day 1", "Day 12", "Part 3") and log `episode` in history.json; end some with "Follow for day N" and really make day N later.
 - Visual: the new neon `matrix` set (falling wall of routine words: 9-5, ALARM, BOSS, BILLS, SCROLL, REPEAT...; YOU in red, BRO in white; at `turn` a glowing gap opens; `"escape": true` walks them out). Use it for the hook (with `"instant": true`) or the turning point, mixed with `versus` (YOUR DAY vs BRO'S DAY, THE MATRIX vs YOUR STORE), `ring`/`counter` (orders, days), `spot`, `path`.
@@ -163,7 +173,7 @@ Black background, spotlight, glowing white stick figures, red neon accents (Core
 - Scene type `neon` with `set`: `words` (only the spoken words, big, appearing one by one), `spot` (spotlight + figure; `prop` desk/door/couch/calendar/start/none, `pose` stand/slump/walk), `ring` (glowing ring; `center` text or `count` [from, to]), `crowd` (grid of figures, `lit` share turns red, `note`), `days` (hourglasses + calendar counting `from`→`to`, `label`), `path` (figure walks to a star, `goal`, `note`), `burst` (noise lines fade, one arrow out, `arrow` label).
 - Every neon scene takes `lines` (KEYWORDS only: 1–3 words per line, max 2 lines, ALL CAPS; use spoken key words so they pop in on time; a `words` scene may also go without `lines`) and `red` (words in red neon). Subtitles (owner request 2026-12-10) now run at the bottom of every neon scene too, on a dark backing, so keep `say` sentences short.
 - Short, punchy sentences, 5–7 scenes, 15–20 s (updated 2026-12-14). Slang and "you and bro" fit this style well.
-- Ending: the ask (a neon `spot` scene), then the `cta`: "Learn e-commerce with MONIK Academy. Comment e-commerce for more information." (`say_tts`: "Learn e-commerce with Monik Academy. Comment, e-commerce, for more information.").
+- Ending: the ask (a neon `spot` scene), then the `cta`: "Learn e-commerce with MONIK Academy. Comment e-commerce for more information." (no `say_tts`; see "MONIK voiceover").
 - Check three frames: hook (t=0.3), one middle scene, and the ask.
 
 ### MONIK format test (owner request, 2026-12-09): find which style performs best
@@ -185,7 +195,7 @@ Structure (now 15–20 s): 1) the question as the hook (spoken + on screen). 2) 
 - Always clearly fictional: a "he/she/POV/imagine" story, never presented as a real student, real customer or the owner's own result. Caption ends with "(Fictional story. Results vary.)".
 - No income figures (amounts), no guarantees, no timelines promising results. Exception: the two owner-approved slang lines in "TikTok slang tone". The turning point is always learning and effort (product research, hooks, product pages, ads), which is what the course teaches.
 - No real brand names (say "dream car", not a brand). No real people.
-- Ending always: "Comment e-commerce for more information." (`say_tts`: "Comment, e-commerce, for more information.") Do not mention the website or price.
+- Ending always: "Comment e-commerce for more information." (no `say_tts`; see "MONIK voiceover") Do not mention the website or price.
 - Mix in other formats too when learnings suggest it (e.g. a surprising marketing-psychology fact).
 
 ### Core Confidence: a real story, not a before/after (owner request 2026-12-10)
