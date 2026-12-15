@@ -1,0 +1,27 @@
+{
+ "name": "core-021",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. How tall is the average young man in Denmark? Guess before the answer. Did you get it right? Height Booster. Link in bio. #height #heightbooster #confidence #denmark",
+ "tiktok_title": "How tall is the average Dane?",
+ "scenes": [
+  {"type": "neon", "set": "versus", "instant": true, "left": "YOU", "right": "DENMARK", "tags": ["?", "??? CM"], "turn": 0.1, "lines": ["DENMARK", "GUESS"], "red": ["GUESS"],
+   "say": "How tall is the average young man in Denmark? Guess."},
+  {"type": "chat", "chat_title": "Copenhagen boys", "messages": [["Mads", "group photo from last night"], ["Mads", "noah where are you??"], ["me", "behind you. again."]], "hl_red": ["disappeared."],
+   "say": "Noah is 175. Next to his Danish friends, he disappeared.",
+   "say_tts": "Noah is one seventy five. Next to his Danish friends, he disappeared."},
+  {"type": "counter", "top": "YOUNG MEN IN DENMARK", "from": 160, "to": 182, "suffix": " CM", "bottom": "NOAH'S GAP: 7", "drop": true, "hl": ["182."],
+   "say": "Because the average there is 182.",
+   "say_tts": "Because the average there is one eighty two."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER"], "red": [], "pause": 0.2,
+   "say": "So he wore Height Booster insoles. Plus seven centimetres."},
+  {"type": "split", "left": ["BEFORE", "GAP: 7", "hidden"], "right": ["NOW", "GAP: 0", "in the photo"], "hl": ["Zero."],
+   "say": "His gap now? Zero."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR GUESS?"], "red": ["GUESS?"],
+   "say": "Did you guess it? Comment your height."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
