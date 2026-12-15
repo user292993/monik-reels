@@ -2,6 +2,8 @@
 
 Newest conclusions first. Each entry: date, what the numbers showed, what to do next.
 
+- 2026-12-15 (owner): MONIK ACADEMY is stopped completely. Ignore every MONIK 'next step' below, including retrying monik-020.
+
 - 2026-12-15 22:55: Core (Windsor): '<number> minus your height' beats guess-the-number at the same length (early, both <24h): core-020 (Norway, 18.9s, ~16h) 10.8s = 57% watched / 12.1% full / 275 views / 1 comment; core-021 (guess Denmark, 19.2s, ~8h) 6.5s = 34% / 7.1% full / 235 views / 0 comments. Reach of the last three (core-019..021) is 235-275 views against 537-777 for core-008..018; core-019 is now 24h old and stopped at 261, so the drop is real there. Cause still open (shorter length, fixed hashtags and the AI label all changed on 2026-12-14; keep the AI label). core-022 = the winning format again, Austria 179 cm, neon, 20.6s (a bit over target: aim for max 42 words). MONIK: monik-020 refused a THIRD time by Metricool at 22:49 (account limit, TikTok + IG): the owner must check the Metricool plan; keep trying monik-020 first, no new MONIK video until a post goes through. MONIK TikTok 167-231 views, 0 comments on all; monik-019 21% watched. MONIK IG: monik-018 14 views and monik-019 21, against 113-136 before. Arina skipped (arina-014 live 19:31), YT skipped (only the 14:40 run uploads).
 
 - 2026-12-15 (owner): YT switches from science facts to scary true-crime Shorts about real killers: fast cuts, no music, synthesized horror sounds (RUNBOOK step 8, `horror.py`, `horror_sfx.py`). yt-005 (Rodney Alcala, 35 shots in 43 s) waits for the 2026-12-16 14:40 run. Compare % watched with yt-004.

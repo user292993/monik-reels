@@ -943,8 +943,8 @@
   "ask": "Would you have quit, or stayed?",
   "cta": "Comment e-commerce for more information.",
   "length_s": 18.8,
-  "status": "not_posted",
-  "note": "2026-12-15 06:49: Metricool refused both networks: 'You have reached your Metricool account limit.' Not live anywhere. Post this video (re-render from specs/monik-020.json) before making monik-021, once Metricool accepts posts again. | 2026-12-15 14:49: second try (Metricool post 469479882, TikTok + IG) refused with the same account-limit error. Still not live anywhere. | 2026-12-15 22:49: third try (Metricool post 470218302, TikTok + IG) refused with the same account-limit error. Still not live anywhere."
+  "status": "cancelled",
+  "note": "2026-12-15 06:49: Metricool refused both networks: 'You have reached your Metricool account limit.' Not live anywhere. Post this video (re-render from specs/monik-020.json) before making monik-021, once Metricool accepts posts again. | 2026-12-15 14:49: second try (Metricool post 469479882, TikTok + IG) refused with the same account-limit error. Still not live anywhere. | 2026-12-15 22:49: third try (Metricool post 470218302, TikTok + IG) refused with the same account-limit error. Still not live anywhere. | 2026-12-15: cancelled, the owner stopped MONIK ACADEMY completely. Do not retry."
  },
  {
   "name": "core-020",

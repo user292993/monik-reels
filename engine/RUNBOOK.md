@@ -1,5 +1,8 @@
 # Runbook: one video per brand every 8 hours
 
+## MONIK ACADEMY IS PAUSED (owner request 2026-12-15: "Skip monik academy completely from now on")
+This overrides every MONIK instruction below and in the scheduled task's text. Do not write, render, post, retry (including monik-020) or read statistics for MONIK ACADEMY, on TikTok or Instagram, and do not mention it in the report. The MONIK sections stay only as reference in case the owner asks to start it again. Runs cover Core Confidence, Arina Serzante and YouTube only.
+
 Each run makes and posts **one new video for MONIK ACADEMY** and **one for Core Confidence**, after checking how earlier videos performed. Work in this order and keep it efficient: no extra renders, no full-video reviews.
 
 ## THE GOAL (owner, 2026-12-14): keep people watching as long as possible
