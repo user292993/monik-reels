@@ -1,0 +1,27 @@
+{
+ "name": "core-022",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. The average young man in Austria is about 179 cm. 179 minus your height: what's your gap? Height Booster. Link in bio. #height #heightbooster #confidence #austria",
+ "tiktok_title": "179 minus your height. Your gap?",
+ "scenes": [
+  {"type": "neon", "set": "versus", "instant": true, "left": "YOU", "right": "AUSTRIA", "tags": ["?", "179 CM"], "turn": 0.1, "lines": ["AUSTRIA", "179 CM"], "red": ["179"],
+   "say": "The average young man in Austria is 1 metre 79.",
+   "say_tts": "The average young man in Austria is one metre seventy nine."},
+  {"type": "neon", "set": "ring", "center": "179 - YOU", "lines": ["YOUR GAP?"], "red": ["GAP?"],
+   "say": "Take 179, minus your height. That's your gap.",
+   "say_tts": "Take one seventy nine, minus your height. That's your gap."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "none", "lines": ["FAMILY PHOTO", "GAP: 7"], "red": ["7"],
+   "say": "Lukas had seven. Her brothers told him: stand in front."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER"], "red": [], "drop": true, "pause": 0.3,
+   "say": "So next time, he wore Height Booster insoles. Plus seven centimetres."},
+  {"type": "neon", "set": "ring", "center": "0 CM", "lines": ["BACK ROW", "GAP: ZERO"], "red": ["ZERO"],
+   "say": "Back row. Gap: zero."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR GAP?"], "red": ["GAP?"],
+   "say": "What's yours? Comment your number."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
