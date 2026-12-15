@@ -580,7 +580,8 @@
   ],
   "length_s": 38.8,
   "music": "risk",
-  "style": "neon-fact"
+  "style": "neon-fact",
+  "channel": "OLD channel (Windsor account 191442), not the new one"
  },
  {
   "name": "monik-014",
@@ -657,7 +658,8 @@
   ],
   "length_s": 42.0,
   "music": "energetic",
-  "style": "neon-fact"
+  "style": "neon-fact",
+  "channel": "OLD channel (Windsor account 191442), not the new one"
  },
  {
   "name": "monik-015",
@@ -824,7 +826,8 @@
   "length_s": 34.9,
   "music": "risk",
   "style": "neon-fact",
-  "note": "rendered 2026-12-13, uploaded after the daily-limit reset"
+  "note": "rendered 2026-12-13, uploaded after the daily-limit reset",
+  "channel": "OLD channel (Windsor account 191442), not the new one"
  },
  {
   "name": "monik-018",
@@ -988,10 +991,9 @@
  {
   "name": "yt-004",
   "brand": "yt",
-  "posted": null,
-  "status": "pending_upload",
+  "posted": "2026-12-15T12:50+01:00",
   "where": [
-   "youtube (pending)"
+   "youtube"
   ],
   "video_url": "https://raw.githubusercontent.com/user292993/monik-reels/yt-media/yt-004.mp4",
   "topic": "deepest explosive volcanic eruption ever found, ~6,000 m down in the Mariana Trench (Frontiers in Earth Science, Nov 2026)",
@@ -1006,6 +1008,9 @@
   "length_s": 39.3,
   "music": "energetic",
   "style": "neon-fact",
-  "note": "Windsor daily upload limit reached at 22:48 Berlin; upload in the next run after 09:00 Berlin (the 14:40 run)"
+  "note": "uploaded by hand-off from the 06:40 session after the daily-limit reset; today's 1 upload is used",
+  "video_id": "hHeM1j0iLPE",
+  "url": "https://www.youtube.com/watch?v=hHeM1j0iLPE",
+  "channel": "new channel (Windsor account 202350), its first video"
  }
 ]
