@@ -103,6 +103,9 @@ def prep(spec, outdir):
     fluent = spec.get("brand") == "monik" or spec.get("tts") == "scene"
     if fluent:
         speed = spec.get("tts_speed", 1.15)
+    pitch = 1.0
+    if spec.get("brand") == "horror":  # YouTube true-crime channel (owner request 2026-12-15): slower, darker narrator
+        speed, pitch = spec.get("tts_speed", 1.08), spec.get("tts_pitch", 0.93)
     sr, t, track, scenes = 24000, 0.0, [], []
     split = lambda txt: [p for p in re.split(r"(?<=[.!?])\s+", txt.strip()) if p]
     for i, sc in enumerate(spec["scenes"]):
@@ -120,7 +123,7 @@ def prep(spec, outdir):
         for j, (ps, pw) in enumerate(zip(s_say, s_show)):
             x, sr = k.create(ps, voice=voice, speed=speed, lang="en-us")
             x = _trim(np.asarray(x, np.float32), sr)
-            x = _pitch(x, sr, 1.0)  # normal pitch (owner request 2026-12-10)
+            x = _pitch(x, sr, pitch)  # 1.0 = normal pitch (owner request 2026-12-10); lower only for horror
             for w in _word_times(pw, ps, x, sr):
                 w["t0"] += off
                 w["t1"] += off
@@ -160,7 +163,7 @@ def build_video(spec, outdir):
     TOTAL = math.ceil(tl["total"] * FPS) / FPS
     brand = spec.get("brand", "monik")
     ACC = GREEN if brand == "monik" else GOLD
-    NEON = any(sc["type"] == "neon" for sc in spec["scenes"])
+    NEON = any(sc["type"] in ("neon", "horror") for sc in spec["scenes"])
     if NEON and brand == "monik":
         ACC = (255, 46, 66)
 
@@ -527,7 +530,12 @@ def build_video(spec, outdir):
         ws = [{"w": w["w"], "t0": w["t0"] - s["t0"]} for w in s["words"]]
         return neon.render(s["set"], t - s["t0"], s["t1"] - s["t0"], p, ws)
 
-    R = {"neon": sc_neon, "cartoon": sc_cartoon, "ask": sc_ask, "title": sc_title, "chat": sc_chat, "split": sc_split, "counter": sc_counter, "list": sc_list,
+    def sc_horror(img, t, s):
+        import horror
+        ws = [{"w": w["w"], "t0": w["t0"] - s["t0"]} for w in s["words"]]
+        return horror.render(s, t - s["t0"], s["t1"] - s["t0"], ws, first=s["idx"] == 0)
+
+    R = {"horror": sc_horror, "neon": sc_neon, "cartoon": sc_cartoon, "ask": sc_ask, "title": sc_title, "chat": sc_chat, "split": sc_split, "counter": sc_counter, "list": sc_list,
          "orders": sc_orders, "height": sc_height, "cta": sc_cta, "icon": sc_title}
 
     def frame(t):
@@ -571,6 +579,22 @@ def build_audio(spec, outdir, total):
         if 0 <= i < len(buf):
             j = min(len(buf), i + len(sig))
             buf[i:j] += sig[: j - i] * g
+
+    if spec.get("brand") == "horror":
+        # no music at all: synthesized horror bed + an effect on every shot
+        import horror_sfx as HS
+        bed, hfx = HS.build(spec, tl, n)
+        x, sr = sf.read(os.path.join(outdir, "vo.wav"), dtype="float32")
+        x = HS.verb(resample_poly(x, SR, sr).astype(np.float64), 0.9, 0.10)
+        vo = np.zeros(n); vo[: min(n, len(x))] = x[:n]; vo *= 0.85 / (np.abs(vo).max() + 1e-9)
+        bed *= 0.30 / (np.abs(bed).max() + 1e-9)
+        hfx = np.tanh(hfx * 0.9); hfx *= 0.55 / (np.abs(hfx).max() + 1e-9)
+        e = np.convolve(np.abs(vo), np.ones(int(0.06 * SR)) / int(0.06 * SR), mode="same")
+        duck = 1 - 0.45 * np.clip(np.convolve((e > 0.02).astype(float), np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same"), 0, 1)
+        mx = np.tanh((vo + bed + hfx * duck) * 1.1) / np.tanh(1.1)
+        mx[-int(0.12 * SR):] *= np.linspace(1, 0, int(0.12 * SR))
+        sf.write(os.path.join(outdir, "mix.wav"), np.stack([mx, mx], 1).astype(np.float32), SR)
+        return
 
     scenes = spec["scenes"]
     drop = next((tl["lines"][i]["t0"] for i, s in enumerate(scenes) if s.get("drop")), tl["lines"][len(scenes) // 2]["t0"])

@@ -1055,5 +1055,26 @@
   ],
   "length_s": 9.4,
   "emotion": "anger"
+ },
+ {
+  "name": "yt-005",
+  "brand": "yt",
+  "posted": null,
+  "status": "pending_upload",
+  "where": [
+   "youtube (pending)"
+  ],
+  "video_url": "https://raw.githubusercontent.com/user292993/monik-reels/yt-media/yt-005.mp4",
+  "killer": "Rodney Alcala",
+  "hook": "A serial killer went on a dating show. And he won.",
+  "sources": [
+   "https://www.history.com/news/serial-killer-dating-game-rodney-alcala",
+   "https://www.biography.com/crime/rodney-alcala",
+   "https://en.wikipedia.org/wiki/Rodney_Alcala"
+  ],
+  "length_s": 43.2,
+  "shots": 35,
+  "style": "horror",
+  "note": "First video in the new true-crime style. Title, description and tags are in specs/yt-005.json. Today's upload was used by yt-004: upload in the 14:40 run on 2026-12-16."
  }
 ]

@@ -1,0 +1,55 @@
+{
+ "name": "yt-005",
+ "brand": "horror",
+ "title": "A serial killer went on a dating show. And he won. #shorts",
+ "description": "In September 1978, Rodney Alcala appeared as Bachelor Number One on the American TV show The Dating Game, and won. By then he had already murdered at least four women. Backstage, the woman who picked him felt something was wrong and refused the date. He was arrested in July 1979, was later convicted of seven murders, and died in custody in 2021.\n\nBased on a real story. Silhouettes are illustrations, not real photos.\n\nSources: History.com, \"The Serial Killer Who Appeared on The Dating Game\". Biography.com, \"Rodney Alcala\". Wikipedia, \"Rodney Alcala\".\n\nWould you have noticed? Tell me in the comments.\n\n#shorts #truecrime #serialkiller #scarystories #truestory\n\nMade with AI (voice and animation).",
+ "tags": ["true crime", "serial killer", "rodney alcala", "dating game killer", "scary stories", "true story", "shorts"],
+ "scenes": [
+  {"type": "horror", "hl_red": ["killer"], "say": "A serial killer went on a dating show. And he won.", "pause": 0.35, "shots": [
+    {"set": "stage", "pick": 0, "reveal": true, "lines": ["SERIAL KILLER"], "red": ["KILLER"], "fx": ["sub", "stinger"]},
+    {"set": "tv", "at": "dating", "inner": "man", "lines": ["DATING SHOW"], "fx": ["static"]},
+    {"set": "smile", "at": "And", "lines": ["HE WON"], "red": ["WON"], "fx": ["scrape", "sub"]}]},
+  {"type": "horror", "hl_red": ["Rodney", "Alcala."], "say": "This is a real story. His name was Rodney Alcala.", "shots": [
+    {"set": "words", "text": ["BASED ON A", "REAL STORY"], "red": ["REALSTORY"], "fx": ["sub"]},
+    {"set": "file", "at": "His", "name": "RODNEY ALCALA", "stamp": "KILLER", "fx": ["typing"]}]},
+  {"type": "horror", "say": "It's 1978. Bachelor number one smiles. The crowd loves him.", "say_tts": "It's nineteen seventy eight. Bachelor number one smiles. The crowd loves him.", "shots": [
+    {"set": "year", "from": 2026, "to": 1978, "fx": ["reverse"]},
+    {"set": "stage", "at": "Bachelor", "pick": 0, "lines": ["NUMBER ONE"], "fx": ["whip"]},
+    {"set": "smile", "at": "smiles.", "fx": ["scrape"]},
+    {"set": "tv", "at": "crowd", "inner": "text", "text": "APPLAUSE", "fx": ["crowd"]}]},
+  {"type": "horror", "hl_red": ["four", "women."], "say": "But nobody in that studio knew. He had already murdered at least four women.", "pause": 0.3, "shots": [
+    {"set": "corridor", "fx": ["whisper"]},
+    {"set": "tv", "at": "knew.", "inner": "static", "fx": ["static"]},
+    {"set": "street", "at": "already", "near": 0.1, "fx": ["thunder"]},
+    {"set": "words", "at": "four", "text": ["FOUR", "WOMEN"], "red": ["FOUR"], "fx": ["sub", "clank"]}]},
+  {"type": "horror", "say": "She can't see him. She only hears his voice. And she picks him.", "pause": 0.5, "shots": [
+    {"set": "wall", "lines": ["CAN'T SEE HIM"], "red": ["CAN'T"], "fx": ["heartbeat"]},
+    {"set": "heart", "at": "only", "fx": ["heartbeat", "breath"]},
+    {"set": "stage", "at": "And", "pick": 0, "reveal": true, "lines": ["SHE PICKS HIM"], "red": ["HIM"], "fx": ["slam"]}]},
+  {"type": "horror", "drop": true, "hl_red": ["wrong."], "say": "Backstage, they finally meet. And something feels wrong.", "pause": 0.35, "shots": [
+    {"set": "door", "lines": ["BACKSTAGE"], "fx": ["creak"]},
+    {"set": "corridor", "at": "meet.", "near": 0.3, "fx": ["breath"]},
+    {"set": "eyes", "at": "something", "fx": ["stinger"]}]},
+  {"type": "horror", "hl_red": ["creepy."], "say": "She said he was acting really creepy. She refused to go.", "shots": [
+    {"set": "figure", "hair": true, "fx": ["heartbeat"]},
+    {"set": "smile", "at": "really", "lines": ["REALLY CREEPY"], "red": ["CREEPY"], "fx": ["scrape"]},
+    {"set": "words", "at": "refused", "text": ["SHE", "SAID NO"], "red": ["SAIDNO"], "fx": ["slam"]}]},
+  {"type": "horror", "say": "Ten months later, police caught him. In his locker, hundreds of photos.", "shots": [
+    {"set": "clock", "fx": ["ticks"]},
+    {"set": "bars", "at": "caught", "lines": ["CAUGHT"], "red": ["CAUGHT"], "fx": ["clank"]},
+    {"set": "locker", "at": "locker,", "fx": ["scrape"]},
+    {"set": "photos", "at": "hundreds", "n": 16, "fx": ["shutter", "shutter"]}]},
+  {"type": "horror", "hl_red": ["seven", "murders."], "say": "He was convicted of seven murders. Police fear there were many more.", "shots": [
+    {"set": "board", "n": 7, "fx": ["shutter"]},
+    {"set": "words", "at": "seven", "text": ["7", "MURDERS"], "red": ["7"], "fx": ["sub"]},
+    {"set": "street", "at": "fear", "near": 0.2, "fx": ["thunder"]},
+    {"set": "figure", "at": "more.", "reveal": true, "lines": ["HOW MANY?"], "red": ["MANY?"], "fx": ["breath"]}]},
+  {"type": "horror", "say": "And some faces in those photos still have no name.", "pause": 0.35, "shots": [
+    {"set": "photos", "n": 12, "seed": 3, "fx": ["shutter", "whisper"]},
+    {"set": "photos", "at": "still", "n": 9, "seed": 5, "unknown": true, "lines": ["NO NAME"], "red": ["NO"], "fx": ["reverse"]}]},
+  {"type": "horror", "say": "Would you have noticed? Follow for the next real story.", "shots": [
+    {"set": "eyes", "lines": ["WOULD YOU", "NOTICE?"], "red": ["NOTICE?"], "fx": ["breath"]},
+    {"set": "door", "at": "Follow", "lines": ["FOLLOW"], "red": ["FOLLOW"], "fx": ["creak"]},
+    {"set": "smile", "at": "real", "fx": ["stinger"]}]}
+ ]
+}
