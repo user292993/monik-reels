@@ -1,0 +1,23 @@
+{
+ "name": "monik-020",
+ "brand": "monik",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "music": "risk",
+ "caption": "Day 2 of escaping the matrix: another store sells the same lamp every day, so why can't we? Would you have quit, or stayed? Fictional story. Results vary. #ecommerce #onlinestore #sidehustle #shopify",
+ "tiktok_title": "Day 2. Bro wants to quit.",
+ "scenes": [
+  {"type": "neon", "set": "matrix", "instant": true, "turn": 2, "pose": "slump", "lines": ["DAY 2", "BRO QUITS?"], "red": ["QUITS?"],
+   "say": "Day two of escaping the matrix, and bro wants to quit."},
+  {"type": "neon", "set": "versus", "left": "US", "right": "THEM", "tags": ["0 SOLD", "SELLS"], "turn": 0.3, "lines": ["SAME LAMP"], "red": ["LAMP"],
+   "say": "Another store sells the same lamp, so why can't we?"},
+  {"type": "neon", "set": "burst", "arrow": "SHOW IT", "lines": ["DON'T TELL.", "SHOW."], "red": ["SHOW."], "drop": true,
+   "say": "They show it glowing in the dark, while we only describe it."},
+  {"type": "neon", "set": "matrix", "turn": 0.15, "escape": true, "lines": ["BRO STAYED"], "red": ["STAYED"],
+   "say": "So we filmed ours that night, and bro stayed."},
+  {"type": "neon", "set": "spot", "pose": "stand", "prop": "door", "lines": ["QUIT", "OR STAY?"], "red": ["QUIT"],
+   "say": "Would you have quit, or stayed?"},
+  {"type": "cta", "say": "Learn e-commerce with MONIK Academy. Comment e-commerce for more information.", "keyword": "E-COMMERCE", "pause": 0.1}
+ ]
+}

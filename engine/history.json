@@ -765,7 +765,8 @@
   "length_s": 34.6,
   "style": "neon-motivation",
   "music": "energetic",
-  "emotion": "frustration -> hope"
+  "emotion": "frustration -> hope",
+  "note": "Instagram publish FAILED in Metricool ('Media container not created by unknown cause'); live on TikTok only"
  },
  {
   "name": "core-017",
@@ -917,6 +918,70 @@
   "ask": "What's your gap? Comment your number.",
   "cta": "Height Booster. Link in bio.",
   "length_s": 24.6
+ },
+ {
+  "name": "monik-020",
+  "brand": "monik",
+  "posted": "2026-12-15T06:49+01:00",
+  "where": [
+   "tiktok @monikacademy",
+   "instagram monik_academy_"
+  ],
+  "metricool_post_id": 468913649,
+  "look": "neon",
+  "structure": "curiosity question",
+  "trigger": "pick a side",
+  "episode": "Day 2",
+  "style": "neon-story",
+  "music": "risk",
+  "emotion": "frustration -> relief",
+  "format": "matrix hook (Day 2, bro wants to quit) -> same lamp, other store sells, why? -> they show it glowing, we only describe it -> filmed ours, bro stayed",
+  "hook": "Day two of escaping the matrix, and bro wants to quit.",
+  "ask": "Would you have quit, or stayed?",
+  "cta": "Comment e-commerce for more information.",
+  "length_s": 18.8
+ },
+ {
+  "name": "core-020",
+  "brand": "core",
+  "posted": "2026-12-15T06:45+01:00",
+  "where": [
+   "tiktok coreconfidence_official"
+  ],
+  "buffer_post_id": "6b20d3db54d6a426baa07ccc",
+  "look": "neon",
+  "structure": "personal number",
+  "trigger": "personal number",
+  "style": "neon-fact",
+  "emotion": "embarrassment -> pride",
+  "format": "one-off interactive number fact (young Norwegian men 180.9 cm, 2024 conscripts, Statistics Norway/SSB) + '181 minus your height' + Emil 174 on a first date, +7 cm, gap 0",
+  "hook": "The average young man in Norway is 1 metre 81.",
+  "ask": "What's yours? Comment your number.",
+  "cta": "Height Booster. Link in bio.",
+  "sources": [
+   "https://www.ssb.no/helse/helseforhold-og-levevaner/artikler/hva-er-gjennomsnittshoyden-i-norge"
+  ],
+  "length_s": 18.9
+ },
+ {
+  "name": "arina-013",
+  "brand": "arina",
+  "posted": "2026-12-15T08:00+01:00",
+  "slot": "08:00 Europe/Berlin",
+  "where": [
+   "tiktok arinaserzante"
+  ],
+  "buffer_post_id": "6b20d3e508e878e28e76b881",
+  "clip": "painting-08.mp4",
+  "hook": "AI art gets millions of views. Real painters get silence 😢",
+  "question": "When did you last support a real artist?",
+  "music_offset": 40.4,
+  "region_hashtags": [
+   "#ukartist",
+   "#dutchart"
+  ],
+  "length_s": 8.0,
+  "emotion": "sadness"
  },
  {
   "name": "yt-004",

@@ -1,0 +1,27 @@
+{
+ "name": "core-020",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. The average young man in Norway is about 181 cm. 181 minus your height: what's your gap? Height Booster. Link in bio. #height #heightbooster #confidence #norway",
+ "tiktok_title": "181 minus your height. Your gap?",
+ "scenes": [
+  {"type": "neon", "set": "versus", "instant": true, "left": "YOU", "right": "NORWAY", "tags": ["?", "181 CM"], "turn": 0.1, "lines": ["NORWAY", "181 CM"], "red": ["181"],
+   "say": "The average young man in Norway is 1 metre 81.",
+   "say_tts": "The average young man in Norway is one metre eighty one."},
+  {"type": "neon", "set": "ring", "center": "181 - YOU", "lines": ["YOUR GAP?"], "red": ["GAP?"],
+   "say": "Take 181, minus your height. That's your gap.",
+   "say_tts": "Take one eighty one, minus your height. That's your gap."},
+  {"type": "neon", "set": "spot", "pose": "slump", "prop": "door", "lines": ["FIRST DATE", "GAP: 7"], "red": ["7"],
+   "say": "Emil's gap was seven. And his first date was tonight."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER"], "red": [], "drop": true, "pause": 0.3,
+   "say": "So he wore Height Booster insoles. Plus seven centimetres."},
+  {"type": "neon", "set": "ring", "center": "0 CM", "lines": ["GAP:", "ZERO"], "red": ["ZERO"],
+   "say": "That night, his gap was zero."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["YOUR GAP?"], "red": ["GAP?"],
+   "say": "What's yours? Comment your number."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
