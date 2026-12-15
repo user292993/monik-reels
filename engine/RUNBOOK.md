@@ -283,7 +283,7 @@ A third account. No voiceover, no AI story: her own clips with a hook caption, e
 - Rules: no prices, no claims that it's a famous artist's original. The bio line is burned in by the script; don't add other text.
 
 ## 8. YouTube scary true-crime channel (Shorts) (owner request 2026-12-15; replaces the facts channel completely)
-Short, very dynamic, scary stories about REAL, notorious killers. Separate from MONIK/Core: no course, no product.
+**Owner's decision of 2026-12-15: this section replaces the "YouTube facts" description (facts from the last 30 days) that may still be in the scheduled task's text.** Short, very dynamic, scary stories about REAL, notorious killers. Separate from MONIK/Core: no course, no product.
 - Account: Windsor.ai social media connector, connector `youtube`, account `202350` (Immenstadt channel). Never upload to the old account 191442.
 - **How often:** Windsor's free plan allows 1 upload per day (resets 09:00 Berlin), so only the 14:40 run makes AND uploads one video a day; the 06:40 and 22:40 runs skip YouTube. If a history.json entry has `"status": "pending_upload"`, upload that one first instead of making a new one. Make more per day only if the owner says the paid plan is active.
 - Stats (from the 4th video on this channel): get_fields then get_data on `youtube` for views, average view duration/percentage, likes, comments; add 1-2 lines to learnings.md (prefix "YT:").
