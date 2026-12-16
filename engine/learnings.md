@@ -2,6 +2,8 @@
 
 Newest conclusions first. Each entry: date, what the numbers showed, what to do next.
 
+- 2026-12-16 (owner): all TikTok uploads are stopped except Arina Serzante. Ignore every Core Confidence 'next step' below.
+
 - 2026-12-16 06:45: Core (Windsor): the reach drop now covers four posts in a row: core-019..022 sit at 261 / 275 / 236 / 240 views against 537-778 for core-006..018. Short length is NOT the likely cause: core-005 (23.3s) got 644 and core-003 (18.6s) about 614. Left over: the fixed 3+1 hashtags, the AI label (never drop it) and the `versus` opening (all three since 2026-12-14 evening). core-020 (Norway, ~24h) holds 57% watched / 12.1% full watch, but core-022 (Austria, same format, ~8h) only 34% / 3.2%: Norway looks like an outlier, not proof for the format. core-023 = myth vs truth (world average 171 cm), opens on `ring` not `versus`, with the 'above or below?' ask that gave core-003 4 comments. Hashtag test waits for approval in proposals.md. Arina (Buffer, metrics of 2026-12-15 noon): 'AI art gets millions of views, real painters get silence' wins twice: arina-007 1,301 views / 10 shares, arina-013 591 views / 81 likes after ~5h, against 485-533 for the other recent hooks. Sadness beats anger: write more hooks in that direction. arina-015 = new hook for the hand-repainted Vermeer. YT: skipped (only the 14:40 run uploads; yt-005 is pending).
 
 - 2026-12-15 (owner): MONIK ACADEMY is stopped completely. Ignore every MONIK 'next step' below, including retrying monik-020.
