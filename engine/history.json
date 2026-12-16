@@ -1060,10 +1060,9 @@
  {
   "name": "yt-005",
   "brand": "yt",
-  "posted": null,
-  "status": "pending_upload",
+  "posted": "2026-12-16T14:41+01:00",
   "where": [
-   "youtube (pending)"
+   "youtube"
   ],
   "video_url": "https://raw.githubusercontent.com/user292993/monik-reels/yt-media/yt-005.mp4",
   "killer": "Rodney Alcala",
@@ -1076,7 +1075,10 @@
   "length_s": 43.2,
   "shots": 35,
   "style": "horror",
-  "note": "First video in the new true-crime style. Title, description and tags are in specs/yt-005.json. Today's upload was used by yt-004: upload in the 14:40 run on 2026-12-16."
+  "note": "First video in the true-crime style, uploaded by the 14:40 run. Rendered on 2026-12-15.",
+  "video_id": "f9jJB6R_B5k",
+  "url": "https://www.youtube.com/watch?v=f9jJB6R_B5k",
+  "channel": "Windsor account 202350"
  },
  {
   "name": "core-022",
