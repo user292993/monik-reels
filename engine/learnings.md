@@ -2,6 +2,8 @@
 
 Newest conclusions first. Each entry: date, what the numbers showed, what to do next.
 
+- 2026-12-17 (owner): Arina videos are no longer uploaded by the routine. Render, send the file and caption to the owner, who uploads (RUNBOOK step 7, "Hand over").
+
 - 2026-12-16 (owner): all TikTok uploads are stopped except Arina Serzante. Ignore every Core Confidence 'next step' below.
 
 - 2026-12-16 14:45: YT: yt-005 (Rodney Alcala, first true-crime Short, 43.2s) is uploaded (f9jJB6R_B5k); today's single Windsor upload is used. Windsor returns no rows yet for channel 202350 (yt-004 is ~26h old), so there is no new performance data. Next 14:40 run: read the stats again, compare yt-004 and yt-005 on % watched, and make yt-006 (new killer, new sets).

@@ -1,7 +1,10 @@
 # Runbook: one video per brand every 8 hours
 
 ## CORE CONFIDENCE IS STOPPED (owner request 2026-12-16: "Stop all uploads on TikTok except for Arina Serzante")
-This overrides every Core Confidence instruction below. Do not write, render, post or read statistics for Core Confidence, and do not mention it in the report. Arina Serzante is the only account that may post on TikTok. Runs cover Arina Serzante (step 7) and YouTube (step 8) only. The Core sections stay as reference in case the owner asks to start it again.
+This overrides every Core Confidence instruction below. Do not write, render, post or read statistics for Core Confidence, and do not mention it in the report. Nothing is ever uploaded to TikTok, Arina included (see the next section). Runs cover Arina Serzante (step 7) and YouTube (step 8) only. The Core sections stay as reference in case the owner asks to start it again.
+
+## ARINA SERZANTE: MAKE THE VIDEO, NEVER UPLOAD IT (owner request 2026-12-17: "Don't Upload Arina Serzante yourself anymore, tell me the upload is ready and send me the ready file")
+This overrides every Arina posting instruction below. Never post, schedule, queue or draft an Arina video through Buffer, Metricool, vidIQ, Windsor or anything else. Render it, send the owner the mp4 with the caption to paste, and the owner uploads it. See "Hand over" in step 7.
 
 ## MONIK ACADEMY IS PAUSED (owner request 2026-12-15: "Skip monik academy completely from now on")
 This overrides every MONIK instruction below and in the scheduled task's text. Do not write, render, post, retry (including monik-020) or read statistics for MONIK ACADEMY, on TikTok or Instagram, and do not mention it in the report. The MONIK sections stay only as reference in case the owner asks to start it again. Runs cover Arina Serzante and YouTube only.
@@ -266,25 +269,23 @@ Public link: `https://raw.githubusercontent.com/user292993/monik-reels/media/<fi
 - Send the user one short message: the two hooks, where they were posted, and the newest learning.
 - If a step fails (render, upload, post), retry once; then skip that brand for this run and report the error. Never post the same video twice.
 
-## 7. Arina Serzante (painting reveals, TikTok), every run
+## 7. Arina Serzante (painting reveals, TikTok): made here, uploaded by the owner
 A third account. No voiceover, no AI story: her own clips with a hook caption, emoji and her sound.
-- Skip if her most recent post in `history.json` (brand "arina") is scheduled less than 4 hours before the slot you would use, or is still waiting to go out.
-- Channel: Buffer TikTok channel `6b1998175ead0a865d71599b` (arinaserzante), organization `6b186cd31b3f709fe6783e79`.
+- When: the 06:40 and 14:40 runs make one video each; the 22:40 run skips Arina. Also skip if the newest "arina" entry in `history.json` was made (`posted` field) less than 7.5 hours ago.
 - Look (owner example 2026-12-10, match it 1:1; replaces the older look): TikTok's classic text, white TikTok Sans with a thin dark outline and soft shadow, no white boxes, centred near the top (first line at ~12% of the height). Under the hook: "wait for it..." and a small 3-2-1 in the same style, with NO animation (each number just appears for one second, ending as she starts turning the canvas). When the painting faces the camera, the hook is replaced at the same spot by the question (e.g. "Be honest: did you think this was AI?") and "Link for paintings and prints in bio ✨" appears low on the screen (~80% height, centred), until the end. Emoji: iPhone (Apple) emoji only, from `models/emoji` (setup.sh); one emoji at the end of the hook is fine, none floating or bursting.
 - Open and close loops: the hook opens a loop (a tension or question: AI vs. real, real art being ignored), the reveal closes it, and the question after the reveal opens a new loop in the comments.
 - Words must make sense (owner feedback 2026-12-10: "A real human painted this" / "Do you think I deserve it?" made no sense). The hook is one clear thought a stranger understands instantly, about AI vs. real hand-painted art, and carries ONE emotion: anger at AI copying/replacing artists, or sadness/sympathy for a real painter being ignored. The question after the reveal must answer or continue the hook directly (hook "If you think AI can replace painters, watch this" -> question "Still think AI can replace this?"). Never use vague lines like "Do you think I deserve it?" (deserve what?) or "a real human painted this" with no tension. Self-check: read hook + question together; if a stranger would ask "what does that mean?", rewrite.
 - Hooks must make viewers feel something, e.g. anger that AI is replacing real artists and sympathy for her: "AI is taking over real talent... please stay for 10 seconds". Keep them honest: the paintings are really hers, painted by hand; never invent facts (how long it took, view counts, events). Add new ones to `arina/hooks.json` as {"hook", "question"} pairs in the same tone.
 - Pick: `cd engine && python3 arina.py pick` → JSON with name, clip, hook, question, music_offset (every clip once before repeats, hook not used in the last 4 posts).
 - Make: `python3 arina.py make ../arina/clips/<clip> "<hook>" out/<name>.mp4 <music_offset> "<question>"` (~20 s). Check one frame before and one after the reveal (`ffmpeg -ss` on the output).
-- Publish it on the `media` branch together with the other videos of this run (step 4), then post:
-  - Target audience (owner request 2026-12-11): UK, Germany, Belgium, Netherlands, France and the rest of Western Europe, not Ukraine. Organic TikTok has no country setting, so steer it with timing, language and hashtags:
-    - Timing: never post right away. Schedule for the next Western-European prime slot that is at least 30 minutes ahead: 08:00, 13:00 or 19:30 Europe/Berlin (= 07:00, 12:00, 18:30 in the UK).
-    - Language: hook, question and caption in English only; no Ukrainian or Russian words.
-    - Region hashtags: add 2 of these per post, rotating: #ukartist #londonart #artuk #germanartist #kunst #belgiumart #dutchart #europeanart.
-  - Buffer: upload_asset + create_post (schedulingType automatic, mode customScheduled, dueAt = that slot with the +01:00 offset), metadata tiktok {title: short version of the hook, isAiGenerated: false, isBrandOrganic: false, isBrandedContent: false}.
-  - Metricool: createScheduledPost at that same slot, provider tiktok, tiktokData {privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand false, isAigc false, title}.
-  - Post caption: "Please rate my paintings 1-10." + the hook + the question + "#art #painting #oilpainting #artist #realart #noai" + the 2 region hashtags. Log `question`, `slot` and the region hashtags in history.json.
-- Record in `history.json`: name, brand "arina", posted, where, post id, clip, hook, music_offset.
+- **Hand over (owner request 2026-12-17; no uploading):**
+  1. SendUserFile with `out/<name>.mp4` (display "attach").
+  2. SendUserMessage: "Arina video ready to upload", the ready-to-paste caption in a code block, a short title, the suggested time, and the reminder to leave TikTok's AI-generated switch off (real footage). In an unattended run also send a PushNotification saying the Arina video is ready to upload.
+  - Suggested time: the next Western-European prime slot: 08:00, 13:00 or 19:30 Europe/Berlin.
+  - Target audience (owner request 2026-12-11): UK, Germany, Belgium, Netherlands, France and the rest of Western Europe, not Ukraine. Hook, question and caption in English only.
+  - Caption: "Please rate my paintings 1-10." + the hook + the question + "#art #painting #oilpainting #artist #realart #noai" + 2 region hashtags, rotating: #ukartist #londonart #artuk #germanartist #kunst #belgiumart #dutchart #europeanart.
+  - Don't push her videos to the `media` branch; it isn't needed any more.
+- Record in `history.json`: name, brand "arina", posted (= the time it was made and sent), status "sent_to_owner", where [], clip, hook, question, music_offset, slot (suggested), region_hashtags, length_s. It is not known whether the owner really uploaded it, so never report it as posted.
 - New clips: put more of her videos in `arina/clips/` (same format: back of the canvas, then she turns it); hooks live in `arina/hooks.json`.
 - Rules: no prices, no claims that it's a famous artist's original. The bio line is burned in by the script; don't add other text.
 

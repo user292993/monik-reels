@@ -1145,5 +1145,23 @@
   ],
   "length_s": 9.7,
   "emotion": "anger"
+ },
+ {
+  "name": "arina-016",
+  "brand": "arina",
+  "posted": "2026-12-17T00:00+01:00",
+  "status": "sent_to_owner",
+  "slot": "08:00 Europe/Berlin (suggested)",
+  "where": [],
+  "clip": "painting-09.mp4",
+  "hook": "Everyone says \"just use AI\". This is why I still paint by hand 🥲",
+  "question": "Would you rather own this or an AI print?",
+  "music_offset": 11.9,
+  "region_hashtags": [
+   "#ukartist",
+   "#kunst"
+  ],
+  "length_s": 12.3,
+  "emotion": "sympathy"
  }
 ]
