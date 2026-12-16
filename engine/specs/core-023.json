@@ -1,0 +1,30 @@
+{
+ "name": "core-023",
+ "brand": "core",
+ "voice": "am_michael",
+ "pitch": 1.0,
+ "speed": 1.25,
+ "caption": "Comment your height and age. Think the average man is 180 cm? Worldwide it's about 171 (men born in 1996). Above or below 171? Height Booster. Link in bio. #height #heightbooster #confidence #uk",
+ "tiktok_title": "The average man is NOT 180 cm",
+ "scenes": [
+  {"type": "neon", "set": "ring", "instant": true, "center": "180?", "lines": ["AVERAGE MAN", "WRONG"], "red": ["WRONG"],
+   "say": "You think the average man is 1 metre 80? Wrong.",
+   "say_tts": "You think the average man is one metre eighty? Wrong."},
+  {"type": "counter", "top": "AVERAGE MAN, WORLDWIDE", "from": 180, "to": 171, "suffix": " CM", "bottom": "ABOVE OR BELOW?", "hl": ["171."],
+   "say": "Worldwide, it's about 171.",
+   "say_tts": "Worldwide, it's about one seventy one."},
+  {"type": "chat", "chat_title": "The boys", "messages": [["Ryan", "group photo from last night"], ["Ryan", "adam where are you??"], ["me", "behind you. again."]], "hl_red": ["hidden."],
+   "say": "Adam is 173. Above average. And still hidden.",
+   "say_tts": "Adam is one seventy three. Above average. And still hidden."},
+  {"type": "neon", "set": "tall", "cm": 7, "lines": ["HEIGHT BOOSTER"], "red": [], "drop": true, "pause": 0.3,
+   "say": "So he wore Height Booster insoles. Plus seven centimetres."},
+  {"type": "split", "left": ["BEFORE", "173", "hidden"], "right": ["IN HIS SHOES", "180", "in the photo"], "hl": ["180."],
+   "say": "In his shoes? 180.",
+   "say_tts": "In his shoes? One eighty."},
+  {"type": "neon", "set": "spot", "pose": "stand", "lines": ["ABOVE 171?", "OR BELOW?"], "red": ["BELOW?"],
+   "say": "Above or below 171? Comment your height.",
+   "say_tts": "Above or below one seventy one? Comment your height."},
+  {"type": "cta", "mode": "bio", "say": "Height Booster. Link in bio.", "icon": "insole",
+   "lines": ["HEIGHT BOOSTER", "LINK IN BIO"], "colors": ["white", "gold"], "pause": 0.1}
+ ]
+}
