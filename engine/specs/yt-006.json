@@ -1,0 +1,525 @@
+{
+ "name": "yt-006",
+ "brand": "horror",
+ "title": "A serial killer asked the police one question. And they lied. #shorts",
+ "description": "In a letter to Wichita police, the killer of ten people asked if a floppy disk could be traced, and told them to be honest. Police answered with a newspaper ad: \"Rex, it will be OK.\" The disk led them to Dennis Rader, the president of his church council, who had worked for a security alarm company during part of the years he was killing. He was arrested in February 2005, pleaded guilty, and is serving ten life sentences.\n\nBased on a real story. Silhouettes are illustrations, not real photos.\n\nSources: ABA Journal, \"How the Cops Caught BTK\". CBS News, \"Computer Trail Led To BTK Suspect\". Biography.com, \"Dennis Rader\". A&E, \"Dennis Rader\". Oxygen, \"How A Floppy Disk Exposed Dennis Rader As The BTK Killer\".\n\nWould you have trusted him? Tell me in the comments.\n\n#shorts #truecrime #serialkiller #scarystories #truestory\n\nMade with AI (voice and animation).",
+ "tags": [
+  "true crime",
+  "serial killer",
+  "dennis rader",
+  "floppy disk",
+  "scary stories",
+  "true story",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "horror",
+   "say": "A serial killer asked the police one question. And they lied.",
+   "hl_red": [
+    "killer",
+    "lied."
+   ],
+   "pause": 0.35,
+   "shots": [
+    {
+     "set": "figure",
+     "reveal": true,
+     "lines": [
+      "SERIAL KILLER"
+     ],
+     "red": [
+      "KILLER"
+     ],
+     "fx": [
+      "sub",
+      "stinger"
+     ]
+    },
+    {
+     "set": "words",
+     "at": "police",
+     "text": [
+      "ONE",
+      "QUESTION"
+     ],
+     "red": [
+      "QUESTION"
+     ],
+     "fx": [
+      "slam"
+     ]
+    },
+    {
+     "set": "smile",
+     "at": "And",
+     "lines": [
+      "THEY LIED"
+     ],
+     "red": [
+      "LIED"
+     ],
+     "fx": [
+      "scrape",
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "This is a real story. His name was Dennis Rader.",
+   "hl_red": [
+    "Dennis",
+    "Rader."
+   ],
+   "shots": [
+    {
+     "set": "words",
+     "text": [
+      "BASED ON A",
+      "REAL STORY"
+     ],
+     "red": [
+      "REALSTORY"
+     ],
+     "fx": [
+      "sub"
+     ]
+    },
+    {
+     "set": "file",
+     "at": "His",
+     "name": "DENNIS RADER",
+     "stamp": "KILLER",
+     "fx": [
+      "typing"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "He had already murdered ten people. Then he went silent for years.",
+   "hl_red": [
+    "ten"
+   ],
+   "shots": [
+    {
+     "set": "street",
+     "near": 0.1,
+     "fx": [
+      "thunder"
+     ]
+    },
+    {
+     "set": "board",
+     "at": "murdered",
+     "n": 8,
+     "fx": [
+      "shutter"
+     ]
+    },
+    {
+     "set": "words",
+     "at": "ten",
+     "text": [
+      "TEN",
+      "PEOPLE"
+     ],
+     "red": [
+      "TEN"
+     ],
+     "fx": [
+      "sub",
+      "clank"
+     ]
+    },
+    {
+     "set": "corridor",
+     "at": "silent",
+     "man": false,
+     "lines": [
+      "SILENCE"
+     ],
+     "fx": [
+      "whisper"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "It's 2004. Suddenly, his letters start again.",
+   "say_tts": "It's two thousand four. Suddenly, his letters start again.",
+   "shots": [
+    {
+     "set": "year",
+     "from": 2026,
+     "to": 2004,
+     "fx": [
+      "reverse"
+     ]
+    },
+    {
+     "set": "door",
+     "at": "Suddenly,",
+     "fx": [
+      "creak"
+     ]
+    },
+    {
+     "set": "eyes",
+     "at": "letters",
+     "lines": [
+      "HE'S BACK"
+     ],
+     "red": [
+      "BACK"
+     ],
+     "fx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "He asks the police, can you trace a floppy disk? Be honest.",
+   "shots": [
+    {
+     "set": "figure",
+     "fx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "set": "screen",
+     "at": "can",
+     "rows": [
+      "CAN YOU",
+      "TRACE IT?"
+     ],
+     "fx": [
+      "typing"
+     ]
+    },
+    {
+     "set": "floppy",
+     "at": "floppy",
+     "label": "?",
+     "fx": [
+      "clank"
+     ]
+    },
+    {
+     "set": "smile",
+     "at": "honest.",
+     "lines": [
+      "BE HONEST"
+     ],
+     "red": [
+      "HONEST"
+     ],
+     "fx": [
+      "breath"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "They answer in a newspaper ad. It will be okay.",
+   "pause": 0.5,
+   "shots": [
+    {
+     "set": "clock",
+     "fx": [
+      "ticks"
+     ]
+    },
+    {
+     "set": "words",
+     "at": "newspaper",
+     "text": [
+      "NEWSPAPER",
+      "AD"
+     ],
+     "bg": "blue",
+     "fx": [
+      "typing"
+     ]
+    },
+    {
+     "set": "screen",
+     "at": "It",
+     "rows": [
+      "IT WILL",
+      "BE OK"
+     ],
+     "fx": [
+      "reverse"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "So he sends the disk. Hidden inside is one name. Dennis.",
+   "drop": true,
+   "hl_red": [
+    "Dennis."
+   ],
+   "pause": 0.3,
+   "shots": [
+    {
+     "set": "floppy",
+     "label": "FOR POLICE",
+     "fx": [
+      "stinger"
+     ]
+    },
+    {
+     "set": "screen",
+     "at": "Hidden",
+     "rows": [
+      "DELETED FILE",
+      "LAST SAVED BY"
+     ],
+     "fx": [
+      "typing"
+     ]
+    },
+    {
+     "set": "heart",
+     "at": "one",
+     "fx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "set": "words",
+     "at": "Dennis.",
+     "text": [
+      "DENNIS"
+     ],
+     "red": [
+      "DENNIS"
+     ],
+     "fx": [
+      "sub",
+      "slam"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "The trail leads to a church. And he is its council president.",
+   "shots": [
+    {
+     "set": "corridor",
+     "near": 0.1,
+     "fx": [
+      "whisper"
+     ]
+    },
+    {
+     "set": "door",
+     "at": "church.",
+     "lines": [
+      "A CHURCH"
+     ],
+     "fx": [
+      "creak"
+     ]
+    },
+    {
+     "set": "stage",
+     "at": "he",
+     "pick": 1,
+     "reveal": true,
+     "lines": [
+      "PRESIDENT"
+     ],
+     "red": [
+      "PRESIDENT"
+     ],
+     "fx": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "A husband. A father. A scout leader.",
+   "shots": [
+    {
+     "set": "photos",
+     "n": 5,
+     "seed": 11,
+     "fx": [
+      "shutter"
+     ]
+    },
+    {
+     "set": "wall",
+     "at": "father.",
+     "fx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "set": "figure",
+     "at": "scout",
+     "reveal": true,
+     "lines": [
+      "SCOUT LEADER"
+     ],
+     "red": [
+      "LEADER"
+     ],
+     "fx": [
+      "breath"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "Police arrest him. And he asks, how come you lied to me?",
+   "hl_red": [
+    "lied"
+   ],
+   "pause": 0.3,
+   "shots": [
+    {
+     "set": "bars",
+     "lines": [
+      "CAUGHT"
+     ],
+     "red": [
+      "CAUGHT"
+     ],
+     "fx": [
+      "clank"
+     ]
+    },
+    {
+     "set": "eyes",
+     "at": "asks,",
+     "fx": [
+      "breath"
+     ]
+    },
+    {
+     "set": "words",
+     "at": "lied",
+     "text": [
+      "YOU LIED",
+      "TO ME?"
+     ],
+     "red": [
+      "YOULIED"
+     ],
+     "fx": [
+      "slam"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "And his job, while he was killing? He installed security alarms.",
+   "hl_red": [
+    "alarms."
+   ],
+   "pause": 0.4,
+   "shots": [
+    {
+     "set": "clock",
+     "lines": [
+      "HIS JOB?"
+     ],
+     "red": [
+      "JOB?"
+     ],
+     "fx": [
+      "ticks"
+     ]
+    },
+    {
+     "set": "street",
+     "at": "killing?",
+     "near": 0.25,
+     "fx": [
+      "thunder"
+     ]
+    },
+    {
+     "set": "door",
+     "at": "installed",
+     "fx": [
+      "creak"
+     ]
+    },
+    {
+     "set": "words",
+     "at": "security",
+     "text": [
+      "SECURITY",
+      "ALARMS"
+     ],
+     "red": [
+      "ALARMS"
+     ],
+     "fx": [
+      "sub",
+      "flat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "horror",
+   "say": "Would you have trusted him? Follow for the next real story.",
+   "shots": [
+    {
+     "set": "eyes",
+     "lines": [
+      "WOULD YOU",
+      "TRUST HIM?"
+     ],
+     "red": [
+      "TRUST"
+     ],
+     "fx": [
+      "breath"
+     ]
+    },
+    {
+     "set": "corridor",
+     "at": "Follow",
+     "near": 0.2,
+     "lines": [
+      "FOLLOW"
+     ],
+     "red": [
+      "FOLLOW"
+     ],
+     "fx": [
+      "creak"
+     ]
+    },
+    {
+     "set": "smile",
+     "at": "real",
+     "fx": [
+      "sub"
+     ]
+    }
+   ]
+  }
+ ]
+}

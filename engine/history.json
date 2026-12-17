@@ -1163,5 +1163,51 @@
   ],
   "length_s": 12.3,
   "emotion": "sympathy"
+ },
+ {
+  "name": "arina-017",
+  "brand": "arina",
+  "posted": "2026-12-17T14:50+01:00",
+  "status": "sent_to_owner",
+  "slot": "19:30 Europe/Berlin (suggested)",
+  "where": [],
+  "clip": "painting-11.mp4",
+  "hook": "If you think AI can replace painters, watch this 😤",
+  "question": "Still think AI can replace this?",
+  "music_offset": 2.8,
+  "region_hashtags": [
+   "#belgiumart",
+   "#dutchart"
+  ],
+  "length_s": 8.9,
+  "emotion": "anger"
+ },
+ {
+  "name": "yt-006",
+  "brand": "yt",
+  "posted": "2026-12-17T14:48+01:00",
+  "where": [
+   "youtube"
+  ],
+  "video_id": "79Oqu9OYa0w",
+  "url": "https://www.youtube.com/watch?v=79Oqu9OYa0w",
+  "video_url": "https://raw.githubusercontent.com/user292993/monik-reels/yt-media/yt-006.mp4",
+  "killer": "Dennis Rader",
+  "hook": "A serial killer asked the police one question. And they lied.",
+  "sources": [
+   "https://www.abajournal.com/magazine/article/how_the_cops_caught_btk",
+   "https://www.cbsnews.com/news/computer-trail-led-to-btk-suspect",
+   "https://www.biography.com/crime/dennis-rader",
+   "https://www.aetv.com/articles/dennis-rader",
+   "https://oxygen.com/snapped/crime-time/floppy-disk-exposed-dennis-rader-btk-killer"
+  ],
+  "length_s": 44.6,
+  "shots": 39,
+  "style": "horror",
+  "new_sets": [
+   "floppy",
+   "screen"
+  ],
+  "channel": "Windsor account 202350"
  }
 ]

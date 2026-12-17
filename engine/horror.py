@@ -5,7 +5,8 @@ picture changes every ~1-1.5 s. Nothing graphic is ever drawn: only silhouettes,
 
 Shot: {"set": ..., "at": "<spoken word that starts it>", "lines": [1-2 short ALL CAPS lines], "red": [words], "fx": [sounds], ...params}
 Sets: tv (inner: man|static|text), stage (pick 0-2, reveal), wall, street (near 0-1), corridor (near), eyes, smile, door (man),
-      words (text), board (n), photos (n), file (name, stamp), bars, clock, heart (flat), year (from, to), locker, figure (reveal)
+      words (text), board (n), photos (n), file (name, stamp), bars, clock, heart (flat), year (from, to), locker, figure (reveal),
+      floppy (label), screen (rows: 1-3 short typed lines, the last one turns red)
 """
 import math, random, re
 import numpy as np
@@ -364,6 +365,44 @@ def s_figure(c, t, d, k, p):
     c.drawRect(R_(-100, FLOOR, W + 100, H), paint((9, 10, 14)))
     person(c, W / 2, FLOOR, p.get("size", 1.3) * (1 + .06 * k), rim=RED if p.get("reveal") else ICE, rim_a=210, eyes=clamp((k - .3) / .15) if p.get("reveal") else 0, hair=p.get("hair", False))
     fog(c, t, FLOOR)
+
+
+def s_floppy(c, t, d, k, p):
+    """A floppy disk turning in the dark; `label` is handwritten on it."""
+    rad(c, W / 2, 930, 760, (150, 20, 32), 70 + 70 * k)
+    c.save(); c.translate(W / 2, 950); c.rotate(-13 + 15 * ease(k)); z = .92 + .12 * k; c.scale(z, z)
+    c.drawRoundRect(R_(-322, -312, 350, 356), 26, 26, paint((0, 0, 0), 200, blur=26))
+    b = skia.Path(); b.moveTo(-335, -335); b.lineTo(275, -335); b.lineTo(335, -275); b.lineTo(335, 335); b.lineTo(-335, 335); b.close()
+    c.drawPath(b, paint((30, 36, 50))); c.drawPath(b, paint(ICE, 170, 6))
+    c.drawRect(R_(-170, -335, 170, -120), paint((150, 160, 176))); c.drawRect(R_(50, -310, 120, -145), paint((24, 28, 38)))
+    c.drawRect(R_(-255, -50, 255, 335), paint((226, 220, 204))); c.drawRect(R_(-255, -50, 255, 4), paint(RED))
+    for i in range(4):
+        c.drawLine(-225, 85 + i * 66, 225, 85 + i * 66, paint((150, 150, 160), 160, 3))
+    s = p.get("label", "?"); f = skia.Font(TF_BLACK, 110); txt(c, s, 0, 196, min(150, 110 * 420 / f.measureText(s)), (24, 24, 30))
+    c.restore()
+
+
+def s_screen(c, t, d, k, p):
+    """Old computer monitor in a dark room; `rows` are typed out, the last one lights up red."""
+    rad(c, W / 2, 900, 860, (40, 130, 90), 80)
+    c.drawRect(R_(-100, FLOOR, W + 100, H), paint((9, 10, 13)))
+    c.drawRect(R_(430, 1240, 650, 1350), paint((58, 56, 50))); c.drawRoundRect(R_(300, 1340, 780, 1400), 18, 18, paint((72, 70, 62)))
+    c.drawRoundRect(R_(90, 560, 990, 1270), 40, 40, paint((104, 100, 88))); c.drawRoundRect(R_(90, 560, 990, 1270), 40, 40, paint((150, 145, 128), 255, 6))
+    c.save(); c.clipRRect(skia.RRect.MakeRectXY(R_(150, 620, 930, 1200), 34, 34), True)
+    c.drawRect(R_(150, 620, 930, 1200), paint((4, 18, 13))); rad(c, W / 2, 900, 520, (40, 160, 105), 60)
+    rows = p.get("rows", ["FILE"]); n = len(rows); tot = sum(len(r) for r in rows); left = int(clamp(k / .6) * tot) + 1
+    for i, r in enumerate(rows):
+        s = r[:max(0, left)]; left -= len(r)
+        if not s:
+            break
+        f = skia.Font(TF_BLACK, 100); sz = min(116, 100 * 690 / f.measureText(r)); y = 910 + (i - (n - 1) / 2) * 160 + sz * .35
+        last = i == n - 1 and n > 1
+        txt(c, s, 195, y, sz, (255, 70, 80) if last else (130, 245, 185), glow=16, align="l")
+        if left <= 0 and int(t * 5) % 2 == 0:
+            c.drawRect(R_(205 + skia.Font(TF_BLACK, sz).measureText(s), y - sz * .7, 235 + skia.Font(TF_BLACK, sz).measureText(s), y), paint((130, 245, 185)))
+    for yy in range(620, 1200, 8):
+        c.drawLine(150, yy, 930, yy, paint((0, 0, 0), 80, 3))
+    c.restore()
 
 
 SETS = {n[2:]: f for n, f in list(globals().items()) if n.startswith("s_")}

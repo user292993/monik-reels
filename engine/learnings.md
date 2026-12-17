@@ -2,6 +2,8 @@
 
 Newest conclusions first. Each entry: date, what the numbers showed, what to do next.
 
+- 2026-12-17 14:55: YT: yt-006 (Dennis Rader, floppy disk, 44.6s, 39 shots, new sets `floppy` and `screen`) is uploaded (79Oqu9OYa0w); today's single Windsor upload is used. Windsor still returns 0 rows for channel 202350 (last 14 days incl. today), although yt-004 is ~50h and yt-005 ~24h old, so nothing can be judged yet. If it is still empty at the next 14:40 run, treat it as a connection problem, not a delay. The script ran 126 words / 12 scenes: aim for 100-115 next time. Arina: arina-017 sent to the owner (clip painting-11, anger hook); no performance data, because it isn't known which videos the owner uploads.
+
 - 2026-12-17 (owner): Arina videos are no longer uploaded by the routine. Render, send the file and caption to the owner, who uploads (RUNBOOK step 7, "Hand over").
 
 - 2026-12-16 (owner): all TikTok uploads are stopped except Arina Serzante. Ignore every Core Confidence 'next step' below.
